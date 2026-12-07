@@ -14,32 +14,124 @@ module fifo_apb_bridge (
     output wire        PREADY,
     output wire        PSLVERR,
 
-    // Interface to FIFO
-    input  wire [35:0] FIFO_Q,
-    input  wire        FIFO_EMPTY,
-    output wire        FIFO_RE,
+    // Interface to FIFO1
+    input  wire [35:0] FIFO1_Q,
+    input  wire        FIFO1_EMPTY,
+    input  wire        FIFO1_FULL,
+    output reg         FIFO1_RE,
+    output wire        FIFO1_RESET_N,
+    
+    // Control flags from TDC
+    input  wire        TDC_INT,
+    input  wire        TDC_PARITY,
 
     // Control flag to CoreABC
-    output wire        DATA_AVAIL
+    output wire        DATA_AVAIL,
+    
+    // Decoded Frame length to falling_edge_detector
+    output reg [5:0]  FRAME_WIDTH
 );
+    // Frame length decoder registers
+    reg  [7:0] CFG_REG;
+    reg  [5:0] stop_bits;
+    reg  [5:0] ref_bits;
+    wire [5:0] raw_width = stop_bits + ref_bits;
 
+    // Bitmask for output bytes
+    reg  [35:0] bit_mask;
+    wire [35:0] MASKED_FRAME;
+
+    // Outputs assignment
     assign PREADY     = 1'b1;
     assign PSLVERR    = 1'b0;
-    assign DATA_AVAIL = ~FIFO_EMPTY;
+    assign DATA_AVAIL = ~FIFO1_EMPTY;
+    
+    // APB write commands
+    wire wr_cmd = PSEL & PENABLE & PWRITE;
+    reg fifo_clr;
+    
+    // Write 0x02 byte to address 0x00 to clear FIFO
+    assign FIFO1_RESET_N = PRESETN & ~fifo_clr;
 
-    // Write any byte to address 0x00 to take FIFO sample
-    assign FIFO_RE = PSEL & PENABLE & PWRITE & (PADDR[4:2] == 3'd0) & ~FIFO_EMPTY;
+    // TDC_INT and TDC_PARITY sync regs
+    reg tdc_int_q;
+    reg tdc_parity_q;
 
     // Reading from registers 0x04-0x14 outputs one byte from FIFO sample
     always @(*) begin
         case (PADDR[4:2])
-            3'd0:    PRDATA = {7'b0, ~FIFO_EMPTY};              // Offset 0x00: Status
-            3'd1:    PRDATA = FIFO_Q[7:0];                      // Offset 0x04: Byte 0 (LSB)
-            3'd2:    PRDATA = FIFO_Q[15:8];                     // Offset 0x08: Byte 1
-            3'd3:    PRDATA = FIFO_Q[23:16];                    // Offset 0x0C: Byte 2
-            3'd4:    PRDATA = FIFO_Q[31:24];                    // Offset 0x10: Byte 3 (MSB)
-            3'd5:    PRDATA = {4'b0000, FIFO_Q[35:32]};         // Offset 0x14: Channel ID byte (todo)
-            default: PRDATA = 8'h00;
+            3'd0:       PRDATA = {1'd0, FIFO1_FULL, ~tdc_int_q, tdc_parity_q, 3'b000, ~FIFO1_EMPTY};    // Offset 0x00: Status
+            3'd1:       PRDATA = MASKED_FRAME[7:0];                                                     // Offset 0x04: Byte 0 (LSB)
+            3'd2:       PRDATA = MASKED_FRAME[15:8];                                                    // Offset 0x08: Byte 1
+            3'd3:       PRDATA = MASKED_FRAME[23:16];                                                   // Offset 0x0C: Byte 2
+            3'd4:       PRDATA = MASKED_FRAME[31:24];                                                   // Offset 0x10: Byte 3 (MSB)
+            3'd5:       PRDATA = {4'b1010, MASKED_FRAME[35:32]};                                        // Offset 0x14: Channel ID byte (todo)
+            3'd6:       PRDATA = CFG_REG;                                                               // Offset 0x18: Decoded frame width
+            default:    PRDATA = 8'h00;
         endcase
     end
+
+    // Read register 2 from TDC config to decode frame length (default 8'h1F = 20b Stop + 12b REF_IDX)
+    always @(posedge PCLK or negedge PRESETN) begin
+        if(!PRESETN) begin
+            CFG_REG      <= 8'h1F;
+            FRAME_WIDTH  <= 6'd32;
+            FIFO1_RE     <= 1'b0;
+            fifo_clr     <= 1'b0;
+            tdc_int_q    <= 1'b1;
+            tdc_parity_q <= 1'b0;
+        end else begin 
+            FIFO1_RE     <= wr_cmd & (PADDR[4:2] == 3'd0) & PWDATA[0];
+            fifo_clr     <= wr_cmd & (PADDR[4:2] == 3'd0) & PWDATA[1];
+            tdc_int_q    <= TDC_INT;
+            tdc_parity_q <= TDC_PARITY;
+            FRAME_WIDTH  <= (raw_width > 6'd32) ? 6'd32 : raw_width;
+
+            if(wr_cmd &(PADDR[4:2] == 3'd6)) begin
+                CFG_REG <= PWDATA;
+            end
+        end
+    end
+   
+    // Decode STOP and REF widths
+    always @(*) begin
+        case (CFG_REG[4:3])
+            2'b00:      stop_bits = 6'd14;
+            2'b01:      stop_bits = 6'd16;
+            2'b10:      stop_bits = 6'd18;
+            2'b11:      stop_bits = 6'd20;
+            default:    stop_bits = 6'd20;
+        endcase
+
+        case (CFG_REG[2:0])
+            3'b000:     ref_bits  = 6'd0;
+            3'b001:     ref_bits  = 6'd2;
+            3'b010:     ref_bits  = 6'd4;
+            3'b011:     ref_bits  = 6'd8;
+            3'b100:     ref_bits  = 6'd16;
+            3'b101:     ref_bits  = 6'd24;
+            3'b110:     ref_bits  = 6'd6;
+            3'b111:     ref_bits  = 6'd12;
+        endcase
+    end
+
+
+    // Mask incoming FIFO frame
+    always @(*) begin
+        case (FRAME_WIDTH)
+            6'd14:      bit_mask = 36'hF_0000_3FFF;
+            6'd16:      bit_mask = 36'hF_0000_FFFF;
+            6'd18:      bit_mask = 36'hF_0003_FFFF;
+            6'd20:      bit_mask = 36'hF_000F_FFFF;
+            6'd22:      bit_mask = 36'hF_003F_FFFF;
+            6'd24:      bit_mask = 36'hF_00FF_FFFF;
+            6'd26:      bit_mask = 36'hF_03FF_FFFF;
+            6'd28:      bit_mask = 36'hF_0FFF_FFFF;
+            6'd30:      bit_mask = 36'hF_3FFF_FFFF;
+            6'd32:      bit_mask = 36'hF_FFFF_FFFF;
+            default:    bit_mask = 36'hF_FFFF_FFFF;
+        endcase
+    end
+    
+    assign MASKED_FRAME = FIFO1_Q & bit_mask;
 endmodule

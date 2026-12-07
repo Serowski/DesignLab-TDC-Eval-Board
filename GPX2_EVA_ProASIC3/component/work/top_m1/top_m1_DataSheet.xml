@@ -12,7 +12,7 @@
     <project-description>
     </project-description>
     <location>C:/Users/kamil/OneDrive/Pulpit/claude_system/GPX2_EVA_ProASIC3/component/work/top_m1</location>
-    <state>GENERATED ( Mon Nov 23 21:38:37 2026 )</state>
+    <state>GENERATED ( Mon Dec 07 03:11:22 2026 )</state>
     <swide-toolchain>SoftConsole workspace has not been generated</swide-toolchain>
   </project-settings>
   <site-map>
@@ -141,6 +141,18 @@
     <io-standard>LVCMOS15</io-standard>
   </io>
   <io>
+    <port-name>TDC_PARITY</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
+    <port-name>TDC_INT</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
     <port-name>SPISCLKO</port-name>
     <direction>OUT</direction>
     <pin-number>-</pin-number>
@@ -234,9 +246,9 @@ CoreABC supports three program storage modes:
     </core-param>
     <core-param>
       <param-name>ADD, SUB, DEC, CMPLEQ</param-name>
-      <param-value>true</param-value>
+      <param-value>false</param-value>
       <param-hdlname>EN_ADD</param-hdlname>
-      <param-hdlvalue>1</param-hdlvalue>
+      <param-hdlvalue>0</param-hdlvalue>
       <param-tag>spirit:hwParameter</param-tag>
     </core-param>
     <core-param>
@@ -269,9 +281,9 @@ CoreABC supports three program storage modes:
     </core-param>
     <core-param>
       <param-name>INC</param-name>
-      <param-value>true</param-value>
+      <param-value>false</param-value>
       <param-hdlname>EN_INC</param-hdlname>
-      <param-hdlvalue>1</param-hdlvalue>
+      <param-hdlvalue>0</param-hdlvalue>
       <param-tag>spirit:hwParameter</param-tag>
     </core-param>
     <core-param>
@@ -290,16 +302,16 @@ CoreABC supports three program storage modes:
     </core-param>
     <core-param>
       <param-name>IOREAD</param-name>
-      <param-value>true</param-value>
+      <param-value>false</param-value>
       <param-hdlname>EN_IOREAD</param-hdlname>
-      <param-hdlvalue>1</param-hdlvalue>
+      <param-hdlvalue>0</param-hdlvalue>
       <param-tag>spirit:hwParameter</param-tag>
     </core-param>
     <core-param>
       <param-name>IOWRT</param-name>
-      <param-value>true</param-value>
+      <param-value>false</param-value>
       <param-hdlname>EN_IOWRT</param-hdlname>
-      <param-hdlvalue>1</param-hdlvalue>
+      <param-hdlvalue>0</param-hdlvalue>
       <param-tag>spirit:hwParameter</param-tag>
     </core-param>
     <core-param>
@@ -311,9 +323,9 @@ CoreABC supports three program storage modes:
     </core-param>
     <core-param>
       <param-name>OR, BITSET</param-name>
-      <param-value>true</param-value>
+      <param-value>false</param-value>
       <param-hdlname>EN_OR</param-hdlname>
-      <param-hdlvalue>1</param-hdlvalue>
+      <param-hdlvalue>0</param-hdlvalue>
       <param-tag>spirit:hwParameter</param-tag>
     </core-param>
     <core-param>

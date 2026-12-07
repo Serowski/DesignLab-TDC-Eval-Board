@@ -81,22 +81,44 @@
         <spirit:direction>out</spirit:direction>
       </spirit:signal>
       <spirit:signal>
-        <spirit:name>FIFO_Q</spirit:name>
+        <spirit:name>FIFO1_Q</spirit:name>
         <spirit:direction>in</spirit:direction>
         <spirit:left>35</spirit:left>
         <spirit:right>0</spirit:right>
       </spirit:signal>
       <spirit:signal>
-        <spirit:name>FIFO_EMPTY</spirit:name>
+        <spirit:name>FIFO1_EMPTY</spirit:name>
         <spirit:direction>in</spirit:direction>
       </spirit:signal>
       <spirit:signal>
-        <spirit:name>FIFO_RE</spirit:name>
+        <spirit:name>FIFO1_FULL</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO1_RE</spirit:name>
         <spirit:direction>out</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO1_RESET_N</spirit:name>
+        <spirit:direction>out</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>TDC_INT</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>TDC_PARITY</spirit:name>
+        <spirit:direction>in</spirit:direction>
       </spirit:signal>
       <spirit:signal>
         <spirit:name>DATA_AVAIL</spirit:name>
         <spirit:direction>out</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FRAME_WIDTH</spirit:name>
+        <spirit:direction>out</spirit:direction>
+        <spirit:left>5</spirit:left>
+        <spirit:right>0</spirit:right>
       </spirit:signal>
     </spirit:signals>
     <spirit:hwParameters>

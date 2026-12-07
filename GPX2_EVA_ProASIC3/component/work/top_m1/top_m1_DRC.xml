@@ -72,11 +72,4 @@
     <detail>Floating output pin CoreUARTapb_0:FRAMING_ERR</detail>
     <crossprobe>liberoaction://cross_probe/smartdesign/top_m1/pins/CoreUARTapb_0:FRAMING_ERR</crossprobe>
   </drc>
-  <drc>
-    <status>C:\Microsemi\Libero_SoC_v11.9\Designer/data/drcreport\warn.png</status>
-    <StatusMessage>Warning</StatusMessage>
-    <message>Floating Driver</message>
-    <detail>Floating output pin INFRAME_FIFO1_0:FULL</detail>
-    <crossprobe>liberoaction://cross_probe/smartdesign/top_m1/pins/INFRAME_FIFO1_0:FULL</crossprobe>
-  </drc>
 </drcreport>

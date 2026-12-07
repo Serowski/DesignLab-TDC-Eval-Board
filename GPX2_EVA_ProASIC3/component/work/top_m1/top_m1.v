@@ -1,5 +1,5 @@
 //////////////////////////////////////////////////////////////////////
-// Created by SmartDesign Mon Nov 23 21:38:30 2026
+// Created by SmartDesign Mon Dec 07 03:11:17 2026
 // Version: v11.9 SP6 11.9.6.7
 //////////////////////////////////////////////////////////////////////
 
@@ -17,6 +17,8 @@ module top_m1(
     SDO1N,
     SDO1P,
     SPISDI,
+    TDC_INT,
+    TDC_PARITY,
     // Outputs
     LCLKINN_TDC,
     LCLKINP_TDC,
@@ -39,6 +41,8 @@ input  RX;
 input  SDO1N;
 input  SDO1P;
 input  SPISDI;
+input  TDC_INT;
+input  TDC_PARITY;
 //--------------------------------------------------------------------
 // Output
 //--------------------------------------------------------------------
@@ -77,13 +81,16 @@ wire          CoreUARTapb_0_TXRDY;
 wire          falling_edge_detector_0_fifo_we;
 wire          falling_edge_detector_0_shift_reg_en;
 wire          fifo_apb_bridge_0_DATA_AVAIL;
-wire          fifo_apb_bridge_0_FIFO_RE;
+wire          fifo_apb_bridge_0_FIFO1_RE;
+wire          fifo_apb_bridge_0_FIFO1_RESET_N;
+wire   [5:0]  fifo_apb_bridge_0_FRAME_WIDTH;
 wire          FRAME1N;
 wire          FRAME1P;
 wire          INBUF_LVDS_0_Y;
 wire          INBUF_LVDS_1_Y;
 wire          INBUF_LVDS_2_Y;
 wire          INFRAME_FIFO1_0_EMPTY;
+wire          INFRAME_FIFO1_0_FULL;
 wire   [35:0] INFRAME_FIFO1_0_Q;
 wire   [31:0] INREG_CH1_0_Q;
 wire          LCLKINN_TDC_net_0;
@@ -101,6 +108,8 @@ wire          SPISDI;
 wire          SPISDO_net_0;
 wire   [7:0]  SPISS_net_0;
 wire   [0:0]  SPISS_1;
+wire          TDC_INT;
+wire          TDC_PARITY;
 wire          TX_net_0;
 wire          TX_net_1;
 wire          SPISCLKO_net_1;
@@ -143,10 +152,10 @@ wire   [31:0] PRDATAS16_const_net_0;
 //--------------------------------------------------------------------
 // Bus Interface Nets Declarations - Unequal Pin Widths
 //--------------------------------------------------------------------
-wire   [19:0] COREABC_0_APB3Initiator_PADDR;
 wire   [31:20]COREABC_0_APB3Initiator_PADDR_0_31to20;
 wire   [19:0] COREABC_0_APB3Initiator_PADDR_0_19to0;
 wire   [31:0] COREABC_0_APB3Initiator_PADDR_0;
+wire   [19:0] COREABC_0_APB3Initiator_PADDR;
 wire   [31:0] COREABC_0_APB3Initiator_PRDATA;
 wire   [7:0]  COREABC_0_APB3Initiator_PRDATA_0_7to0;
 wire   [7:0]  COREABC_0_APB3Initiator_PRDATA_0;
@@ -154,13 +163,13 @@ wire   [31:8] COREABC_0_APB3Initiator_PWDATA_0_31to8;
 wire   [7:0]  COREABC_0_APB3Initiator_PWDATA_0_7to0;
 wire   [31:0] COREABC_0_APB3Initiator_PWDATA_0;
 wire   [7:0]  COREABC_0_APB3Initiator_PWDATA;
+wire   [31:0] CoreAPB3_0_APBmslave0_PADDR;
 wire   [6:0]  CoreAPB3_0_APBmslave0_PADDR_0_6to0;
 wire   [6:0]  CoreAPB3_0_APBmslave0_PADDR_0;
 wire   [4:0]  CoreAPB3_0_APBmslave0_PADDR_1_4to0;
 wire   [4:0]  CoreAPB3_0_APBmslave0_PADDR_1;
 wire   [7:0]  CoreAPB3_0_APBmslave0_PADDR_2_7to0;
 wire   [7:0]  CoreAPB3_0_APBmslave0_PADDR_2;
-wire   [31:0] CoreAPB3_0_APBmslave0_PADDR;
 wire   [31:8] CoreAPB3_0_APBmslave0_PRDATA_0_31to8;
 wire   [7:0]  CoreAPB3_0_APBmslave0_PRDATA_0_7to0;
 wire   [31:0] CoreAPB3_0_APBmslave0_PRDATA_0;
@@ -306,18 +315,18 @@ top_m1_COREABC_0_COREABC #(
         .APB_TIMEOUT_COUNT   ( 80 ),
         .DEBUG               ( 1 ),
         .EN_ACM              ( 0 ),
-        .EN_ADD              ( 1 ),
+        .EN_ADD              ( 0 ),
         .EN_ALURAM           ( 0 ),
         .EN_AND              ( 1 ),
         .EN_CALL             ( 0 ),
         .EN_DATAM            ( 2 ),
-        .EN_INC              ( 1 ),
+        .EN_INC              ( 0 ),
         .EN_INDIRECT         ( 0 ),
         .EN_INT              ( 0 ),
-        .EN_IOREAD           ( 1 ),
-        .EN_IOWRT            ( 1 ),
+        .EN_IOREAD           ( 0 ),
+        .EN_IOWRT            ( 0 ),
         .EN_MULT             ( 0 ),
-        .EN_OR               ( 1 ),
+        .EN_OR               ( 0 ),
         .EN_PUSH             ( 0 ),
         .EN_RAM              ( 0 ),
         .EN_RAM_ECC          ( 0 ),
@@ -579,13 +588,12 @@ CoreUARTapb_0(
         );
 
 //--------falling_edge_detector
-falling_edge_detector #( 
-        .FRAME_WIDTH ( 32 ) )
-falling_edge_detector_0(
+falling_edge_detector falling_edge_detector_0(
         // Inputs
         .clk          ( CLKINT_0_Y ),
         .reset_n      ( COREABC_0_PRESETN ),
         .frame_sig    ( INBUF_LVDS_1_Y ),
+        .frame_width  ( fifo_apb_bridge_0_FRAME_WIDTH ),
         // Outputs
         .fifo_we      ( falling_edge_detector_0_fifo_we ),
         .shift_reg_en ( falling_edge_detector_0_shift_reg_en ) 
@@ -594,21 +602,26 @@ falling_edge_detector_0(
 //--------fifo_apb_bridge
 fifo_apb_bridge fifo_apb_bridge_0(
         // Inputs
-        .PCLK       ( PLL_clock_0_GLA ),
-        .PRESETN    ( COREABC_0_PRESETN ),
-        .PSEL       ( CoreAPB3_0_APBmslave2_PSELx ),
-        .PENABLE    ( CoreAPB3_0_APBmslave0_PENABLE ),
-        .PWRITE     ( CoreAPB3_0_APBmslave0_PWRITE ),
-        .FIFO_EMPTY ( INFRAME_FIFO1_0_EMPTY ),
-        .PADDR      ( CoreAPB3_0_APBmslave0_PADDR_2 ),
-        .PWDATA     ( CoreAPB3_0_APBmslave0_PWDATA_2 ),
-        .FIFO_Q     ( INFRAME_FIFO1_0_Q ),
+        .PCLK          ( PLL_clock_0_GLA ),
+        .PRESETN       ( COREABC_0_PRESETN ),
+        .PSEL          ( CoreAPB3_0_APBmslave2_PSELx ),
+        .PENABLE       ( CoreAPB3_0_APBmslave0_PENABLE ),
+        .PWRITE        ( CoreAPB3_0_APBmslave0_PWRITE ),
+        .FIFO1_EMPTY   ( INFRAME_FIFO1_0_EMPTY ),
+        .FIFO1_FULL    ( INFRAME_FIFO1_0_FULL ),
+        .TDC_INT       ( TDC_INT ),
+        .TDC_PARITY    ( TDC_PARITY ),
+        .PADDR         ( CoreAPB3_0_APBmslave0_PADDR_2 ),
+        .PWDATA        ( CoreAPB3_0_APBmslave0_PWDATA_2 ),
+        .FIFO1_Q       ( INFRAME_FIFO1_0_Q ),
         // Outputs
-        .PREADY     ( CoreAPB3_0_APBmslave2_PREADY ),
-        .PSLVERR    ( CoreAPB3_0_APBmslave2_PSLVERR ),
-        .FIFO_RE    ( fifo_apb_bridge_0_FIFO_RE ),
-        .DATA_AVAIL ( fifo_apb_bridge_0_DATA_AVAIL ),
-        .PRDATA     ( CoreAPB3_0_APBmslave2_PRDATA ) 
+        .PREADY        ( CoreAPB3_0_APBmslave2_PREADY ),
+        .PSLVERR       ( CoreAPB3_0_APBmslave2_PSLVERR ),
+        .FIFO1_RE      ( fifo_apb_bridge_0_FIFO1_RE ),
+        .FIFO1_RESET_N ( fifo_apb_bridge_0_FIFO1_RESET_N ),
+        .DATA_AVAIL    ( fifo_apb_bridge_0_DATA_AVAIL ),
+        .PRDATA        ( CoreAPB3_0_APBmslave2_PRDATA ),
+        .FRAME_WIDTH   ( fifo_apb_bridge_0_FRAME_WIDTH ) 
         );
 
 //--------INBUF_LVDS
@@ -642,13 +655,13 @@ INBUF_LVDS INBUF_LVDS_2(
 INFRAME_FIFO1 INFRAME_FIFO1_0(
         // Inputs
         .WE     ( falling_edge_detector_0_fifo_we ),
-        .RE     ( fifo_apb_bridge_0_FIFO_RE ),
+        .RE     ( fifo_apb_bridge_0_FIFO1_RE ),
         .WCLOCK ( CLKINT_0_Y ),
         .RCLOCK ( PLL_clock_0_GLA ),
-        .RESET  ( COREABC_0_PRESETN ),
+        .RESET  ( fifo_apb_bridge_0_FIFO1_RESET_N ),
         .DATA   ( CH1_ID_0_ID_DATA_O ),
         // Outputs
-        .FULL   (  ),
+        .FULL   ( INFRAME_FIFO1_0_FULL ),
         .EMPTY  ( INFRAME_FIFO1_0_EMPTY ),
         .Q      ( INFRAME_FIFO1_0_Q ) 
         );

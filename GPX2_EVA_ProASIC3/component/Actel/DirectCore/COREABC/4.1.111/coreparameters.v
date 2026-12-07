@@ -1,5 +1,5 @@
 //--------------------------------------------------------------------
-// Created by Microsemi SmartDesign Mon Nov 23 21:38:30 2026
+// Created by Microsemi SmartDesign Mon Dec 07 03:11:17 2026
 // Parameters for COREABC
 //--------------------------------------------------------------------
 
@@ -38,15 +38,31 @@ $LOOP
     WAIT UNTIL INPUT0
 
     APBREAD 1 0x04
-    BITTST 5
-    JUMP IFNOTZERO $OPC_POWER
-    BITTST 7
-    JUMP IFNOTZERO $OPC_WR_CONFIG
-    BITTST 4
-    JUMP IFNOTZERO $OPC_INIT
-    BITTST 6 
-    JUMP IFNOTZERO $OPC_RD_CONFIG
-  
+    CMP DAT 0x30
+    JUMP IFZERO $OPC_POWER
+    CMP DAT 0x80
+    JUMP IFZERO $OPC_WR_CONFIG
+    CMP DAT 0x18
+    JUMP IFZERO $OPC_INIT
+    CMP DAT 0x40 
+    JUMP IFZERO $OPC_RD_CONFIG
+    CMP DAT 0x02
+    JUMP IFZERO $CMD_RESET_FIFO
+    CMP DAT 0x03
+    JUMP IFZERO $CMD_STATUS
+
+    JUMP $LOOP
+
+$CMD_RESET_FIFO
+    APBWRT DAT 2 0x00 0x02
+    JUMP $LOOP
+
+$CMD_STATUS
+    WAIT UNTIL INPUT1
+    APBWRT DAT 1 0x00 0x04
+    APBREAD 2 0x00
+    WAIT UNTIL INPUT1
+    APBWRT ACC 1 0x00
     JUMP $LOOP
 
 $OPC_POWER
@@ -64,8 +80,24 @@ $OPC_WR_CONFIG
     APBWRT DAT 0 0x24 0x01
     // Send spiopc_write_config opcode
     APBWRT DAT 0 0x0C 0x80
+
+    // Byte 0
+    WAIT IFNOT INPUT0
+    APBREAD 1 0x04
+    APBWRT ACC 0 0x0C
+    // Byte 1 
+    WAIT IFNOT INPUT0
+    APBREAD 1 0x04
+    APBWRT ACC 0 0x0C
+    // Byte 2 
+    WAIT IFNOT INPUT0
+    APBREAD 1 0x04
+    APBWRT ACC 0 0x0C
+    // Write byte 2 to fifo_apb_bridge
+    APBWRT ACC 2 0x18
+
     // Setup counter
-    LOADZ DAT 0x10    
+    LOADZ DAT 0x0D    
 $CONFIG_BYTES
         WAIT UNTIL INPUT0
         APBREAD 1 0x04
@@ -93,6 +125,7 @@ $WAIT_SPI_WRITE
     APBREAD 0 0x20
     BITTST 7
     JUMP IFNOTZERO $WAIT_SPI_WRITE
+    APBWRT DAT 2 0x00 0x02
     JUMP $STREAM_FIFO
 
 
@@ -121,6 +154,10 @@ $WAIT_SPI_DONE
     JUMP IFNOTZERO $WAIT_SPI_DONE
     // Omit the first byte read during OPCODE transmission
     APBREAD 0 0x08
+
+    WAIT UNTIL INPUT1
+    APBWRT DAT 1 0x00 0x41
+
     // Read 17 bytes of config from RX FIFO
     LOADZ DAT 0x11
 $READ_BYTES    
@@ -141,18 +178,18 @@ parameter CODEHEXDUMP = "";
 parameter CODEHEXDUMP2 = "";
 parameter DEBUG = 1;
 parameter EN_ACM = 0;
-parameter EN_ADD = 1;
+parameter EN_ADD = 0;
 parameter EN_ALURAM = 0;
 parameter EN_AND = 1;
 parameter EN_CALL = 0;
 parameter EN_DATAM = 2;
-parameter EN_INC = 1;
+parameter EN_INC = 0;
 parameter EN_INDIRECT = 0;
 parameter EN_INT = 0;
-parameter EN_IOREAD = 1;
-parameter EN_IOWRT = 1;
+parameter EN_IOREAD = 0;
+parameter EN_IOWRT = 0;
 parameter EN_MULT = 0;
-parameter EN_OR = 1;
+parameter EN_OR = 0;
 parameter EN_PUSH = 0;
 parameter EN_RAM = 0;
 parameter EN_RAM_ECC = 0;

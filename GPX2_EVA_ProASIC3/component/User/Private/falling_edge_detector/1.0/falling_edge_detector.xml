@@ -24,6 +24,12 @@
         <spirit:direction>in</spirit:direction>
       </spirit:signal>
       <spirit:signal>
+        <spirit:name>frame_width</spirit:name>
+        <spirit:direction>in</spirit:direction>
+        <spirit:left>5</spirit:left>
+        <spirit:right>0</spirit:right>
+      </spirit:signal>
+      <spirit:signal>
         <spirit:name>fifo_we</spirit:name>
         <spirit:direction>out</spirit:direction>
       </spirit:signal>
@@ -33,7 +39,6 @@
       </spirit:signal>
     </spirit:signals>
     <spirit:hwParameters>
-      <spirit:hwParameter spirit:id="FRAME_WIDTH" spirit:name="FRAME_WIDTH" spirit:prompt="FRAME_WIDTH:" spirit:dataType="int" spirit:resolve="user">32</spirit:hwParameter>
     </spirit:hwParameters>
   </spirit:hwModel>
   <spirit:choices>

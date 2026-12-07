@@ -62,15 +62,17 @@ module top_m1_COREABC_0_INSTRUCTIONS (ADDRESS, INSTRUCTION);
 parameter Label_INIT_SYSTEM = 0;
 parameter Label_STREAM_FIFO = 2;
 parameter Label_LOOP = 21;
-parameter Label_OPC_POWER = 32;
-parameter Label_OPC_WR_CONFIG = 35;
-parameter Label_CONFIG_BYTES = 39;
-parameter Label_OPC_INIT = 49;
-parameter Label_WAIT_SPI_WRITE = 51;
-parameter Label_OPC_RD_CONFIG = 55;
-parameter Label_FILL_TX_FIFO = 60;
-parameter Label_WAIT_SPI_DONE = 65;
-parameter Label_READ_BYTES = 70;
+parameter Label_CMD_RESET_FIFO = 36;
+parameter Label_CMD_STATUS = 38;
+parameter Label_OPC_POWER = 44;
+parameter Label_OPC_WR_CONFIG = 47;
+parameter Label_CONFIG_BYTES = 61;
+parameter Label_OPC_INIT = 71;
+parameter Label_WAIT_SPI_WRITE = 73;
+parameter Label_OPC_RD_CONFIG = 78;
+parameter Label_FILL_TX_FIFO = 83;
+parameter Label_WAIT_SPI_DONE = 88;
+parameter Label_READ_BYTES = 95;
     // These are the procedure calls to create the instruction sequence
     always @(ADDRESS)
     begin : UROM
@@ -119,87 +121,118 @@ parameter Label_READ_BYTES = 70;
       // $LOOP
       21 : INS <= doins3( iWAIT, iIFNOT, iINPUT0);
       22 : INS <= doins3( iAPBREAD, 1, 32'h00000004);
-      23 : INS <= doins2( iBITTST, 5);
-      24 : INS <= doins4( iJUMP, iIFNOT, iZERO, Label_OPC_POWER);
-      25 : INS <= doins2( iBITTST, 7);
-      26 : INS <= doins4( iJUMP, iIFNOT, iZERO, Label_OPC_WR_CONFIG);
-      27 : INS <= doins2( iBITTST, 4);
-      28 : INS <= doins4( iJUMP, iIFNOT, iZERO, Label_OPC_INIT);
-      29 : INS <= doins2( iBITTST, 6);
-      30 : INS <= doins4( iJUMP, iIFNOT, iZERO, Label_OPC_RD_CONFIG);
-      31 : INS <= doins2( iJUMP, Label_LOOP);
+      23 : INS <= doins3( iCMP, iDAT, 32'h00000030);
+      24 : INS <= doins4( iJUMP, iIF, iZERO, Label_OPC_POWER);
+      25 : INS <= doins3( iCMP, iDAT, 32'h00000080);
+      26 : INS <= doins4( iJUMP, iIF, iZERO, Label_OPC_WR_CONFIG);
+      27 : INS <= doins3( iCMP, iDAT, 32'h00000018);
+      28 : INS <= doins4( iJUMP, iIF, iZERO, Label_OPC_INIT);
+      29 : INS <= doins3( iCMP, iDAT, 32'h00000040);
+      30 : INS <= doins4( iJUMP, iIF, iZERO, Label_OPC_RD_CONFIG);
+      31 : INS <= doins3( iCMP, iDAT, 32'h00000002);
+      32 : INS <= doins4( iJUMP, iIF, iZERO, Label_CMD_RESET_FIFO);
+      33 : INS <= doins3( iCMP, iDAT, 32'h00000003);
+      34 : INS <= doins4( iJUMP, iIF, iZERO, Label_CMD_STATUS);
+      35 : INS <= doins2( iJUMP, Label_LOOP);
+      // $CMD_RESET_FIFO
+      36 : INS <= doins5( iAPBWRT, iDAT, 2, 32'h00000000, 32'h00000002);
+      37 : INS <= doins2( iJUMP, Label_LOOP);
+      // $CMD_STATUS
+      38 : INS <= doins3( iWAIT, iIFNOT, iINPUT1);
+      39 : INS <= doins5( iAPBWRT, iDAT, 1, 32'h00000000, 32'h00000004);
+      40 : INS <= doins3( iAPBREAD, 2, 32'h00000000);
+      41 : INS <= doins3( iWAIT, iIFNOT, iINPUT1);
+      42 : INS <= doins4( iAPBWRT, iACC, 1, 32'h00000000);
+      43 : INS <= doins2( iJUMP, Label_LOOP);
       // $OPC_POWER
       //   Set SPISS
-      32 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000024, 32'h00000001);
+      44 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000024, 32'h00000001);
       //   Send spiopc_power opcode 
-      33 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000028, 32'h00000030);
-      34 : INS <= doins2( iJUMP, Label_LOOP);
+      45 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000028, 32'h00000030);
+      46 : INS <= doins2( iJUMP, Label_LOOP);
       // $OPC_WR_CONFIG
       //   Halt CoreSPI
-      35 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000000, 32'h00000002);
+      47 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000000, 32'h00000002);
       //   Set SPISS
-      36 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000024, 32'h00000001);
+      48 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000024, 32'h00000001);
       //   Send spiopc_write_config opcode
-      37 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h0000000C, 32'h00000080);
+      49 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h0000000C, 32'h00000080);
+      //   Byte 0
+      50 : INS <= doins3( iWAIT, iIFNOT, iINPUT0);
+      51 : INS <= doins3( iAPBREAD, 1, 32'h00000004);
+      52 : INS <= doins4( iAPBWRT, iACC, 0, 32'h0000000C);
+      //   Byte 1 
+      53 : INS <= doins3( iWAIT, iIFNOT, iINPUT0);
+      54 : INS <= doins3( iAPBREAD, 1, 32'h00000004);
+      55 : INS <= doins4( iAPBWRT, iACC, 0, 32'h0000000C);
+      //   Byte 2 
+      56 : INS <= doins3( iWAIT, iIFNOT, iINPUT0);
+      57 : INS <= doins3( iAPBREAD, 1, 32'h00000004);
+      58 : INS <= doins4( iAPBWRT, iACC, 0, 32'h0000000C);
+      //   Write byte 2 to fifo_apb_bridge
+      59 : INS <= doins4( iAPBWRT, iACC, 2, 32'h00000018);
       //   Setup counter
-      38 : INS <= doins3( iLOADZ, iDAT, 32'h00000010);
+      60 : INS <= doins3( iLOADZ, iDAT, 32'h0000000D);
       // $CONFIG_BYTES
-      39 : INS <= doins3( iWAIT, iIFNOT, iINPUT0);
-      40 : INS <= doins3( iAPBREAD, 1, 32'h00000004);
-      41 : INS <= doins4( iAPBWRT, iACC, 0, 32'h0000000C);
-      42 : INS <= doins1( iDECZ);
-      43 : INS <= doins4( iJUMP, iIFNOT, iZZERO, Label_CONFIG_BYTES);
-      44 : INS <= doins3( iWAIT, iIFNOT, iINPUT0);
-      45 : INS <= doins3( iAPBREAD, 1, 32'h00000004);
-      46 : INS <= doins4( iAPBWRT, iACC, 0, 32'h00000028);
+      61 : INS <= doins3( iWAIT, iIFNOT, iINPUT0);
+      62 : INS <= doins3( iAPBREAD, 1, 32'h00000004);
+      63 : INS <= doins4( iAPBWRT, iACC, 0, 32'h0000000C);
+      64 : INS <= doins1( iDECZ);
+      65 : INS <= doins4( iJUMP, iIFNOT, iZZERO, Label_CONFIG_BYTES);
+      66 : INS <= doins3( iWAIT, iIFNOT, iINPUT0);
+      67 : INS <= doins3( iAPBREAD, 1, 32'h00000004);
+      68 : INS <= doins4( iAPBWRT, iACC, 0, 32'h00000028);
       //   Enable CoreSPI back
-      47 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000000, 32'h00000043);
-      48 : INS <= doins2( iJUMP, Label_LOOP);
+      69 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000000, 32'h00000043);
+      70 : INS <= doins2( iJUMP, Label_LOOP);
       // $OPC_INIT
       //   Set SPISS
-      49 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000024, 32'h00000001);
+      71 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000024, 32'h00000001);
       //   Send spiopc_init opcode
-      50 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000028, 32'h00000018);
+      72 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000028, 32'h00000018);
       // $WAIT_SPI_WRITE
       //   Wait for SPI to finish transmission
-      51 : INS <= doins3( iAPBREAD, 0, 32'h00000020);
-      52 : INS <= doins2( iBITTST, 7);
-      53 : INS <= doins4( iJUMP, iIFNOT, iZERO, Label_WAIT_SPI_WRITE);
-      54 : INS <= doins2( iJUMP, Label_STREAM_FIFO);
+      73 : INS <= doins3( iAPBREAD, 0, 32'h00000020);
+      74 : INS <= doins2( iBITTST, 7);
+      75 : INS <= doins4( iJUMP, iIFNOT, iZERO, Label_WAIT_SPI_WRITE);
+      76 : INS <= doins5( iAPBWRT, iDAT, 2, 32'h00000000, 32'h00000002);
+      77 : INS <= doins2( iJUMP, Label_STREAM_FIFO);
       // $OPC_RD_CONFIG
       //   Clear RX FIFO
-      55 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h0000001C, 32'h00000001);
+      78 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h0000001C, 32'h00000001);
       //   Halt CoreSPI
-      56 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000000, 32'h00000002);
+      79 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000000, 32'h00000002);
       //   Set SPISS
-      57 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000024, 32'h00000001);
+      80 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000024, 32'h00000001);
       //   Send spiopc_read_config opcode
-      58 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h0000000C, 32'h00000040);
+      81 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h0000000C, 32'h00000040);
       //   Setup counter to fill the TX FIFO
-      59 : INS <= doins3( iLOADZ, iDAT, 32'h00000010);
+      82 : INS <= doins3( iLOADZ, iDAT, 32'h00000010);
       // $FILL_TX_FIFO
-      60 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h0000000C, 32'h00000000);
-      61 : INS <= doins1( iDECZ);
-      62 : INS <= doins4( iJUMP, iIFNOT, iZZERO, Label_FILL_TX_FIFO);
-      63 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000028, 32'h00000000);
+      83 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h0000000C, 32'h00000000);
+      84 : INS <= doins1( iDECZ);
+      85 : INS <= doins4( iJUMP, iIFNOT, iZZERO, Label_FILL_TX_FIFO);
+      86 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000028, 32'h00000000);
       //   Enable CoreSPI back to send/receive 18 bytes
-      64 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000000, 32'h00000043);
+      87 : INS <= doins5( iAPBWRT, iDAT, 0, 32'h00000000, 32'h00000043);
       // $WAIT_SPI_DONE
       //   Wait for spi to finish by checking ACTIVE flag in STAT register
-      65 : INS <= doins3( iAPBREAD, 0, 32'h00000020);
-      66 : INS <= doins2( iBITTST, 7);
-      67 : INS <= doins4( iJUMP, iIFNOT, iZERO, Label_WAIT_SPI_DONE);
+      88 : INS <= doins3( iAPBREAD, 0, 32'h00000020);
+      89 : INS <= doins2( iBITTST, 7);
+      90 : INS <= doins4( iJUMP, iIFNOT, iZERO, Label_WAIT_SPI_DONE);
       //   Omit the first byte read during OPCODE transmission
-      68 : INS <= doins3( iAPBREAD, 0, 32'h00000008);
+      91 : INS <= doins3( iAPBREAD, 0, 32'h00000008);
+      92 : INS <= doins3( iWAIT, iIFNOT, iINPUT1);
+      93 : INS <= doins5( iAPBWRT, iDAT, 1, 32'h00000000, 32'h00000041);
       //   Read 17 bytes of config from RX FIFO
-      69 : INS <= doins3( iLOADZ, iDAT, 32'h00000011);
+      94 : INS <= doins3( iLOADZ, iDAT, 32'h00000011);
       // $READ_BYTES
-      70 : INS <= doins3( iWAIT, iIFNOT, iINPUT1);
-      71 : INS <= doins3( iAPBREAD, 0, 32'h00000008);
-      72 : INS <= doins4( iAPBWRT, iACC, 1, 32'h00000000);
-      73 : INS <= doins1( iDECZ);
-      74 : INS <= doins4( iJUMP, iIFNOT, iZZERO, Label_READ_BYTES);
-      75 : INS <= doins2( iJUMP, Label_LOOP);
+      95 : INS <= doins3( iWAIT, iIFNOT, iINPUT1);
+      96 : INS <= doins3( iAPBREAD, 0, 32'h00000008);
+      97 : INS <= doins4( iAPBWRT, iACC, 1, 32'h00000000);
+      98 : INS <= doins1( iDECZ);
+      99 : INS <= doins4( iJUMP, iIFNOT, iZZERO, Label_READ_BYTES);
+      100 : INS <= doins2( iJUMP, Label_LOOP);
       default  : INS <= doins1(iNOP) ;
    endcase
                         end
