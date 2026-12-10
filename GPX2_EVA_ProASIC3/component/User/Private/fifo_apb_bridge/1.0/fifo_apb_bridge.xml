@@ -103,6 +103,72 @@
         <spirit:direction>out</spirit:direction>
       </spirit:signal>
       <spirit:signal>
+        <spirit:name>FIFO2_Q</spirit:name>
+        <spirit:direction>in</spirit:direction>
+        <spirit:left>35</spirit:left>
+        <spirit:right>0</spirit:right>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO2_EMPTY</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO2_FULL</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO2_RE</spirit:name>
+        <spirit:direction>out</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO2_RESET_N</spirit:name>
+        <spirit:direction>out</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO3_Q</spirit:name>
+        <spirit:direction>in</spirit:direction>
+        <spirit:left>35</spirit:left>
+        <spirit:right>0</spirit:right>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO3_EMPTY</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO3_FULL</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO3_RE</spirit:name>
+        <spirit:direction>out</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO3_RESET_N</spirit:name>
+        <spirit:direction>out</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO4_Q</spirit:name>
+        <spirit:direction>in</spirit:direction>
+        <spirit:left>35</spirit:left>
+        <spirit:right>0</spirit:right>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO4_EMPTY</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO4_FULL</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO4_RE</spirit:name>
+        <spirit:direction>out</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FIFO4_RESET_N</spirit:name>
+        <spirit:direction>out</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
         <spirit:name>TDC_INT</spirit:name>
         <spirit:direction>in</spirit:direction>
       </spirit:signal>
@@ -115,9 +181,13 @@
         <spirit:direction>out</spirit:direction>
       </spirit:signal>
       <spirit:signal>
-        <spirit:name>FRAME_WIDTH</spirit:name>
+        <spirit:name>DDR_MODE</spirit:name>
         <spirit:direction>out</spirit:direction>
-        <spirit:left>5</spirit:left>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>FRAME_CYCLES_M2</spirit:name>
+        <spirit:direction>out</spirit:direction>
+        <spirit:left>4</spirit:left>
         <spirit:right>0</spirit:right>
       </spirit:signal>
     </spirit:signals>

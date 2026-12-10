@@ -11,51 +11,76 @@
     <hdl-type>Verilog</hdl-type>
     <project-description>
     </project-description>
-    <location>C:/Users/kamil/OneDrive/Pulpit/claude_system/GPX2_EVA_ProASIC3/component/work/top_m1</location>
-    <state>GENERATED ( Mon Dec 07 03:11:22 2026 )</state>
+    <location>C:/Users/kamil/OneDrive/Pulpit/curent_50mhz_glb/GPX2_EVA_ProASIC3/component/work/top_m1</location>
+    <state>GENERATED ( Wed Dec 09 16:32:34 2026 )</state>
     <swide-toolchain>SoftConsole workspace has not been generated</swide-toolchain>
   </project-settings>
   <site-map>
   </site-map>
   <fileset>
     <name>HDL File(s)</name>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\corespi.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi_chanctrl.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi_clockmux.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi_control.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi_fifo.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi_rf.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\coreparameters_tgi.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\acmtable.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\coreabc.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\debugblk.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\instructions.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\instructnvm_bb.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\instructram.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\iram512x9_pa3.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\ram128x8_rtl.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\ram256x16_pa3.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\ram256x8_rtl.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\ramblocks.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\support.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\Clock_gen.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\CoreUART.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\CoreUARTapb.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\fifo_256x8.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\Rx_async.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\Tx_async.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\component\work\top_m1\top_m1.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\hdl\CH1_ID.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\hdl\falling_edge_detector.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\hdl\fifo_apb_bridge.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\smartgen\INFRAME_FIFO1\INFRAME_FIFO1.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\smartgen\INREG_CH1\INREG_CH1.v</file>
-    <file>C:\Users\kamil\OneDrive\Pulpit\claude_system\GPX2_EVA_ProASIC3\smartgen\PLL_clock\PLL_clock.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_iaddr_reg.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3_muxptob3.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\corespi.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi_chanctrl.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi_clockmux.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi_control.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi_fifo.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi_rf.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\coreparameters_tgi.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\acmtable.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\coreabc.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\debugblk.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\instructions.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\instructnvm_bb.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\instructram.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\iram512x9_pa3.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\ram128x8_rtl.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\ram256x16_pa3.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\ram256x8_rtl.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\ramblocks.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\support.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\Clock_gen.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\CoreUART.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\CoreUARTapb.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\fifo_256x8.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\Rx_async.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\Tx_async.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\component\work\top_m1\top_m1.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\hdl\CH_ID.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\hdl\falling_edge_detector.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\hdl\fifo_apb_bridge.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\hdl\lvds_rx_channel.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\smartgen\INFRAME_FIFO1\INFRAME_FIFO1.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\smartgen\INFRAME_FIFO2\INFRAME_FIFO2.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\smartgen\INFRAME_FIFO3\INFRAME_FIFO3.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\smartgen\INFRAME_FIFO4\INFRAME_FIFO4.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\smartgen\INREG_CH1\INREG_CH1.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\smartgen\INREG_CH2\INREG_CH2.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\smartgen\INREG_CH3\INREG_CH3.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\smartgen\INREG_CH4\INREG_CH4.v</file>
+    <file>C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3\smartgen\PLL_clock\PLL_clock.v</file>
   </fileset>
+  <io>
+    <port-name>LCLKOUTP_TDC</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
+    <port-name>SDO3P</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
+    <port-name>LCLKOUTN_TDC</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
   <io>
     <port-name>SPISS</port-name>
     <direction>OUT</direction>
@@ -69,7 +94,13 @@
     <io-standard>LVCMOS15</io-standard>
   </io>
   <io>
-    <port-name>LCLKOUTP_TDC</port-name>
+    <port-name>TDC_PARITY</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
+    <port-name>SDO3N</port-name>
     <direction>IN</direction>
     <pin-number>-</pin-number>
     <io-standard>LVCMOS15</io-standard>
@@ -81,7 +112,13 @@
     <io-standard>LVCMOS15</io-standard>
   </io>
   <io>
-    <port-name>LCLKOUTN_TDC</port-name>
+    <port-name>TDC_INT</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
+    <port-name>FRAME3P</port-name>
     <direction>IN</direction>
     <pin-number>-</pin-number>
     <io-standard>LVCMOS15</io-standard>
@@ -94,6 +131,30 @@
   </io>
   <io>
     <port-name>RX</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
+    <port-name>FRAME4N</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
+    <port-name>FRAME4P</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
+    <port-name>FRAME2P</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
+    <port-name>FRAME2N</port-name>
     <direction>IN</direction>
     <pin-number>-</pin-number>
     <io-standard>LVCMOS15</io-standard>
@@ -129,6 +190,12 @@
     <io-standard>LVCMOS15</io-standard>
   </io>
   <io>
+    <port-name>FRAME3N</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
     <port-name>TX</port-name>
     <direction>OUT</direction>
     <pin-number>-</pin-number>
@@ -141,13 +208,19 @@
     <io-standard>LVCMOS15</io-standard>
   </io>
   <io>
-    <port-name>TDC_PARITY</port-name>
+    <port-name>SDO2N</port-name>
     <direction>IN</direction>
     <pin-number>-</pin-number>
     <io-standard>LVCMOS15</io-standard>
   </io>
   <io>
-    <port-name>TDC_INT</port-name>
+    <port-name>SDO2P</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
+  <io>
+    <port-name>SDO4N</port-name>
     <direction>IN</direction>
     <pin-number>-</pin-number>
     <io-standard>LVCMOS15</io-standard>
@@ -164,8 +237,23 @@
     <pin-number>-</pin-number>
     <io-standard>LVCMOS15</io-standard>
   </io>
+  <io>
+    <port-name>SDO4P</port-name>
+    <direction>IN</direction>
+    <pin-number>-</pin-number>
+    <io-standard>LVCMOS15</io-standard>
+  </io>
   <core>
-    <core-name>CH1_ID_0</core-name>
+    <core-name>CH_ID_0</core-name>
+  </core>
+  <core>
+    <core-name>CH_ID_1</core-name>
+  </core>
+  <core>
+    <core-name>CH_ID_2</core-name>
+  </core>
+  <core>
+    <core-name>CH_ID_3</core-name>
   </core>
   <core type="AdlibModule">
     <core-type>AdlibModule</core-type>
@@ -933,9 +1021,6 @@ The CoreAPB3 component implements an APB3 (AMBA3 APB) fabric, which is backwards
     <core-name>CoreUARTapb_0</core-name>
   </core>
   <core>
-    <core-name>falling_edge_detector_0</core-name>
-  </core>
-  <core>
     <core-name>fifo_apb_bridge_0</core-name>
   </core>
   <core type="AdlibModule">
@@ -953,17 +1038,71 @@ The CoreAPB3 component implements an APB3 (AMBA3 APB) fabric, which is backwards
     <core-exttype>INBUF_LVDS</core-exttype>
     <core-name>INBUF_LVDS_2</core-name>
   </core>
+  <core type="AdlibModule">
+    <core-type>AdlibModule</core-type>
+    <core-exttype>INBUF_LVDS</core-exttype>
+    <core-name>INBUF_LVDS_3</core-name>
+  </core>
+  <core type="AdlibModule">
+    <core-type>AdlibModule</core-type>
+    <core-exttype>INBUF_LVDS</core-exttype>
+    <core-name>INBUF_LVDS_4</core-name>
+  </core>
+  <core type="AdlibModule">
+    <core-type>AdlibModule</core-type>
+    <core-exttype>INBUF_LVDS</core-exttype>
+    <core-name>INBUF_LVDS_5</core-name>
+  </core>
+  <core type="AdlibModule">
+    <core-type>AdlibModule</core-type>
+    <core-exttype>INBUF_LVDS</core-exttype>
+    <core-name>INBUF_LVDS_6</core-name>
+  </core>
+  <core type="AdlibModule">
+    <core-type>AdlibModule</core-type>
+    <core-exttype>INBUF_LVDS</core-exttype>
+    <core-name>INBUF_LVDS_7</core-name>
+  </core>
+  <core type="AdlibModule">
+    <core-type>AdlibModule</core-type>
+    <core-exttype>INBUF_LVDS</core-exttype>
+    <core-name>INBUF_LVDS_8</core-name>
+  </core>
   <core type="ComponentModule">
     <core-type>ComponentModule</core-type>
     <core-exttype>SmartGen</core-exttype>
-    <core-location>C:/Users/kamil/OneDrive/Pulpit/claude_system/GPX2_EVA_ProASIC3/smartgen/INFRAME_FIFO1</core-location>
+    <core-location>C:/Users/kamil/OneDrive/Pulpit/curent_50mhz_glb/GPX2_EVA_ProASIC3/smartgen/INFRAME_FIFO1</core-location>
     <core-name>INFRAME_FIFO1_0</core-name>
   </core>
   <core type="ComponentModule">
     <core-type>ComponentModule</core-type>
     <core-exttype>SmartGen</core-exttype>
-    <core-location>C:/Users/kamil/OneDrive/Pulpit/claude_system/GPX2_EVA_ProASIC3/smartgen/INREG_CH1</core-location>
-    <core-name>INREG_CH1_0</core-name>
+    <core-location>C:/Users/kamil/OneDrive/Pulpit/curent_50mhz_glb/GPX2_EVA_ProASIC3/smartgen/INFRAME_FIFO2</core-location>
+    <core-name>INFRAME_FIFO2_0</core-name>
+  </core>
+  <core type="ComponentModule">
+    <core-type>ComponentModule</core-type>
+    <core-exttype>SmartGen</core-exttype>
+    <core-location>C:/Users/kamil/OneDrive/Pulpit/curent_50mhz_glb/GPX2_EVA_ProASIC3/smartgen/INFRAME_FIFO3</core-location>
+    <core-name>INFRAME_FIFO3_0</core-name>
+  </core>
+  <core type="ComponentModule">
+    <core-type>ComponentModule</core-type>
+    <core-exttype>SmartGen</core-exttype>
+    <core-location>C:/Users/kamil/OneDrive/Pulpit/curent_50mhz_glb/GPX2_EVA_ProASIC3/smartgen/INFRAME_FIFO4</core-location>
+    <core-name>INFRAME_FIFO4_0</core-name>
+  </core>
+  <core>
+    <core-name>lvds_rx_channel_0</core-name>
+  </core>
+  <core>
+    <core-name>lvds_rx_channel_1</core-name>
+  </core>
+  <core>
+    <core-name>lvds_rx_channel_2</core-name>
+  </core>
+  <core>
+    <core-name>lvds_rx_channel_3</core-name>
   </core>
   <core type="AdlibModule">
     <core-type>AdlibModule</core-type>
@@ -973,7 +1112,7 @@ The CoreAPB3 component implements an APB3 (AMBA3 APB) fabric, which is backwards
   <core type="ComponentModule">
     <core-type>ComponentModule</core-type>
     <core-exttype>SmartGen</core-exttype>
-    <core-location>C:/Users/kamil/OneDrive/Pulpit/claude_system/GPX2_EVA_ProASIC3/smartgen/PLL_clock</core-location>
+    <core-location>C:/Users/kamil/OneDrive/Pulpit/curent_50mhz_glb/GPX2_EVA_ProASIC3/smartgen/PLL_clock</core-location>
     <core-name>PLL_clock_0</core-name>
   </core>
   <firmware_core type="FirmWareModule">

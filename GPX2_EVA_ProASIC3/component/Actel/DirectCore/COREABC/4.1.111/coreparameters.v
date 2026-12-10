@@ -1,5 +1,5 @@
 //--------------------------------------------------------------------
-// Created by Microsemi SmartDesign Mon Dec 07 03:11:17 2026
+// Created by Microsemi SmartDesign Wed Dec 09 16:32:27 2026
 // Parameters for COREABC
 //--------------------------------------------------------------------
 
@@ -61,6 +61,9 @@ $CMD_STATUS
     WAIT UNTIL INPUT1
     APBWRT DAT 1 0x00 0x04
     APBREAD 2 0x00
+    WAIT UNTIL INPUT1
+    APBWRT ACC 1 0x00
+    APBREAD 2 0x1C
     WAIT UNTIL INPUT1
     APBWRT ACC 1 0x00
     JUMP $LOOP

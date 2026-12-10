@@ -20,7 +20,28 @@ module fifo_apb_bridge (
     input  wire        FIFO1_FULL,
     output reg         FIFO1_RE,
     output wire        FIFO1_RESET_N,
-    
+
+    // Interface to FIFO2
+    input  wire [35:0] FIFO2_Q,
+    input  wire        FIFO2_EMPTY,
+    input  wire        FIFO2_FULL,
+    output reg         FIFO2_RE,
+    output wire        FIFO2_RESET_N,  
+
+    // Interface to FIFO3
+    input  wire [35:0] FIFO3_Q,
+    input  wire        FIFO3_EMPTY,
+    input  wire        FIFO3_FULL,
+    output reg         FIFO3_RE,
+    output wire        FIFO3_RESET_N,
+
+    // Interface to FIFO4
+    input  wire [35:0] FIFO4_Q,
+    input  wire        FIFO4_EMPTY,
+    input  wire        FIFO4_FULL,
+    output reg         FIFO4_RE,
+    output wire        FIFO4_RESET_N,
+
     // Control flags from TDC
     input  wire        TDC_INT,
     input  wire        TDC_PARITY,
@@ -28,30 +49,47 @@ module fifo_apb_bridge (
     // Control flag to CoreABC
     output wire        DATA_AVAIL,
     
-    // Decoded Frame length to falling_edge_detector
-    output reg [5:0]  FRAME_WIDTH
+    // Decoded SDR/DDR mode and frame cycle count
+    output reg         DDR_MODE,
+    output reg  [4:0]  FRAME_CYCLES_M2
 );
     // Frame length decoder registers
     reg  [7:0] CFG_REG;
+    reg  [5:0] frame_width_q;
     reg  [5:0] stop_bits;
     reg  [5:0] ref_bits;
-    wire [5:0] raw_width = stop_bits + ref_bits;
+    wire [5:0] raw_width     = stop_bits + ref_bits;
+    wire [5:0] clamped_width = (raw_width > 6'd32) ? 6'd32 : raw_width;
+    wire [5:0] frame_cycles  = CFG_REG[5] ? {1'b0, clamped_width[5:1]} : clamped_width;
+    wire [5:0] cycles_m2     = frame_cycles - 6'd2;
 
     // Bitmask for output bytes
     reg  [35:0] bit_mask;
     wire [35:0] MASKED_FRAME;
 
-    // Outputs assignment
-    assign PREADY     = 1'b1;
-    assign PSLVERR    = 1'b0;
-    assign DATA_AVAIL = ~FIFO1_EMPTY;
-    
     // APB write commands
     wire wr_cmd = PSEL & PENABLE & PWRITE;
     reg fifo_clr;
+
+    // Round Robin signals and registers
+    wire [3:0] req         = {~FIFO4_EMPTY, ~FIFO3_EMPTY, ~FIFO2_EMPTY, ~FIFO1_EMPTY};
+    reg  [1:0] rr_ptr;
+    reg  [1:0] active_ch;
+    wire       grant_valid = req[0] | req[1] | req[2] | req[3];
+    reg  [1:0] grant_ch;
+    wire       pop_cmd     = wr_cmd & (PADDR[4:2] == 3'd0) & PWDATA[0];
+    reg [35:0] selected_q;
+
+    // Outputs assignment
+    assign PREADY     = 1'b1;
+    assign PSLVERR    = 1'b0;
+    assign DATA_AVAIL = grant_valid;
     
-    // Write 0x02 byte to address 0x00 to clear FIFO
+    // Write 0x02 byte to address 0x00 to clear all channel FIFOs
     assign FIFO1_RESET_N = PRESETN & ~fifo_clr;
+    assign FIFO2_RESET_N = PRESETN & ~fifo_clr;
+    assign FIFO3_RESET_N = PRESETN & ~fifo_clr;
+    assign FIFO4_RESET_N = PRESETN & ~fifo_clr;
 
     // TDC_INT and TDC_PARITY sync regs
     reg tdc_int_q;
@@ -60,13 +98,15 @@ module fifo_apb_bridge (
     // Reading from registers 0x04-0x14 outputs one byte from FIFO sample
     always @(*) begin
         case (PADDR[4:2])
-            3'd0:       PRDATA = {1'd0, FIFO1_FULL, ~tdc_int_q, tdc_parity_q, 3'b000, ~FIFO1_EMPTY};    // Offset 0x00: Status
+            3'd0:       PRDATA = {FIFO4_FULL, FIFO3_FULL, FIFO2_FULL, FIFO1_FULL,
+                                 ~FIFO4_EMPTY, ~FIFO3_EMPTY, ~FIFO2_EMPTY, ~FIFO1_EMPTY};               // Offset 0x00: Status B0
             3'd1:       PRDATA = MASKED_FRAME[7:0];                                                     // Offset 0x04: Byte 0 (LSB)
             3'd2:       PRDATA = MASKED_FRAME[15:8];                                                    // Offset 0x08: Byte 1
             3'd3:       PRDATA = MASKED_FRAME[23:16];                                                   // Offset 0x0C: Byte 2
             3'd4:       PRDATA = MASKED_FRAME[31:24];                                                   // Offset 0x10: Byte 3 (MSB)
-            3'd5:       PRDATA = {4'b1010, MASKED_FRAME[35:32]};                                        // Offset 0x14: Channel ID byte (todo)
+            3'd5:       PRDATA = {4'b1010, MASKED_FRAME[35:32]};                                        // Offset 0x14: Channel ID byte
             3'd6:       PRDATA = CFG_REG;                                                               // Offset 0x18: Decoded frame width
+            3'd7:       PRDATA = {6'd0, ~tdc_int_q, tdc_parity_q};                                      // Offset 0x1C: Status B1
             default:    PRDATA = 8'h00;
         endcase
     end
@@ -74,18 +114,20 @@ module fifo_apb_bridge (
     // Read register 2 from TDC config to decode frame length (default 8'h1F = 20b Stop + 12b REF_IDX)
     always @(posedge PCLK or negedge PRESETN) begin
         if(!PRESETN) begin
-            CFG_REG      <= 8'h1F;
-            FRAME_WIDTH  <= 6'd32;
-            FIFO1_RE     <= 1'b0;
-            fifo_clr     <= 1'b0;
-            tdc_int_q    <= 1'b1;
-            tdc_parity_q <= 1'b0;
+            CFG_REG         <= 8'h1F;
+            frame_width_q   <= 6'd32;
+            DDR_MODE        <= 1'b0;
+            FRAME_CYCLES_M2 <= 5'd30;
+            fifo_clr        <= 1'b0;
+            tdc_int_q       <= 1'b1;
+            tdc_parity_q    <= 1'b0;
         end else begin 
-            FIFO1_RE     <= wr_cmd & (PADDR[4:2] == 3'd0) & PWDATA[0];
-            fifo_clr     <= wr_cmd & (PADDR[4:2] == 3'd0) & PWDATA[1];
-            tdc_int_q    <= TDC_INT;
-            tdc_parity_q <= TDC_PARITY;
-            FRAME_WIDTH  <= (raw_width > 6'd32) ? 6'd32 : raw_width;
+            fifo_clr        <= wr_cmd & (PADDR[4:2] == 3'd0) & PWDATA[1];
+            tdc_int_q       <= TDC_INT;
+            tdc_parity_q    <= TDC_PARITY;
+            frame_width_q   <= clamped_width;
+            DDR_MODE        <= CFG_REG[5];
+            FRAME_CYCLES_M2 <= cycles_m2[4:0];
 
             if(wr_cmd &(PADDR[4:2] == 3'd6)) begin
                 CFG_REG <= PWDATA;
@@ -118,7 +160,7 @@ module fifo_apb_bridge (
 
     // Mask incoming FIFO frame
     always @(*) begin
-        case (FRAME_WIDTH)
+        case (frame_width_q)
             6'd14:      bit_mask = 36'hF_0000_3FFF;
             6'd16:      bit_mask = 36'hF_0000_FFFF;
             6'd18:      bit_mask = 36'hF_0003_FFFF;
@@ -133,5 +175,74 @@ module fifo_apb_bridge (
         endcase
     end
     
-    assign MASKED_FRAME = FIFO1_Q & bit_mask;
+    assign MASKED_FRAME = selected_q & bit_mask;
+
+    /* =================== Round Robin arbiter ==================== */
+    always @(*) begin
+        grant_ch = 2'b00;
+        case (rr_ptr)
+            2'b00:
+                if(req[0])      grant_ch = 2'b00;
+                else if(req[1]) grant_ch = 2'b01;
+                else if(req[2]) grant_ch = 2'b10;
+                else if(req[3]) grant_ch = 2'b11;
+            2'b01:
+                if(req[1])      grant_ch = 2'b01;
+                else if(req[2]) grant_ch = 2'b10;
+                else if(req[3]) grant_ch = 2'b11;
+                else if(req[0]) grant_ch = 2'b00;
+            2'b10:
+                if(req[2])      grant_ch = 2'b10;
+                else if(req[3]) grant_ch = 2'b11;
+                else if(req[0]) grant_ch = 2'b00;
+                else if(req[1]) grant_ch = 2'b01;
+            2'b11:
+                if(req[3])      grant_ch = 2'b11;
+                else if(req[0]) grant_ch = 2'b00;
+                else if(req[1]) grant_ch = 2'b01;
+                else if(req[2]) grant_ch = 2'b10;
+            default: grant_ch = 2'b00;
+        endcase
+    end
+
+    always @(posedge PCLK or negedge PRESETN) begin
+        if(!PRESETN) begin
+            FIFO1_RE  <= 1'b0;
+            FIFO2_RE  <= 1'b0;
+            FIFO3_RE  <= 1'b0;
+            FIFO4_RE  <= 1'b0;
+            rr_ptr    <= 2'd0;
+            active_ch <= 2'd0;
+        end else begin
+            FIFO1_RE  <= 1'b0;
+            FIFO2_RE  <= 1'b0;
+            FIFO3_RE  <= 1'b0;
+            FIFO4_RE  <= 1'b0;
+
+            if(pop_cmd && grant_valid) begin
+                active_ch <= grant_ch;
+                rr_ptr    <= grant_ch + 2'd1;
+
+                case(grant_ch)
+                    2'b00:  FIFO1_RE <= 1'b1;
+                    2'b01:  FIFO2_RE <= 1'b1;
+                    2'b10:  FIFO3_RE <= 1'b1;
+                    2'b11:  FIFO4_RE <= 1'b1;
+                endcase
+            end else if(wr_cmd & (PADDR[4:2] == 3'd0) & PWDATA[1]) begin
+                rr_ptr <= 2'd0;
+            end
+        end
+    end
+
+
+    always @(*) begin
+        case(active_ch)
+            2'b00:      selected_q = FIFO1_Q;
+            2'b01:      selected_q = FIFO2_Q;
+            2'b10:      selected_q = FIFO3_Q;
+            2'b11:      selected_q = FIFO4_Q;
+            default:    selected_q = FIFO1_Q;
+        endcase
+    end
 endmodule

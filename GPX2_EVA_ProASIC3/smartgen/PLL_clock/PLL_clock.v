@@ -66,7 +66,7 @@ endmodule
 // GEN_BHV_VERILOG_VAL:F
 // MGNTIMER:F
 // MGNCMPL:T
-// DESDIR:C:/Users/kamil/OneDrive/Pulpit/claude_system/GPX2_EVA_ProASIC3/smartgen\PLL_clock
+// DESDIR:C:/Users/kamil/OneDrive/Pulpit/curent_50mhz_glb/GPX2_EVA_ProASIC3/smartgen\PLL_clock
 // GEN_BEHV_MODULE:F
 // SMARTGEN_DIE:IS4X4M1
 // SMARTGEN_PACKAGE:vq100
