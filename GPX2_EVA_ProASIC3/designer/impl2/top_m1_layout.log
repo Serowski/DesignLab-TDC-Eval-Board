@@ -1,0 +1,946 @@
+Microsemi Libero Software
+Version: 11.9.6.7
+Release: v11.9 SP6
+
+
+ Netlist Reading Time = 0.0 seconds
+Imported the files:
+   C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\top_m1.edn
+   C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\constraint\top_m1.sdc
+
+The Import command succeeded ( 00:00:02 )
+Info: The design
+      C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb
+      was last modified by software version 11.9.6.7.
+Opened an existing Libero design
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+'BA_NAME' set to 'top_m1_ba'
+'KEEP_EXISTING_PHYSICAL_CONSTRAINTS' set to '1'
+'SDC_IMPORT_MERGE' set to '1'
+'IDE_DESIGNERVIEW_NAME' set to 'Impl2'
+'IDE_DESIGNERVIEW_COUNT' set to '2'
+'IDE_DESIGNERVIEW_REV0' set to 'Impl1'
+'IDE_DESIGNERVIEW_REVNUM0' set to '1'
+'IDE_DESIGNERVIEW_REV1' set to 'Impl2'
+'IDE_DESIGNERVIEW_REVNUM1' set to '2'
+'IDE_DESIGNERVIEW_ROOTDIR' set to
+'C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer'
+'IDE_DESIGNERVIEW_LASTREV' set to '2'
+
+The Execute Script command succeeded ( 00:00:01 )
+=====================================================================
+Parameters used to run compile:
+===============================
+
+Family      : ProASIC3
+Device      : A3P250
+Package     : 100 VQFP
+Source      :
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\top_m1.edn
+
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\constraint\top_m1.sdc
+Format      : EDIF
+Topcell     : top_m1
+Speed grade : STD
+Temp        : 0:25:70
+Voltage     : 1.58:1.50:1.42
+
+Keep Existing Physical Constraints : Yes
+Keep Existing Timing Constraints   : Yes
+
+pdc_abort_on_error                 : Yes
+pdc_eco_display_unmatched_objects  : No
+pdc_eco_max_warnings               : 10000
+
+demote_globals                     : No
+promote_globals                    : No
+localclock_max_shared_instances    : 12
+localclock_buffer_tree_max_fanout  : 12
+
+combine_register                   : No
+delete_buffer_tree                 : No
+
+report_high_fanout_nets_limit      : 10
+
+=====================================================================
+Compile starts ...
+
+Warning: CMP201: Net PLL_clock_0/Core_GLC drives no load.
+Warning: CMP201: Net PLL_clock_0/Core_YB drives no load.
+Warning: CMP201: Net PLL_clock_0/Core_YC drives no load.
+
+Netlist Optimization Report
+===========================
+
+Optimized macros:
+  - Dangling net drivers:   2
+  - Buffers:                1
+  - Inverters:              20
+  - Tieoff:                 92
+  - Logic combining:        301
+
+    Total macros optimized  416
+
+Warning: CMP503: Remapped 202 enable flip-flop(s) to a 2-tile implementation because the CLR/PRE
+         pin on the enable flip-flop is not being driven by a global net.
+
+There were 0 error(s) and 4 warning(s) in this design.
+=====================================================================
+
+Reading previous post-compile physical placement constraints.
+
+
+There were 0 error(s) and 0 warning(s).
+
+=====================================================================
+Compile report:
+===============
+
+    CORE                       Used:   4237  Total:   6144   (68.96%)
+    IO (W/ clocks)             Used:     30  Total:     68   (44.12%)
+    Differential IO            Used:     10  Total:     13   (76.92%)
+    GLOBAL (Chip+Quadrant)     Used:      6  Total:     18   (33.33%)
+    PLL                        Used:      1  Total:      1   (100.00%)
+    RAM/FIFO                   Used:      8  Total:      8   (100.00%)
+    Low Static ICC             Used:      0  Total:      1   (0.00%)
+    FlashROM                   Used:      0  Total:      1   (0.00%)
+    User JTAG                  Used:      0  Total:      1   (0.00%)
+
+Global Information:
+
+    Type            | Used   | Total
+    ----------------|--------|--------------
+    Chip global     | 6      | 6  (100.00%)*
+    Quadrant global | 0      | 12 (0.00%)
+
+    (*) Chip globals may be assigned to Quadrant globals using the Multi-View Navigator (MVN)
+        or Physical Design Constraints (PDC).
+        They may also be assigned to Quadrant globals automatically during Layout.
+
+Core Information:
+
+    Type    | Instances    | Core tiles
+    --------|--------------|-----------
+    COMB    | 2806         | 2806
+    SEQ     | 1431         | 1431
+
+I/O Function:
+
+    Type                                  | w/o register  | w/ register  | w/ DDR register
+    --------------------------------------|---------------|--------------|----------------
+    Input I/O                             | 5             | 0            | 0
+    Output I/O                            | 5             | 0            | 0
+    Bidirectional I/O                     | 0             | 0            | 0
+    Differential Input I/O Pairs          | 9             | 0            | 0
+    Differential Output I/O Pairs         | 1             | 0            | 0
+
+I/O Technology:
+
+                                    |   Voltages    |             I/Os
+    --------------------------------|-------|-------|-------|--------|--------------
+    I/O Standard(s)                 | Vcci  | Vref  | Input | Output | Bidirectional
+    --------------------------------|-------|-------|-------|--------|--------------
+    LVCMOS33                        | 3.30v | N/A   | 5     | 5      | 0
+    LVDS                            | 2.50v | N/A   | 18    | 2      | 0
+
+I/O Placement:
+
+    Locked  :  30 ( 100.00% )
+    Placed  :   0
+    UnPlaced:   0
+
+Net information report:
+=======================
+
+The following nets drive enable flip-flops that have been remapped to a 2-tile implementation:
+    EffCnt  Type          Name
+    --------------------------
+    21      SET/RESET_NET Net   : COREABC_0/genblk2.RSTSYNC2_0
+                          Driver: COREABC_0/genblk2.RSTSYNC2_0
+    18      SET/RESET_NET Net   : INFRAME_FIFO2_0/READ_RESET_P_1
+                          Driver: INFRAME_FIFO2_0/DFN1C0_READ_RESET_P_1
+    18      SET/RESET_NET Net   : INFRAME_FIFO2_0/READ_RESET_P_0
+                          Driver: INFRAME_FIFO2_0/DFN1C0_READ_RESET_P_0
+    18      SET/RESET_NET Net   : INFRAME_FIFO1_0/READ_RESET_P_1
+                          Driver: INFRAME_FIFO1_0/DFN1C0_READ_RESET_P_1
+    18      SET/RESET_NET Net   : INFRAME_FIFO1_0/READ_RESET_P_0
+                          Driver: INFRAME_FIFO1_0/DFN1C0_READ_RESET_P_0
+    18      SET/RESET_NET Net   : INFRAME_FIFO3_0/READ_RESET_P_1
+                          Driver: INFRAME_FIFO3_0/DFN1C0_READ_RESET_P_1
+    18      SET/RESET_NET Net   : INFRAME_FIFO3_0/READ_RESET_P_0
+                          Driver: INFRAME_FIFO3_0/DFN1C0_READ_RESET_P_0
+    18      SET/RESET_NET Net   : INFRAME_FIFO4_0/READ_RESET_P_1
+                          Driver: INFRAME_FIFO4_0/DFN1C0_READ_RESET_P_1
+    18      SET/RESET_NET Net   : INFRAME_FIFO4_0/READ_RESET_P_0
+                          Driver: INFRAME_FIFO4_0/DFN1C0_READ_RESET_P_0
+    13      SET/RESET_NET Net   : PRESETN
+                          Driver: COREABC_0/genblk2.RSTSYNC2
+
+The following nets have been assigned to a chip global resource:
+    Fanout  Type          Name
+    --------------------------
+    1110    CLK_NET       Net   : GLA
+                          Driver: PLL_clock_0/Core
+                          Source: ESSENTIAL
+    499     SET/RESET_NET Net   : COREABC_0_PRESETN
+                          Driver: COREABC_0_PRESETN_RNIUAJ1
+                          Source: NETLIST
+    337     CLK_NET       Net   : CLKINT_0_Y
+                          Driver: CLKINT_0
+                          Source: NETLIST
+    93      INT_NET       Net   : CORESPI_0/USPI/UTXF/rd_pointer_q[0]
+                          Driver: CORESPI_0/USPI/UTXF/rd_pointer_q_RNI4TP4[0]
+                          Source: NETLIST
+    93      INT_NET       Net   : CORESPI_0/USPI/URXF/rd_pointer_q[0]
+                          Driver: CORESPI_0/USPI/URXF/rd_pointer_q_RNI2P6B[0]
+                          Source: NETLIST
+    2       INT_NET       Net   : PLL_clock_0_GLB
+                          Driver: PLL_clock_0/Core
+                          Source: ESSENTIAL
+
+High fanout nets in the post compile netlist:
+    Fanout  Type          Name
+    --------------------------
+    24      INT_NET       Net   : CoreAPB3_0_APBmslave0_PADDR_0[4]
+                          Driver: COREABC_0_PADDR_M_RNI0NR2[4]
+    24      INT_NET       Net   : CoreAPB3_0_APBmslave0_PADDR_1[4]
+                          Driver: COREABC_0_PADDR_M_RNI0NR2_0[4]
+    24      INT_NET       Net   : fifo_apb_bridge_0/active_ch_1[1]
+                          Driver: fifo_apb_bridge_0/active_ch_1[1]
+    24      INT_NET       Net   : fifo_apb_bridge_0/active_ch_0[1]
+                          Driver: fifo_apb_bridge_0/active_ch_0[1]
+    24      INT_NET       Net   : fifo_apb_bridge_0/active_ch[1]
+                          Driver: fifo_apb_bridge_0/active_ch[1]
+    24      INT_NET       Net   : CORESPI_0/USPI/URXF/rd_pointer_q_0[1]
+                          Driver: CORESPI_0/USPI/URXF/rd_pointer_q_0[1]
+    24      INT_NET       Net   : CORESPI_0/USPI/URXF/rd_pointer_q[1]
+                          Driver: CORESPI_0/USPI/URXF/rd_pointer_q[1]
+    24      INT_NET       Net   : CoreUARTapb_0/uUART/baud_clock
+                          Driver: CoreUARTapb_0/uUART/make_CLOCK_GEN/genblk1.baud_clock_int
+    24      INT_NET       Net   : COREABC_0/FSM_WITH_ONEHOT.SMADDR[5]
+                          Driver: COREABC_0/FSM_WITH_ONEHOT.SMADDR[5]/U1
+    24      INT_NET       Net   : COREABC_0/FSM_WITH_ONEHOT.SMADDR[6]
+                          Driver: COREABC_0/FSM_WITH_ONEHOT.SMADDR[6]/U1
+
+Nets that are candidates for clock assignment and the resulting fanout:
+    Fanout  Type          Name
+    --------------------------
+    52      INT_NET       Net   : CoreAPB3_0_APBmslave0_PADDR[2]
+                          Driver: COREABC_0/UROM.INSTR_ADDR[2]
+    52      INT_NET       Net   : CoreAPB3_0_APBmslave0_PADDR[3]
+                          Driver: COREABC_0/UROM.INSTR_ADDR[3]
+    49      INT_NET       Net   : CoreAPB3_0_APBmslave0_PADDR[4]
+                          Driver: COREABC_0/UROM.INSTR_ADDR[4]
+    35      INT_NET       Net   : falling_edge_detector_0_shift_reg_en
+                          Driver: falling_edge_detector_0/frame_sig_q_RNI337N
+    35      INT_NET       Net   : falling_edge_detector_1_shift_reg_en
+                          Driver: falling_edge_detector_1/frame_sig_q_RNI8MUO
+    35      INT_NET       Net   : falling_edge_detector_2_shift_reg_en
+                          Driver: falling_edge_detector_2/frame_sig_q_RNIC9MQ
+    35      INT_NET       Net   : falling_edge_detector_3_shift_reg_en
+                          Driver: falling_edge_detector_3/frame_sig_q_RNIGSDS
+    32      INT_NET       Net   : CoreAPB3_0_APBmslave0_PWDATA[0]
+                          Driver: COREABC_0/un1_PWDATA_M_1_PWDATA_M[0]
+    32      INT_NET       Net   : CoreAPB3_0_APBmslave0_PWDATA[1]
+                          Driver: COREABC_0/un1_PWDATA_M_1_PWDATA_M[1]
+    30      INT_NET       Net   : CoreAPB3_0_APBmslave0_PWDATA[2]
+                          Driver: COREABC_0/un1_PWDATA_M_1_PWDATA_M[2]
+
+
+SDC Import: Begin processing constraints...
+
+
+
+SDC Import: End processing constraints
+
+
+The Compile command succeeded ( 00:00:05 )
+***** Layout Variables *********************************************
+
+Mode: TIMING_DRIVEN
+Power-driven Layout: OFF
+Incremental Placement: OFF
+Incremental Route: OFF
+High Effort Layout Mode: ON
+Repair Hold Violations: ON
+
+
+Warning: The advanced layout option 'High Effort Layout Mode' is active.
+
+Running I/O Bank Assigner.
+
+I/O Bank Assigner completed successfully.
+ 
+
+Planning global net placement...
+
+
+Global net placement completed successfully.
+
+                        o - o - o - o - o - o
+
+Timing-driven Placer Started: Wed Dec 09 13:53:59 2026
+High-Effort Placer Started...
+
+Placer Finished: Wed Dec 09 13:56:29 2026
+Total Placer CPU Time:     00:02:30
+
+                        o - o - o - o - o - o
+
+
+Post-Layout Core Information:
+    Used:   4237  Total:   6144   (68.96%)
+
+    Type       | Instances    | Core tiles
+    -----------|--------------|-----------
+    COMB       | 2806         | 2806
+    SEQ        | 1431         | 1431
+
+Timing-driven Router 
+Design: top_m1                          Started: Wed Dec 09 13:56:34 2026
+
+ 
+Iterative improvement...
+Iterative improvement...
+Repairing minimum delay violations ...
+
+  Initial analysis:
+    Number of violating paths:        0
+    Number of violating paths:        0
+Balancing the clock successfully done.
+
+Timing-driven Router completed successfully.
+
+Design: top_m1                          
+Finished: Wed Dec 09 13:57:10 2026
+Total CPU Time:     00:00:35            Total Elapsed Time: 00:00:36
+Total Memory Usage: 255.4 Mbytes
+                        o - o - o - o - o - o
+
+Loading the Timing data for the design.
+Finished loading the Timing data.
+TIMER: Max delay timing requirements have NOT been met.
+TIMER: Min delay timing requirements have been met.
+
+The Layout command succeeded ( 00:03:19 )
+Before proceeding, your design must be saved to disk.
+Save changes to
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb now?
+[OK]
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Wrote pin report to file:
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl1\top_m1_report_pin\
+_byname.txt
+
+The Report command succeeded ( 00:00:01 )
+Wrote pin report to file:
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl1\top_m1_report_pin\
+_bynumber.txt
+
+The Report command succeeded ( 00:00:00 )
+
+The Execute Script command succeeded ( 00:00:02 )
+Check design state: COMPILE
+'MULTIPASS_LAYOUT_SEED_INDEX' set to '8'
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 8
+----- Evaluating Initial State -------
+Check design state: LAYOUT
+Variable DEFAULT_PLACE_SEED_VARIABLE_VALUE = 0
+Variable PLACE_SEED_VARIABLE_VALUE = 93189207
+Info: Multi-Pass: Seed:   93189207
+Variable IS_POWER_GUI_SUPPORTED = 1
+Wrote timer report to file: top_m1_timing_r4_initial.rpt
+
+The Report command succeeded ( 00:00:05 )
+Wrote timing_violations report to file: top_m1_timing_violations_max_r4_initial.rpt
+
+The Report command succeeded ( 00:00:03 )
+Wrote timing_violations report to file: top_m1_timing_violations_min_r4_initial.rpt
+
+The Report command succeeded ( 00:00:03 )
+  - Reading netlist
+  - Initializing power engine...
+Info: Derived clock created at pin: INBUF_LVDS_2/U0/U0:Y.
+Potential clocks are:
+         LCLKOUTN_TDC.
+         LCLKOUTP_TDC.
+Info: Derived clock created at pin: PLL_clock_0/Core:GLA.
+  - Restoring saved options...
+  - Power analysis done!
+Wrote power report to file: top_m1_power_r4_initial.rpt
+
+The Report command succeeded ( 00:00:02 )
+Info: Multi-Pass: Iteration Initial, Seed Index N/A,  Worst Slack = -1.652
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Warning: Overwriting the existing file:
+         C:/Users/kamil/OneDrive/Pulpit/glb_125mhz/GPX2_EVA_ProASIC3/designer/impl2/top_m1_l\
+         ayout.log.
+Wrote to the file:
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1_layout.log
+
+The Export command succeeded ( 00:00:01 )
+----- Iteration 1 of 5 -----
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 8
+Variable DEFAULT_PLACE_SEED_VARIABLE_VALUE = 0
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 8
+'MULTIPASS_LAYOUT_SEED_INDEX' set to '9'
+Info: Multi-Pass: Seed:   93189207
+Info: Commit the changes made in SmartPower ?
+      Changes not commited will be lost. [YES]
+***** Layout Variables *********************************************
+
+Mode: TIMING_DRIVEN
+Power-driven Layout: OFF
+Incremental Placement: OFF
+Incremental Route: OFF
+High Effort Layout Mode: ON
+Repair Hold Violations: ON
+
+
+Warning: The advanced layout option 'High Effort Layout Mode' is active.
+
+Running I/O Bank Assigner.
+
+I/O Bank Assigner completed successfully.
+ 
+
+Planning global net placement...
+
+
+Global net placement completed successfully.
+
+                        o - o - o - o - o - o
+
+Timing-driven Placer Started: Wed Dec 09 14:01:19 2026
+High-Effort Placer Started...
+
+Placer Finished: Wed Dec 09 14:03:46 2026
+Total Placer CPU Time:     00:02:27
+
+                        o - o - o - o - o - o
+
+
+Post-Layout Core Information:
+    Used:   4237  Total:   6144   (68.96%)
+
+    Type       | Instances    | Core tiles
+    -----------|--------------|-----------
+    COMB       | 2806         | 2806
+    SEQ        | 1431         | 1431
+
+Timing-driven Router 
+Design: top_m1                          Started: Wed Dec 09 14:03:50 2026
+
+ 
+Iterative improvement...
+Iterative improvement...
+Repairing minimum delay violations ...
+
+  Initial analysis:
+    Number of violating paths:        0
+    Number of violating paths:        0
+Balancing the clock successfully done.
+
+Timing-driven Router completed successfully.
+
+Design: top_m1                          
+Finished: Wed Dec 09 14:04:26 2026
+Total CPU Time:     00:00:35            Total Elapsed Time: 00:00:36
+Total Memory Usage: 255.6 Mbytes
+                        o - o - o - o - o - o
+
+status 257
+Loading the Timing data for the design.
+Finished loading the Timing data.
+TIMER: Max delay timing requirements have NOT been met.
+TIMER: Min delay timing requirements have been met.
+
+The Layout command succeeded ( 00:03:16 )
+Variable IS_POWER_GUI_SUPPORTED = 1
+Wrote timer report to file: top_m1_timing_r4_s9.rpt
+
+The Report command succeeded ( 00:00:01 )
+Wrote timing_violations report to file: top_m1_timing_violations_max_r4_s9.rpt
+
+The Report command succeeded ( 00:00:03 )
+Wrote timing_violations report to file: top_m1_timing_violations_min_r4_s9.rpt
+
+The Report command succeeded ( 00:00:03 )
+  - Reading netlist
+  - Initializing power engine...
+Info: Derived clock created at pin: INBUF_LVDS_2/U0/U0:Y.
+Potential clocks are:
+         LCLKOUTN_TDC.
+         LCLKOUTP_TDC.
+Info: Derived clock created at pin: PLL_clock_0/Core:GLA.
+  - Restoring saved options...
+  - Power analysis done!
+Wrote power report to file: top_m1_power_r4_s9.rpt
+
+The Report command succeeded ( 00:00:02 )
+Info: Multi-Pass: Iteration 1, Seed Index 9,  Worst Slack = -1.652, Range -1.652 - -1.652
+Info: Commit the changes made in SmartPower ?
+      Changes not commited will be lost. [YES]
+Design closed.
+
+Info: The design
+      C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb
+      was last modified by software version 11.9.6.7.
+Opened an existing Libero design
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+'MULTIPASS_LAYOUT_SEED_INDEX' set to '9'
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Warning: Overwriting the existing file:
+         C:/Users/kamil/OneDrive/Pulpit/glb_125mhz/GPX2_EVA_ProASIC3/designer/impl2/top_m1_l\
+         ayout.log.
+Wrote to the file:
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1_layout.log
+
+The Export command succeeded ( 00:00:02 )
+----- Iteration 2 of 5 -----
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 9
+Variable DEFAULT_PLACE_SEED_VARIABLE_VALUE = 0
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 9
+'MULTIPASS_LAYOUT_SEED_INDEX' set to '10'
+Info: Multi-Pass: Seed:   17538078
+***** Layout Variables *********************************************
+
+Mode: TIMING_DRIVEN
+Power-driven Layout: OFF
+Incremental Placement: OFF
+Incremental Route: OFF
+High Effort Layout Mode: ON
+Repair Hold Violations: ON
+
+
+Warning: The advanced layout option 'High Effort Layout Mode' is active.
+
+Running I/O Bank Assigner.
+
+I/O Bank Assigner completed successfully.
+ 
+
+Planning global net placement...
+
+
+Global net placement completed successfully.
+
+                        o - o - o - o - o - o
+
+Timing-driven Placer Started: Wed Dec 09 14:04:51 2026
+High-Effort Placer Started...
+
+Placer Finished: Wed Dec 09 14:07:16 2026
+Total Placer CPU Time:     00:02:25
+
+                        o - o - o - o - o - o
+
+
+Post-Layout Core Information:
+    Used:   4237  Total:   6144   (68.96%)
+
+    Type       | Instances    | Core tiles
+    -----------|--------------|-----------
+    COMB       | 2806         | 2806
+    SEQ        | 1431         | 1431
+
+Timing-driven Router 
+Design: top_m1                          Started: Wed Dec 09 14:07:20 2026
+
+ 
+Iterative improvement...
+Iterative improvement...
+Repairing minimum delay violations ...
+
+  Initial analysis:
+    Number of violating paths:        0
+    Number of violating paths:        0
+Balancing the clock successfully done.
+
+Timing-driven Router completed successfully.
+
+Design: top_m1                          
+Finished: Wed Dec 09 14:08:03 2026
+Total CPU Time:     00:00:42            Total Elapsed Time: 00:00:43
+Total Memory Usage: 265.5 Mbytes
+                        o - o - o - o - o - o
+
+Loading the Timing data for the design.
+Finished loading the Timing data.
+TIMER: Max delay timing requirements have NOT been met.
+TIMER: Min delay timing requirements have been met.
+
+The Layout command succeeded ( 00:03:20 )
+Variable IS_POWER_GUI_SUPPORTED = 1
+Wrote timer report to file: top_m1_timing_r4_s10.rpt
+
+The Report command succeeded ( 00:00:01 )
+Wrote timing_violations report to file: top_m1_timing_violations_max_r4_s10.rpt
+
+The Report command succeeded ( 00:00:03 )
+Wrote timing_violations report to file: top_m1_timing_violations_min_r4_s10.rpt
+
+The Report command succeeded ( 00:00:03 )
+  - Reading netlist
+  - Initializing power engine...
+Info: Derived clock created at pin: INBUF_LVDS_2/U0/U0:Y.
+Potential clocks are:
+         LCLKOUTN_TDC.
+         LCLKOUTP_TDC.
+Info: Derived clock created at pin: PLL_clock_0/Core:GLA.
+  - Restoring saved options...
+  - Power analysis done!
+Wrote power report to file: top_m1_power_r4_s10.rpt
+
+The Report command succeeded ( 00:00:02 )
+Info: Multi-Pass: Iteration 2, Seed Index 10,  Worst Slack = -1.002, Range -1.652 - -1.002
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Warning: Overwriting the existing file:
+         C:/Users/kamil/OneDrive/Pulpit/glb_125mhz/GPX2_EVA_ProASIC3/designer/impl2/top_m1_l\
+         ayout.log.
+Wrote to the file:
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1_layout.log
+
+The Export command succeeded ( 00:00:01 )
+----- Iteration 3 of 5 -----
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 10
+Variable DEFAULT_PLACE_SEED_VARIABLE_VALUE = 0
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 10
+'MULTIPASS_LAYOUT_SEED_INDEX' set to '11'
+Info: Multi-Pass: Seed:   77122585
+Info: Commit the changes made in SmartPower ?
+      Changes not commited will be lost. [YES]
+***** Layout Variables *********************************************
+
+Mode: TIMING_DRIVEN
+Power-driven Layout: OFF
+Incremental Placement: OFF
+Incremental Route: OFF
+High Effort Layout Mode: ON
+Repair Hold Violations: ON
+
+
+Warning: The advanced layout option 'High Effort Layout Mode' is active.
+
+Running I/O Bank Assigner.
+
+I/O Bank Assigner completed successfully.
+ 
+
+Planning global net placement...
+
+
+Global net placement completed successfully.
+
+                        o - o - o - o - o - o
+
+Timing-driven Placer Started: Wed Dec 09 14:08:23 2026
+High-Effort Placer Started...
+
+Placer Finished: Wed Dec 09 14:10:51 2026
+Total Placer CPU Time:     00:02:28
+
+                        o - o - o - o - o - o
+
+
+Post-Layout Core Information:
+    Used:   4237  Total:   6144   (68.96%)
+
+    Type       | Instances    | Core tiles
+    -----------|--------------|-----------
+    COMB       | 2806         | 2806
+    SEQ        | 1431         | 1431
+
+Timing-driven Router 
+Design: top_m1                          Started: Wed Dec 09 14:10:55 2026
+
+ 
+Iterative improvement...
+Iterative improvement...
+Repairing minimum delay violations ...
+
+  Initial analysis:
+    Number of violating paths:        0
+    Number of violating paths:        0
+Balancing the clock successfully done.
+
+Timing-driven Router completed successfully.
+
+Design: top_m1                          
+Finished: Wed Dec 09 14:11:35 2026
+Total CPU Time:     00:00:39            Total Elapsed Time: 00:00:40
+Total Memory Usage: 260.4 Mbytes
+                        o - o - o - o - o - o
+
+Loading the Timing data for the design.
+Finished loading the Timing data.
+TIMER: Max delay timing requirements have NOT been met.
+TIMER: Min delay timing requirements have been met.
+
+The Layout command succeeded ( 00:03:20 )
+Variable IS_POWER_GUI_SUPPORTED = 1
+Wrote timer report to file: top_m1_timing_r4_s11.rpt
+
+The Report command succeeded ( 00:00:01 )
+Wrote timing_violations report to file: top_m1_timing_violations_max_r4_s11.rpt
+
+The Report command succeeded ( 00:00:04 )
+Wrote timing_violations report to file: top_m1_timing_violations_min_r4_s11.rpt
+
+The Report command succeeded ( 00:00:04 )
+  - Reading netlist
+  - Initializing power engine...
+Info: Derived clock created at pin: INBUF_LVDS_2/U0/U0:Y.
+Potential clocks are:
+         LCLKOUTN_TDC.
+         LCLKOUTP_TDC.
+Info: Derived clock created at pin: PLL_clock_0/Core:GLA.
+  - Restoring saved options...
+  - Power analysis done!
+Wrote power report to file: top_m1_power_r4_s11.rpt
+
+The Report command succeeded ( 00:00:03 )
+Info: Multi-Pass: Iteration 3, Seed Index 11,  Worst Slack = -1.472, Range -1.652 - -1.002
+Info: Commit the changes made in SmartPower ?
+      Changes not commited will be lost. [YES]
+Design closed.
+
+Info: The design
+      C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb
+      was last modified by software version 11.9.6.7.
+Opened an existing Libero design
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+'MULTIPASS_LAYOUT_SEED_INDEX' set to '11'
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Warning: Overwriting the existing file:
+         C:/Users/kamil/OneDrive/Pulpit/glb_125mhz/GPX2_EVA_ProASIC3/designer/impl2/top_m1_l\
+         ayout.log.
+Wrote to the file:
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1_layout.log
+
+The Export command succeeded ( 00:00:01 )
+----- Iteration 4 of 5 -----
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 11
+Variable DEFAULT_PLACE_SEED_VARIABLE_VALUE = 0
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 11
+'MULTIPASS_LAYOUT_SEED_INDEX' set to '12'
+Info: Multi-Pass: Seed:   27521058
+***** Layout Variables *********************************************
+
+Mode: TIMING_DRIVEN
+Power-driven Layout: OFF
+Incremental Placement: OFF
+Incremental Route: OFF
+High Effort Layout Mode: ON
+Repair Hold Violations: ON
+
+
+Warning: The advanced layout option 'High Effort Layout Mode' is active.
+
+Running I/O Bank Assigner.
+
+I/O Bank Assigner completed successfully.
+ 
+
+Planning global net placement...
+
+
+Global net placement completed successfully.
+
+                        o - o - o - o - o - o
+
+Timing-driven Placer Started: Wed Dec 09 14:12:03 2026
+High-Effort Placer Started...
+
+Placer Finished: Wed Dec 09 14:14:36 2026
+Total Placer CPU Time:     00:02:33
+
+                        o - o - o - o - o - o
+
+
+Post-Layout Core Information:
+    Used:   4237  Total:   6144   (68.96%)
+
+    Type       | Instances    | Core tiles
+    -----------|--------------|-----------
+    COMB       | 2806         | 2806
+    SEQ        | 1431         | 1431
+
+Timing-driven Router 
+Design: top_m1                          Started: Wed Dec 09 14:14:40 2026
+
+ 
+Iterative improvement...
+Iterative improvement...
+Repairing minimum delay violations ...
+
+  Initial analysis:
+    Number of violating paths:        0
+    Number of violating paths:        0
+Balancing the clock successfully done.
+
+Timing-driven Router completed successfully.
+
+Design: top_m1                          
+Finished: Wed Dec 09 14:15:21 2026
+Total CPU Time:     00:00:40            Total Elapsed Time: 00:00:41
+Total Memory Usage: 260.0 Mbytes
+                        o - o - o - o - o - o
+
+Loading the Timing data for the design.
+Finished loading the Timing data.
+TIMER: Max delay timing requirements have NOT been met.
+TIMER: Min delay timing requirements have been met.
+
+The Layout command succeeded ( 00:03:27 )
+Variable IS_POWER_GUI_SUPPORTED = 1
+Wrote timer report to file: top_m1_timing_r4_s12.rpt
+
+The Report command succeeded ( 00:00:01 )
+Wrote timing_violations report to file: top_m1_timing_violations_max_r4_s12.rpt
+
+The Report command succeeded ( 00:00:04 )
+Wrote timing_violations report to file: top_m1_timing_violations_min_r4_s12.rpt
+
+The Report command succeeded ( 00:00:03 )
+  - Reading netlist
+  - Initializing power engine...
+Info: Derived clock created at pin: INBUF_LVDS_2/U0/U0:Y.
+Potential clocks are:
+         LCLKOUTN_TDC.
+         LCLKOUTP_TDC.
+Info: Derived clock created at pin: PLL_clock_0/Core:GLA.
+  - Restoring saved options...
+  - Power analysis done!
+Wrote power report to file: top_m1_power_r4_s12.rpt
+
+The Report command succeeded ( 00:00:02 )
+Info: Multi-Pass: Iteration 4, Seed Index 12,  Worst Slack = -1.074, Range -1.652 - -1.002
+Info: Commit the changes made in SmartPower ?
+      Changes not commited will be lost. [YES]
+Design closed.
+
+Info: The design
+      C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb
+      was last modified by software version 11.9.6.7.
+Opened an existing Libero design
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+'MULTIPASS_LAYOUT_SEED_INDEX' set to '12'
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Warning: Overwriting the existing file:
+         C:/Users/kamil/OneDrive/Pulpit/glb_125mhz/GPX2_EVA_ProASIC3/designer/impl2/top_m1_l\
+         ayout.log.
+Wrote to the file:
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1_layout.log
+
+The Export command succeeded ( 00:00:01 )
+----- Iteration 5 of 5 -----
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 12
+Variable DEFAULT_PLACE_SEED_VARIABLE_VALUE = 0
+Variable MULTIPASS_LAYOUT_SEED_INDEX = 12
+'MULTIPASS_LAYOUT_SEED_INDEX' set to '13'
+Info: Multi-Pass: Seed:   77808595
+***** Layout Variables *********************************************
+
+Mode: TIMING_DRIVEN
+Power-driven Layout: OFF
+Incremental Placement: OFF
+Incremental Route: OFF
+High Effort Layout Mode: ON
+Repair Hold Violations: ON
+
+
+Warning: The advanced layout option 'High Effort Layout Mode' is active.
+
+Running I/O Bank Assigner.
+
+I/O Bank Assigner completed successfully.
+ 
+
+Planning global net placement...
+
+
+Global net placement completed successfully.
+
+                        o - o - o - o - o - o
+
+Timing-driven Placer Started: Wed Dec 09 14:15:48 2026
+High-Effort Placer Started...
+
+Placer Finished: Wed Dec 09 14:18:14 2026
+Total Placer CPU Time:     00:02:26
+
+                        o - o - o - o - o - o
+
+
+Post-Layout Core Information:
+    Used:   4237  Total:   6144   (68.96%)
+
+    Type       | Instances    | Core tiles
+    -----------|--------------|-----------
+    COMB       | 2806         | 2806
+    SEQ        | 1431         | 1431
+
+Timing-driven Router 
+Design: top_m1                          Started: Wed Dec 09 14:18:18 2026
+
+ 
+Iterative improvement...
+Iterative improvement...
+Repairing minimum delay violations ...
+
+  Initial analysis:
+    Number of violating paths:        0
+    Number of violating paths:        0
+Balancing the clock successfully done.
+
+Timing-driven Router completed successfully.
+
+Design: top_m1                          
+Finished: Wed Dec 09 14:19:01 2026
+Total CPU Time:     00:00:42            Total Elapsed Time: 00:00:43
+Total Memory Usage: 265.4 Mbytes
+                        o - o - o - o - o - o
+
+Loading the Timing data for the design.
+Finished loading the Timing data.
+TIMER: Max delay timing requirements have NOT been met.
+TIMER: Min delay timing requirements have been met.
+
+The Layout command succeeded ( 00:03:22 )
+Variable IS_POWER_GUI_SUPPORTED = 1
+Wrote timer report to file: top_m1_timing_r4_s13.rpt
+
+The Report command succeeded ( 00:00:01 )
+Wrote timing_violations report to file: top_m1_timing_violations_max_r4_s13.rpt
+
+The Report command succeeded ( 00:00:03 )
+Wrote timing_violations report to file: top_m1_timing_violations_min_r4_s13.rpt
+
+The Report command succeeded ( 00:00:03 )
+  - Reading netlist
+  - Initializing power engine...
+Info: Derived clock created at pin: INBUF_LVDS_2/U0/U0:Y.
+Potential clocks are:
+         LCLKOUTN_TDC.
+         LCLKOUTP_TDC.
+Info: Derived clock created at pin: PLL_clock_0/Core:GLA.
+  - Restoring saved options...
+  - Power analysis done!
+Wrote power report to file: top_m1_power_r4_s13.rpt
+
+The Report command succeeded ( 00:00:02 )
+Info: Multi-Pass: Iteration 5, Seed Index 13,  Worst Slack = -0.907, Range -1.652 - -0.907
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Warning: Overwriting the existing file:
+         C:/Users/kamil/OneDrive/Pulpit/glb_125mhz/GPX2_EVA_ProASIC3/designer/impl2/top_m1_l\
+         ayout.log.

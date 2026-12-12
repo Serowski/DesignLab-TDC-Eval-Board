@@ -1,0 +1,142 @@
+Microsemi Libero Software
+Version: 11.9.6.7
+Release: v11.9 SP6
+
+Info: The design top_m1.adb was last modified by software version 11.9.6.7.
+Opened an existing Libero design top_m1.adb.
+
+The Execute Script command succeeded ( 00:00:04 )
+***** Layout Variables *********************************************
+
+Mode: TIMING_DRIVEN
+Power-driven Layout: OFF
+Incremental Placement: OFF
+Incremental Route: OFF
+High Effort Layout Mode: ON
+Repair Hold Violations: ON
+
+
+Warning: The advanced layout option 'High Effort Layout Mode' is active.
+
+Running I/O Bank Assigner.
+Error: Instance (TDC_PARITY_pad) cannot be assigned to any I/O location due to region
+       constraints and/or pre-existing I/O bank assignments.
+Error: Instance (TDC_INT_pad) cannot be assigned to any I/O location due to region constraints
+       and/or pre-existing I/O bank assignments.
+
+I/O Technology:
+
+                                    |   Voltages    |             I/Os
+    --------------------------------|-------|-------|-------|--------|--------------
+    I/O Standard(s)                 | Vcci  | Vref  | Input | Output | Bidirectional
+    --------------------------------|-------|-------|-------|--------|--------------
+    LVCMOS33                        | 3.30v | N/A   | 3     | 5      | 0
+    LVCMOS15                        | 1.50v | N/A   | 2     | 0      | 0
+    LVDS                            | 2.50v | N/A   | 6     | 2      | 0
+
+I/O Bank Resource Usage:
+
+          |   Voltages    | Single I/Os  | Diff I/O Pairs |        Vref I/Os
+          |-------|-------|------|-------|-------|--------|------|-------|----------
+          | Vcci  | Vref  | Used | Total | Used  | Total  | Used | Total | Vref Pins
+    ------|-------|-------|------|-------|-------|--------|------|-------|----------
+    Bank0 | 3.30v | N/A   | 2    | 20    | 0     | 0      | N/A  | N/A   | N/A
+    Bank1 | 2.50v | N/A   | 0    | 14    | 1     | 6      | N/A  | N/A   | N/A
+    Bank2 | 3.30v | N/A   | 6    | 17    | 0     | 0      | N/A  | N/A   | N/A
+    Bank3 | 2.50v | N/A   | 0    | 17    | 3     | 7      | N/A  | N/A   | N/A
+
+I/O Voltage Usage:
+
+       Voltages    |     I/Os
+    -------|-------|------|-------
+     Vcci  | Vref  | Used | Total
+    -------|-------|------|-------
+     1.50v | N/A   | 2*   | 0
+     2.50v | N/A   | 8    | 31
+     3.30v | N/A   | 8    | 37
+
+Error: IOPRL4: This design has infeasible I/O voltage requirement(s), which are indicated with a
+       '*'
+       in the I/O Voltage Usage table above. Please consider unlocking  existing  I/O
+       technologies
+       then  re-run I/O  Bank Assigner or importing a Physical Design Constraint (PDC) file  or
+       use
+       the MultiView Navigator (MVN) to manually resolve the design's voltage requirements.
+       
+Error: IOBA01: I/O Bank Assigner Failed to Find a Solution.
+
+The Layout command failed ( 00:00:00 )
+
+The Layout command failed ( 00:00:01 )
+***** Layout Variables *********************************************
+
+Mode: TIMING_DRIVEN
+Power-driven Layout: OFF
+Incremental Placement: OFF
+Incremental Route: OFF
+High Effort Layout Mode: ON
+Repair Hold Violations: ON
+
+
+Warning: The advanced layout option 'High Effort Layout Mode' is active.
+
+Running I/O Bank Assigner.
+
+I/O Bank Assigner completed successfully.
+ 
+
+Planning global net placement...
+
+
+Global net placement completed successfully.
+
+                        o - o - o - o - o - o
+
+Timing-driven Placer Started: Wed Nov 25 22:35:33 2026
+High-Effort Placer Started...
+
+Placer Finished: Wed Nov 25 22:36:54 2026
+Total Placer CPU Time:     00:01:21
+
+                        o - o - o - o - o - o
+
+
+Post-Layout Core Information:
+    Used:   2867  Total:   6144   (46.66%)
+
+    Type       | Instances    | Core tiles
+    -----------|--------------|-----------
+    COMB       | 1936         | 1936
+    SEQ        | 931          | 931
+
+Timing-driven Router 
+Design: top_m1                          Started: Wed Nov 25 22:36:57 2026
+
+ 
+Iterative improvement...
+Iterative improvement...
+Repairing minimum delay violations ...
+
+  Initial analysis:
+    Number of violating paths:        0
+    Number of violating paths:        0
+Balancing the clock successfully done.
+
+Timing-driven Router completed successfully.
+
+Design: top_m1                          
+Finished: Wed Nov 25 22:37:36 2026
+Total CPU Time:     00:00:38            Total Elapsed Time: 00:00:39
+Total Memory Usage: 216.9 Mbytes
+                        o - o - o - o - o - o
+
+Loading the Timing data for the design.
+Finished loading the Timing data.
+TIMER: Max delay timing requirements have NOT been met.
+TIMER: Min delay timing requirements have been met.
+
+The Layout command succeeded ( 00:02:10 )
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Design closed.
+

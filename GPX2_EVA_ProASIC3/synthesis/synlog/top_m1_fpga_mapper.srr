@@ -1,0 +1,1077 @@
+# Sat Dec 12 19:56:34 2026
+
+Synopsys Microsemi Technology Mapper, Version mapact, Build 2172R, Built Oct 30 2017 10:54:39
+Copyright (C) 1994-2017 Synopsys, Inc. This Synopsys software and all associated documentation are proprietary to Synopsys, Inc. and may only be used pursuant to the terms and conditions of a written license agreement with Synopsys, Inc. All other use, reproduction, modification, or distribution of the Synopsys software or the associated documentation is strictly prohibited.
+Product Version L-2016.09M-SP1-5
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 100MB)
+
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 101MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 99MB peak: 101MB)
+
+@W: BN544 :"c:/users/kamil/onedrive/pulpit/glb_125mhz/gpx2_eva_proasic3/constraint/top_m1.sdc":14:0:14:0|create_generated_clock with both -multiply_by and -divide_by not supported for this target technology
+@W: BN544 :"c:/users/kamil/onedrive/pulpit/glb_125mhz/gpx2_eva_proasic3/constraint/top_m1.sdc":19:0:19:0|create_generated_clock with both -multiply_by and -divide_by not supported for this target technology
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 112MB peak: 113MB)
+
+@W: MO160 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":421:0:421:5|Register bit rx_parity_calc (in view view:work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog)) is always 0. To keep the instance, apply syn_preserve=1 on the instance.
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 112MB peak: 114MB)
+
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreabc_0\rtl\vlog\core\coreabc.v":1296:0:1296:5|Found counter in view:work.top_m1_COREABC_0_COREABC_Z1(verilog) instance FSM_WITH_ONEHOT\.SMADDR[6:0] 
+@N: MO106 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreabc_0\rtl\vlog\core\instructions.v":91:4:91:7|Found ROM .delname. (in view: work.top_m1_COREABC_0_COREABC_Z1(verilog)) with 106 words by 46 bits.
+@N: MF176 |Default generator successful 
+@W: MO129 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreabc_0\rtl\vlog\core\coreabc.v":736:12:736:17|Sequential instance COREABC_0.UROM.INSTR_ADDR[7] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreabc_0\rtl\vlog\core\coreabc.v":736:12:736:17|Sequential instance COREABC_0.UROM.INSTR_SCMD[2] is reduced to a combinational gate by constant propagation.
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@N: MF135 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|RAM fifo_mem_q[8:0] (in view: CORESPI_LIB.spi_fifo_8s_20s_5_1(verilog)) is 32 words by 9 bits.
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@W: FP107 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|Not enough number of ram blocks left to decompose fifo_mem_q[8:0] 
+@N: MF135 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|RAM fifo_mem_q[8:0] (in view: CORESPI_LIB.spi_fifo_8s_20s_5_0(verilog)) is 32 words by 9 bits.
+@N: MF176 |Default generator successful 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_chanctrl.v":416:0:416:5|Found counter in view:CORESPI_LIB.spi_chanctrl_Z4(verilog) instance mtx_bitsel[4:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_chanctrl.v":823:0:823:5|Found counter in view:CORESPI_LIB.spi_chanctrl_Z4(verilog) instance stxs_bitsel[2:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_chanctrl.v":286:0:286:5|Found counter in view:CORESPI_LIB.spi_chanctrl_Z4(verilog) instance spi_clk_count[7:0] 
+Encoding state machine mtx_state[5:0] (in view: CORESPI_LIB.spi_chanctrl_Z4(verilog))
+original code -> new code
+   0000 -> 000001
+   0001 -> 000010
+   0010 -> 000100
+   0111 -> 001000
+   1000 -> 010000
+   1001 -> 100000
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_chanctrl.v":823:0:823:5|Found counter in view:CORESPI_LIB.spi_chanctrl_Z4(verilog) instance stxs_bitcnt[4:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\clock_gen.v":310:0:310:5|Found counter in view:work.top_m1_CoreUARTapb_0_Clock_gen_1s_0s(verilog) instance xmit_cntr[3:0] 
+@N: MF239 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\clock_gen.v":119:47:119:64|Found 13-bit decrementor, 'un3_baud_cntr[12:0]'
+Encoding state machine xmit_state[5:0] (in view: work.top_m1_CoreUARTapb_0_Tx_async_0s_0s_0s_1s_2s_3s_4s_5s_6s(verilog))
+original code -> new code
+   00000000000000000000000000000000 -> 000001
+   00000000000000000000000000000001 -> 000010
+   00000000000000000000000000000010 -> 000100
+   00000000000000000000000000000011 -> 001000
+   00000000000000000000000000000100 -> 010000
+   00000000000000000000000000000101 -> 100000
+@W: MO160 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\tx_async.v":119:0:119:5|Register bit xmit_state[4] (in view view:work.top_m1_CoreUARTapb_0_Tx_async_0s_0s_0s_1s_2s_3s_4s_5s_6s(verilog)) is always 0. To keep the instance, apply syn_preserve=1 on the instance.
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\tx_async.v":268:0:268:5|Found counter in view:work.top_m1_CoreUARTapb_0_Tx_async_0s_0s_0s_1s_2s_3s_4s_5s_6s(verilog) instance xmit_bit_sel[3:0] 
+@N: BN362 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\tx_async.v":339:0:339:5|Removing sequential instance tx_parity (in view: work.top_m1_CoreUARTapb_0_Tx_async_0s_0s_0s_1s_2s_3s_4s_5s_6s(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":377:0:377:5|Found counter in view:work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog) instance rx_bit_cnt[3:0] 
+Encoding state machine rx_state[3:0] (in view: work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":286:0:286:5|There are no possible illegal states for state machine rx_state[3:0] (in view: work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog)); safe FSM implementation is not required.
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":181:0:181:5|Found counter in view:work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog) instance receive_count[3:0] 
+@W: MO161 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":261:0:261:5|Register bit last_bit[3] (in view view:work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog)) is always 1. To keep the instance, apply syn_preserve=1 on the instance.
+@W: MO160 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":261:0:261:5|Register bit last_bit[2] (in view view:work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog)) is always 0. To keep the instance, apply syn_preserve=1 on the instance.
+@W: MO160 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":261:0:261:5|Register bit last_bit[1] (in view view:work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog)) is always 0. To keep the instance, apply syn_preserve=1 on the instance.
+@N: BN362 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":377:0:377:5|Removing sequential instance rx_shift[8] (in view: work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fast_async_fifo_256x36.v":65:4:65:9|Found counter in view:work.fast_async_fifo_256x36_3(verilog) instance wbin_q[8:0] 
+@N: MF176 |Default generator successful 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fast_async_fifo_256x36.v":65:4:65:9|Found counter in view:work.fast_async_fifo_256x36_2(verilog) instance wbin_q[8:0] 
+@N: MF176 |Default generator successful 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fast_async_fifo_256x36.v":65:4:65:9|Found counter in view:work.fast_async_fifo_256x36_1(verilog) instance wbin_q[8:0] 
+@N: MF176 |Default generator successful 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fast_async_fifo_256x36.v":65:4:65:9|Found counter in view:work.fast_async_fifo_256x36_0(verilog) instance wbin_q[8:0] 
+@N: MF176 |Default generator successful 
+@N: MF239 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fifo_apb_bridge.v":73:31:73:50|Found 4-bit decrementor, 'un1_frame_cycles_0[4:1]'
+@N: MF239 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fifo_apb_bridge.v":73:31:73:50|Found 4-bit decrementor, 'un1_frame_cycles_1[4:1]'
+@N: MF176 |Default generator successful 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Found counter in view:work.lvds_rx_channel(verilog) instance cnt_q[4:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Found counter in view:work.lvds_rx_channel_1(verilog) instance cnt_q[4:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Found counter in view:work.lvds_rx_channel_0(verilog) instance cnt_q[4:0] 
+@N: MF794 |RAM fifo_mem_q[8:0] required 360 registers during mapping 
+
+Starting factoring (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 117MB peak: 119MB)
+
+
+Finished factoring (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:02s; Memory used current: 124MB peak: 124MB)
+
+@W: BN132 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Removing sequential instance lvds_rx_channel_3.ddr_mode_q because it is equivalent to instance lvds_rx_channel_2.ddr_mode_q. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Removing sequential instance lvds_rx_channel_2.ddr_mode_q because it is equivalent to instance lvds_rx_channel_1.ddr_mode_q. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Removing sequential instance lvds_rx_channel_1.ddr_mode_q because it is equivalent to instance lvds_rx_channel_0.ddr_mode_q. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Removing sequential instance lvds_rx_channel_3.cycles_m2_q[0] because it is equivalent to instance lvds_rx_channel_2.cycles_m2_q[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Removing sequential instance lvds_rx_channel_2.cycles_m2_q[0] because it is equivalent to instance lvds_rx_channel_1.cycles_m2_q[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Removing sequential instance lvds_rx_channel_1.cycles_m2_q[0] because it is equivalent to instance lvds_rx_channel_0.cycles_m2_q[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Removing sequential instance lvds_rx_channel_3.cycles_m2_q[1] because it is equivalent to instance lvds_rx_channel_2.cycles_m2_q[1]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Removing sequential instance lvds_rx_channel_2.cycles_m2_q[1] because it is equivalent to instance lvds_rx_channel_1.cycles_m2_q[1]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Removing sequential instance lvds_rx_channel_1.cycles_m2_q[1] because it is equivalent to instance lvds_rx_channel_0.cycles_m2_q[1]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Removing sequential instance lvds_rx_channel_3.cycles_m2_q[2] because it is equivalent to instance lvds_rx_channel_2.cycles_m2_q[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+
+Starting gated-clock and generated-clock conversion (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:02s; Memory used current: 122MB peak: 125MB)
+
+
+Finished gated-clock and generated-clock conversion (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:02s; Memory used current: 122MB peak: 125MB)
+
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:02s; Memory used current: 126MB peak: 132MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:02s; Memory used current: 126MB peak: 132MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:06s; Memory used current: 135MB peak: 135MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:06s; Memory used current: 134MB peak: 135MB)
+
+@N: MF794 |RAM fifo_mem_q[8:0] required 360 registers during mapping 
+
+Finished preparing to map (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:06s; Memory used current: 133MB peak: 135MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:06s; Memory used current: 138MB peak: 140MB)
+
+
+High Fanout Net Report
+**********************
+
+Driver Instance / Pin Name                                        Fanout, notes                   
+--------------------------------------------------------------------------------------------------
+COREABC_0.genblk2.RSTSYNC2 / Q                                    711 : 709 asynchronous set/reset
+COREABC_0.UROM.INSTR_ADDR[2] / Q                                  48                              
+COREABC_0.UROM.INSTR_ADDR[3] / Q                                  61                              
+COREABC_0.UROM.INSTR_ADDR[4] / Q                                  63                              
+COREABC_0.PWDATA_M[0] / Y                                         35                              
+COREABC_0.PWDATA_M[1] / Y                                         35                              
+COREABC_0.PWDATA_M[2] / Y                                         33                              
+COREABC_0.PWDATA_M[3] / Y                                         31                              
+COREABC_0.PWDATA_M[4] / Y                                         31                              
+COREABC_0.PWDATA_M[5] / Y                                         31                              
+COREABC_0.PWDATA_M[6] / Y                                         29                              
+COREABC_0.PWDATA_M[7] / Y                                         29                              
+COREABC_0.FSM_WITH_ONEHOT.SMADDR[0] / Q                           56                              
+COREABC_0.FSM_WITH_ONEHOT.SMADDR[1] / Q                           50                              
+COREABC_0.FSM_WITH_ONEHOT.SMADDR[2] / Q                           62                              
+COREABC_0.FSM_WITH_ONEHOT.SMADDR[3] / Q                           99                              
+COREABC_0.FSM_WITH_ONEHOT.SMADDR[4] / Q                           75                              
+COREABC_0.FSM_WITH_ONEHOT.SMADDR[5] / Q                           46                              
+lvds_rx_channel_3.cnt_zero_q / Q                                  35                              
+lvds_rx_channel_3.shift_reg_en / Y                                31                              
+lvds_rx_channel_2.cnt_zero_q / Q                                  35                              
+lvds_rx_channel_2.shift_reg_en / Y                                31                              
+lvds_rx_channel_1.cnt_zero_q / Q                                  35                              
+lvds_rx_channel_1.shift_reg_en / Y                                31                              
+lvds_rx_channel_0.cnt_zero_q / Q                                  35                              
+lvds_rx_channel_0.ddr_mode_q / Q                                  124                             
+lvds_rx_channel_0.shift_reg_en / Y                                31                              
+fifo_apb_bridge_0.active_ch[0] / Q                                36                              
+fifo_apb_bridge_0.active_ch[1] / Q                                72                              
+fifo_apb_bridge_0.pop_d2 / Q                                      36                              
+fast_async_fifo_256x36_3.wrst_n / Q                               39 : 37 asynchronous set/reset  
+fast_async_fifo_256x36_2.wrst_n / Q                               39 : 37 asynchronous set/reset  
+fast_async_fifo_256x36_1.wrst_n / Q                               39 : 37 asynchronous set/reset  
+fast_async_fifo_256x36_0.wrst_n / Q                               39 : 37 asynchronous set/reset  
+CoreUARTapb_0.uUART.make_CLOCK_GEN.genblk1.baud_clock_int / Q     25                              
+CORESPI_0.USPI.UCC.un1_resetn_tx / Y                              26 : 26 asynchronous set/reset  
+CORESPI_0.USPI.URXF.rd_pointer_q[0] / Q                           93                              
+CORESPI_0.USPI.URXF.rd_pointer_q[1] / Q                           48                              
+CORESPI_0.USPI.UTXF.rd_pointer_q[0] / Q                           93                              
+CORESPI_0.USPI.UTXF.rd_pointer_q[1] / Q                           50                              
+fast_async_fifo_256x36_0.rrst_n / QN                              36 : 36 asynchronous set/reset  
+fast_async_fifo_256x36_1.rrst_n / QN                              36 : 36 asynchronous set/reset  
+fast_async_fifo_256x36_2.rrst_n / QN                              36 : 36 asynchronous set/reset  
+fast_async_fifo_256x36_3.rrst_n / QN                              36 : 36 asynchronous set/reset  
+==================================================================================================
+
+@N: FP130 |Promoting Net COREABC_0_PRESETN on CLKINT  I_178 
+@N: FP130 |Promoting Net lvds_rx_channel_0.ddr_mode_q on CLKINT  I_179 
+@N: FP130 |Promoting Net CORESPI_0.USPI.URXF.rd_pointer_q[0] on CLKINT  I_180 
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:07s; Memory used current: 140MB peak: 141MB)
+
+Replicating Sequential Instance COREABC_0.FSM_WITH_ONEHOT.SMADDR[5], fanout 46 segments 2
+Replicating Sequential Instance COREABC_0.FSM_WITH_ONEHOT.SMADDR[4], fanout 75 segments 4
+Replicating Sequential Instance COREABC_0.FSM_WITH_ONEHOT.SMADDR[3], fanout 99 segments 5
+Replicating Sequential Instance COREABC_0.FSM_WITH_ONEHOT.SMADDR[2], fanout 62 segments 3
+Replicating Sequential Instance COREABC_0.FSM_WITH_ONEHOT.SMADDR[1], fanout 50 segments 3
+Replicating Sequential Instance COREABC_0.FSM_WITH_ONEHOT.SMADDR[0], fanout 56 segments 3
+Replicating Sequential Instance COREABC_0.genblk2.RSTSYNC2, fanout 45 segments 2
+
+Added 0 Buffers
+Added 15 Cells via replication
+	Added 15 Sequential Cells via replication
+	Added 0 Combinational Cells via replication
+Buffering fast_async_fifo_256x36_3.rrst_n_i_0_i, fanout 36 segments 2
+Buffering fast_async_fifo_256x36_2.rrst_n_i_0_i, fanout 36 segments 2
+Buffering fast_async_fifo_256x36_1.rrst_n_i_0_i, fanout 36 segments 2
+Buffering fast_async_fifo_256x36_0.rrst_n_i_0_i, fanout 36 segments 2
+Replicating Sequential Instance CORESPI_0.USPI.UTXF.rd_pointer_q[1], fanout 50 segments 3
+Replicating Sequential Instance CORESPI_0.USPI.UTXF.rd_pointer_q[0], fanout 93 segments 4
+Replicating Sequential Instance CORESPI_0.USPI.URXF.rd_pointer_q[1], fanout 48 segments 2
+Replicating Combinational Instance CORESPI_0.USPI.UCC.un1_resetn_tx, fanout 26 segments 2
+Replicating Sequential Instance CoreUARTapb_0.uUART.make_CLOCK_GEN.genblk1.baud_clock_int, fanout 25 segments 2
+Buffering fast_async_fifo_256x36_0.wrst_n, fanout 39 segments 2
+Buffering fast_async_fifo_256x36_1.wrst_n, fanout 39 segments 2
+Buffering fast_async_fifo_256x36_2.wrst_n, fanout 39 segments 2
+Buffering fast_async_fifo_256x36_3.wrst_n, fanout 39 segments 2
+Replicating Sequential Instance fifo_apb_bridge_0.pop_d2, fanout 36 segments 2
+Replicating Sequential Instance fifo_apb_bridge_0.active_ch[1], fanout 72 segments 3
+Replicating Sequential Instance fifo_apb_bridge_0.active_ch[0], fanout 36 segments 2
+Replicating Combinational Instance lvds_rx_channel_0.shift_reg_en, fanout 31 segments 2
+Replicating Sequential Instance lvds_rx_channel_0.cnt_zero_q, fanout 35 segments 2
+Replicating Combinational Instance lvds_rx_channel_1.shift_reg_en, fanout 31 segments 2
+Replicating Sequential Instance lvds_rx_channel_1.cnt_zero_q, fanout 35 segments 2
+Replicating Combinational Instance lvds_rx_channel_2.shift_reg_en, fanout 31 segments 2
+Replicating Sequential Instance lvds_rx_channel_2.cnt_zero_q, fanout 35 segments 2
+Replicating Combinational Instance lvds_rx_channel_3.shift_reg_en, fanout 31 segments 2
+Replicating Sequential Instance lvds_rx_channel_3.cnt_zero_q, fanout 35 segments 2
+Buffering CoreAPB3_0_APBmslave0_PWDATA[7], fanout 29 segments 2
+Buffering CoreAPB3_0_APBmslave0_PWDATA[6], fanout 29 segments 2
+Buffering CoreAPB3_0_APBmslave0_PWDATA[5], fanout 31 segments 2
+Buffering CoreAPB3_0_APBmslave0_PWDATA[4], fanout 30 segments 2
+Buffering CoreAPB3_0_APBmslave0_PWDATA[3], fanout 29 segments 2
+Buffering CoreAPB3_0_APBmslave0_PWDATA[2], fanout 31 segments 2
+Buffering CoreAPB3_0_APBmslave0_PWDATA[1], fanout 33 segments 2
+Buffering CoreAPB3_0_APBmslave0_PWDATA[0], fanout 33 segments 2
+Buffering CoreAPB3_0_APBmslave0_PADDR[4], fanout 62 segments 3
+Buffering CoreAPB3_0_APBmslave0_PADDR[3], fanout 60 segments 3
+Buffering CoreAPB3_0_APBmslave0_PADDR[2], fanout 47 segments 2
+
+Added 21 Buffers
+Added 20 Cells via replication
+	Added 15 Sequential Cells via replication
+	Added 5 Combinational Cells via replication
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:07s; Memory used current: 140MB peak: 141MB)
+
+
+
+@S |Clock Optimization Summary
+
+
+#### START OF CLOCK OPTIMIZATION REPORT #####[
+
+Clock optimization not enabled
+0 non-gated/non-generated clock tree(s) driving 0 clock pin(s) of sequential element(s)
+2 gated/generated clock tree(s) driving 1481 clock pin(s) of sequential element(s)
+0 instances converted, 1481 sequential instances remain driven by gated/generated clocks
+
+================================================================================================================== Gated/Generated Clocks ==================================================================================================================
+Clock Tree ID     Driving Element      Drive Element Type                 Fanout     Sample Instance                          Explanation                                                                                                                   
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+@K:CKID0001       PLL_clock_0.Core     PLL                                1003       fifo_apb_bridge_0.FRAME_CYCLES_M2[4]     Gating structure creates improper gating logic. See the Gated Clocks description in the user guide for conversion requirements
+@K:CKID0002       INBUF_LVDS_2         clock definition on INBUF_LVDS     478        lvds_rx_channel_3.out_reg[31]            Clock conversion disabled                                                                                                     
+============================================================================================================================================================================================================================================================
+
+
+##### END OF CLOCK OPTIMIZATION REPORT ######]
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:07s; Memory used current: 133MB peak: 141MB)
+
+Writing Analyst data base C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\synwork\top_m1_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:07s; Memory used current: 137MB peak: 141MB)
+
+Writing EDIF Netlist and constraint files
+L-2016.09M-SP1-5
+
+Finished Writing EDIF Netlist and constraint files (Real Time elapsed 0h:00m:09s; CPU Time elapsed 0h:00m:08s; Memory used current: 139MB peak: 141MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:09s; CPU Time elapsed 0h:00m:08s; Memory used current: 137MB peak: 141MB)
+
+@N: MT615 |Found clock CLK_X2_5MHz with period 200.00ns 
+@N: MT615 |Found clock LCLKOUT_125MHz with period 8.00ns 
+@W: MT420 |Found inferred clock PLL_clock|GLA_inferred_clock with period 10.00ns. Please declare a user-defined clock on object "n:PLL_clock_0.GLA"
+
+
+##### START OF TIMING REPORT #####[
+# Timing Report written on Sat Dec 12 19:56:43 2026
+#
+
+
+Top view:               top_m1
+Library name:           PA3
+Operating conditions:   COMWCSTD ( T = 70.0, V = 1.42, P = 1.74, tree_type = balanced_tree )
+Requested Frequency:    5.0 MHz
+Wire load mode:         top
+Wire load model:        proasic3
+Paths requested:        5
+Constraint File(s):    C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\constraint\top_m1.sdc
+                       
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: -8.777
+
+                                 Requested     Estimated     Requested     Estimated                Clock        Clock              
+Starting Clock                   Frequency     Frequency     Period        Period        Slack      Type         Group              
+------------------------------------------------------------------------------------------------------------------------------------
+CLK_X2_5MHz                      5.0 MHz       NA            200.000       NA            NA         declared     default_clkgroup   
+LCLKOUT_125MHz                   125.0 MHz     71.0 MHz      8.000         14.084        -3.042     declared     default_clkgroup   
+PLL_clock|GLA_inferred_clock     100.0 MHz     53.3 MHz      10.000        18.777        -8.777     inferred     Inferred_clkgroup_0
+====================================================================================================================================
+@N: MT582 |Estimated period and frequency not reported for given clock unless the clock has at least one timing path which is not a false or a max delay path and that does not have excessive slack
+@W: MT548 :"c:/users/kamil/onedrive/pulpit/glb_125mhz/gpx2_eva_proasic3/constraint/top_m1.sdc":14:0:14:0|Source for clock GLA_50MHz not found in netlist. Run the constraint checker to verify if constraints are applied correctly.
+@W: MT548 :"c:/users/kamil/onedrive/pulpit/glb_125mhz/gpx2_eva_proasic3/constraint/top_m1.sdc":19:0:19:0|Source for clock GLB_125MHz not found in netlist. Run the constraint checker to verify if constraints are applied correctly.
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                                                      |    rise  to  rise    |    fall  to  fall   |    rise  to  fall   |    fall  to  rise  
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Starting                      Ending                        |  constraint  slack   |  constraint  slack  |  constraint  slack  |  constraint  slack 
+----------------------------------------------------------------------------------------------------------------------------------------------------
+LCLKOUT_125MHz                LCLKOUT_125MHz                |  No paths    -       |  8.000       0.047  |  No paths    -      |  4.000       -3.042
+LCLKOUT_125MHz                PLL_clock|GLA_inferred_clock  |  No paths    -       |  No paths    -      |  No paths    -      |  Diff grp    -     
+PLL_clock|GLA_inferred_clock  LCLKOUT_125MHz                |  No paths    -       |  No paths    -      |  Diff grp    -      |  No paths    -     
+PLL_clock|GLA_inferred_clock  PLL_clock|GLA_inferred_clock  |  10.000      -8.777  |  No paths    -      |  No paths    -      |  No paths    -     
+====================================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+
+
+Input Ports: 
+
+Port        Starting                     User           Arrival     Required           
+Name        Reference                    Constraint     Time        Time         Slack 
+            Clock                                                                      
+---------------------------------------------------------------------------------------
+FRAME1N     LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+FRAME1P     LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+FRAME2N     LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+FRAME2P     LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+FRAME3N     LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+FRAME3P     LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+FRAME4N     LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+FRAME4P     LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+SDO1N       LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+SDO1P       LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+SDO2N       LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+SDO2P       LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+SDO3N       LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+SDO3P       LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+SDO4N       LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+SDO4P       LCLKOUT_125MHz (falling)     4.600          4.600       1.558        -3.042
+=======================================================================================
+
+
+
+====================================
+Detailed Report for Clock: LCLKOUT_125MHz
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+             Starting                                            Arrival           
+Instance     Reference          Type     Pin         Net         Time        Slack 
+             Clock                                                                 
+-----------------------------------------------------------------------------------
+FRAME1N      LCLKOUT_125MHz     Port     FRAME1N     FRAME1N     4.600       -3.042
+FRAME1P      LCLKOUT_125MHz     Port     FRAME1P     FRAME1P     4.600       -3.042
+FRAME2N      LCLKOUT_125MHz     Port     FRAME2N     FRAME2N     4.600       -3.042
+FRAME2P      LCLKOUT_125MHz     Port     FRAME2P     FRAME2P     4.600       -3.042
+FRAME3N      LCLKOUT_125MHz     Port     FRAME3N     FRAME3N     4.600       -3.042
+FRAME3P      LCLKOUT_125MHz     Port     FRAME3P     FRAME3P     4.600       -3.042
+FRAME4N      LCLKOUT_125MHz     Port     FRAME4N     FRAME4N     4.600       -3.042
+FRAME4P      LCLKOUT_125MHz     Port     FRAME4P     FRAME4P     4.600       -3.042
+SDO1N        LCLKOUT_125MHz     Port     SDO1N       SDO1N       4.600       -3.042
+SDO1P        LCLKOUT_125MHz     Port     SDO1P       SDO1P       4.600       -3.042
+===================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                  Starting                                                   Required           
+Instance                          Reference          Type         Pin     Net                Time         Slack 
+                                  Clock                                                                         
+----------------------------------------------------------------------------------------------------------------
+lvds_rx_channel_2.u_ddr_frame     LCLKOUT_125MHz     DDR_REG      D       INBUF_LVDS_6_Y     3.826        -3.042
+lvds_rx_channel_1.u_ddr_frame     LCLKOUT_125MHz     DDR_REG      D       INBUF_LVDS_4_Y     3.826        -3.042
+lvds_rx_channel_0.u_ddr_frame     LCLKOUT_125MHz     DDR_REG      D       INBUF_LVDS_1_Y     3.826        -3.042
+lvds_rx_channel_3.u_ddr_frame     LCLKOUT_125MHz     DDR_REG      D       INBUF_LVDS_8_Y     3.826        -3.042
+lvds_rx_channel_2.u_ddr_sdo       LCLKOUT_125MHz     DDR_REG      D       INBUF_LVDS_5_Y     3.826        -3.042
+lvds_rx_channel_3.u_ddr_sdo       LCLKOUT_125MHz     DDR_REG      D       INBUF_LVDS_7_Y     3.826        -3.042
+lvds_rx_channel_0.u_ddr_sdo       LCLKOUT_125MHz     DDR_REG      D       INBUF_LVDS_0_Y     3.826        -3.042
+lvds_rx_channel_1.u_ddr_sdo       LCLKOUT_125MHz     DDR_REG      D       INBUF_LVDS_3_Y     3.826        -3.042
+lvds_rx_channel_3.cnt_q[0]        LCLKOUT_125MHz     DFN1E1C0     E       cnt_qe             7.392        0.047 
+lvds_rx_channel_2.cnt_q[0]        LCLKOUT_125MHz     DFN1E1C0     E       cnt_qe             7.392        0.047 
+================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      4.000
+    - Setup time:                            0.174
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         3.826
+
+    - Propagation time:                      2.268
+    - User constraint on starting point:     4.600
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -3.042
+
+    Number of logic level(s):                1
+    Starting point:                          FRAME1N / FRAME1N
+    Ending point:                            lvds_rx_channel_0.u_ddr_frame / D
+    The start point is clocked by            LCLKOUT_125MHz [falling]
+    The end   point is clocked by            LCLKOUT_125MHz [rising] on pin CLK
+
+Instance / Net                                   Pin         Pin               Arrival     No. of    
+Name                              Type           Name        Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------
+FRAME1N                           Port           FRAME1N     In      0.000     4.600       -         
+FRAME1N                           Net            -           -       0.000     -           1         
+INBUF_LVDS_1                      INBUF_LVDS     PADN        In      -         4.600       -         
+INBUF_LVDS_1                      INBUF_LVDS     Y           Out     1.946     6.547       -         
+INBUF_LVDS_1_Y                    Net            -           -       0.322     -           1         
+lvds_rx_channel_0.u_ddr_frame     DDR_REG        D           In      -         6.868       -         
+=====================================================================================================
+Total path delay (propagation time + setup) of 2.442 is 2.120(86.8%) logic and 0.322(13.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+Path information for path number 2: 
+      Requested Period:                      4.000
+    - Setup time:                            0.174
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         3.826
+
+    - Propagation time:                      2.268
+    - User constraint on starting point:     4.600
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -3.042
+
+    Number of logic level(s):                1
+    Starting point:                          FRAME1P / FRAME1P
+    Ending point:                            lvds_rx_channel_0.u_ddr_frame / D
+    The start point is clocked by            LCLKOUT_125MHz [falling]
+    The end   point is clocked by            LCLKOUT_125MHz [rising] on pin CLK
+
+Instance / Net                                   Pin         Pin               Arrival     No. of    
+Name                              Type           Name        Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------
+FRAME1P                           Port           FRAME1P     In      0.000     4.600       -         
+FRAME1P                           Net            -           -       0.000     -           1         
+INBUF_LVDS_1                      INBUF_LVDS     PADP        In      -         4.600       -         
+INBUF_LVDS_1                      INBUF_LVDS     Y           Out     1.946     6.547       -         
+INBUF_LVDS_1_Y                    Net            -           -       0.322     -           1         
+lvds_rx_channel_0.u_ddr_frame     DDR_REG        D           In      -         6.868       -         
+=====================================================================================================
+Total path delay (propagation time + setup) of 2.442 is 2.120(86.8%) logic and 0.322(13.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+Path information for path number 3: 
+      Requested Period:                      4.000
+    - Setup time:                            0.174
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         3.826
+
+    - Propagation time:                      2.268
+    - User constraint on starting point:     4.600
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -3.042
+
+    Number of logic level(s):                1
+    Starting point:                          FRAME2N / FRAME2N
+    Ending point:                            lvds_rx_channel_1.u_ddr_frame / D
+    The start point is clocked by            LCLKOUT_125MHz [falling]
+    The end   point is clocked by            LCLKOUT_125MHz [rising] on pin CLK
+
+Instance / Net                                   Pin         Pin               Arrival     No. of    
+Name                              Type           Name        Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------
+FRAME2N                           Port           FRAME2N     In      0.000     4.600       -         
+FRAME2N                           Net            -           -       0.000     -           1         
+INBUF_LVDS_4                      INBUF_LVDS     PADN        In      -         4.600       -         
+INBUF_LVDS_4                      INBUF_LVDS     Y           Out     1.946     6.547       -         
+INBUF_LVDS_4_Y                    Net            -           -       0.322     -           1         
+lvds_rx_channel_1.u_ddr_frame     DDR_REG        D           In      -         6.868       -         
+=====================================================================================================
+Total path delay (propagation time + setup) of 2.442 is 2.120(86.8%) logic and 0.322(13.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+Path information for path number 4: 
+      Requested Period:                      4.000
+    - Setup time:                            0.174
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         3.826
+
+    - Propagation time:                      2.268
+    - User constraint on starting point:     4.600
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -3.042
+
+    Number of logic level(s):                1
+    Starting point:                          FRAME2P / FRAME2P
+    Ending point:                            lvds_rx_channel_1.u_ddr_frame / D
+    The start point is clocked by            LCLKOUT_125MHz [falling]
+    The end   point is clocked by            LCLKOUT_125MHz [rising] on pin CLK
+
+Instance / Net                                   Pin         Pin               Arrival     No. of    
+Name                              Type           Name        Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------
+FRAME2P                           Port           FRAME2P     In      0.000     4.600       -         
+FRAME2P                           Net            -           -       0.000     -           1         
+INBUF_LVDS_4                      INBUF_LVDS     PADP        In      -         4.600       -         
+INBUF_LVDS_4                      INBUF_LVDS     Y           Out     1.946     6.547       -         
+INBUF_LVDS_4_Y                    Net            -           -       0.322     -           1         
+lvds_rx_channel_1.u_ddr_frame     DDR_REG        D           In      -         6.868       -         
+=====================================================================================================
+Total path delay (propagation time + setup) of 2.442 is 2.120(86.8%) logic and 0.322(13.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+Path information for path number 5: 
+      Requested Period:                      4.000
+    - Setup time:                            0.174
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         3.826
+
+    - Propagation time:                      2.268
+    - User constraint on starting point:     4.600
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -3.042
+
+    Number of logic level(s):                1
+    Starting point:                          FRAME3N / FRAME3N
+    Ending point:                            lvds_rx_channel_2.u_ddr_frame / D
+    The start point is clocked by            LCLKOUT_125MHz [falling]
+    The end   point is clocked by            LCLKOUT_125MHz [rising] on pin CLK
+
+Instance / Net                                   Pin         Pin               Arrival     No. of    
+Name                              Type           Name        Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------
+FRAME3N                           Port           FRAME3N     In      0.000     4.600       -         
+FRAME3N                           Net            -           -       0.000     -           1         
+INBUF_LVDS_6                      INBUF_LVDS     PADN        In      -         4.600       -         
+INBUF_LVDS_6                      INBUF_LVDS     Y           Out     1.946     6.547       -         
+INBUF_LVDS_6_Y                    Net            -           -       0.322     -           1         
+lvds_rx_channel_2.u_ddr_frame     DDR_REG        D           In      -         6.868       -         
+=====================================================================================================
+Total path delay (propagation time + setup) of 2.442 is 2.120(86.8%) logic and 0.322(13.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+
+====================================
+Detailed Report for Clock: PLL_clock|GLA_inferred_clock
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                        Starting                                                                               Arrival           
+Instance                                Reference                        Type       Pin     Net                                Time        Slack 
+                                        Clock                                                                                                    
+-------------------------------------------------------------------------------------------------------------------------------------------------
+COREABC_0.UROM\.INSTR_ADDR[3]           PLL_clock|GLA_inferred_clock     DFN1       Q       UROM\.INSTR_ADDR[3]                0.737       -8.777
+COREABC_0.UROM\.INSTR_ADDR[4]           PLL_clock|GLA_inferred_clock     DFN1       Q       UROM\.INSTR_ADDR[4]                0.580       -8.648
+COREABC_0.UROM\.INSTR_ADDR[2]           PLL_clock|GLA_inferred_clock     DFN1       Q       UROM\.INSTR_ADDR[2]                0.737       -6.755
+COREABC_0.UROM\.INSTR_SLOT[0]           PLL_clock|GLA_inferred_clock     DFN1       Q       UROM\.INSTR_SLOT[0]                0.737       -6.628
+COREABC_0.FSM_WITH_ONEHOT\.PSELI        PLL_clock|GLA_inferred_clock     DFN1C0     Q       FSM_WITH_ONEHOT\.PSELI             0.580       -6.501
+COREABC_0.UROM\.INSTR_SLOT[1]           PLL_clock|GLA_inferred_clock     DFN1       Q       UROM\.INSTR_SLOT[1]                0.737       -6.446
+COREABC_0.UROM\.INSTR_ADDR[5]           PLL_clock|GLA_inferred_clock     DFN1       Q       UROM\.INSTR_ADDR[5]                0.737       -5.850
+COREABC_0.UROM\.INSTR_SCMD[0]           PLL_clock|GLA_inferred_clock     DFN1       Q       UROM\.INSTR_SCMD[0]                0.580       -5.846
+COREABC_0.FSM_WITH_ONEHOT\.PENABLEI     PLL_clock|GLA_inferred_clock     DFN1C0     Q       FSM_WITH_ONEHOT\.PENABLEI          0.580       -5.836
+fast_async_fifo_256x36_1.EMPTY          PLL_clock|GLA_inferred_clock     DFN1P0     Q       fast_async_fifo_256x36_1_EMPTY     0.737       -5.789
+=================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                     Starting                                                                       Required           
+Instance                             Reference                        Type         Pin     Net                      Time         Slack 
+                                     Clock                                                                                             
+---------------------------------------------------------------------------------------------------------------------------------------
+COREABC_0.STD_ACCUM_ZERO             PLL_clock|GLA_inferred_clock     DFN1E1C0     D       to_logic_2\.tmp_4[0]     9.461        -8.777
+CORESPI_0.USPI.URXF.empty_out        PLL_clock|GLA_inferred_clock     DFN1P0       D       empty_out_2              9.427        -7.329
+COREABC_0.ACCUMULATOR[0]             PLL_clock|GLA_inferred_clock     DFN1E1C0     D       ACCUM_NEXT[0]            9.461        -7.311
+CORESPI_0.USPI.URXF.full_out         PLL_clock|GLA_inferred_clock     DFN1P0       D       full_out_2               9.461        -6.818
+COREABC_0.ACCUMULATOR[7]             PLL_clock|GLA_inferred_clock     DFN1E1C0     D       ACCUM_NEXT[7]            9.461        -6.715
+COREABC_0.STD_ACCUM_NEG              PLL_clock|GLA_inferred_clock     DFN1E1C0     D       ACCUM_NEXT[7]            9.461        -6.715
+CORESPI_0.USPI.URXF.counter_q[5]     PLL_clock|GLA_inferred_clock     DFN1C0       D       N_13                     9.461        -6.653
+COREABC_0.ACCUMULATOR[2]             PLL_clock|GLA_inferred_clock     DFN1E1C0     D       ACCUM_NEXT[2]            9.496        -6.262
+COREABC_0.ACCUMULATOR[6]             PLL_clock|GLA_inferred_clock     DFN1E1C0     D       ACCUM_NEXT[6]            9.496        -6.262
+COREABC_0.ACCUMULATOR[1]             PLL_clock|GLA_inferred_clock     DFN1E1C0     D       ACCUM_NEXT[1]            9.496        -6.158
+=======================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      10.000
+    - Setup time:                            0.539
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         9.461
+
+    - Propagation time:                      18.238
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     -8.777
+
+    Number of logic level(s):                11
+    Starting point:                          COREABC_0.UROM\.INSTR_ADDR[3] / Q
+    Ending point:                            COREABC_0.STD_ACCUM_ZERO / D
+    The start point is clocked by            PLL_clock|GLA_inferred_clock [rising] on pin CLK
+    The end   point is clocked by            PLL_clock|GLA_inferred_clock [rising] on pin CLK
+
+Instance / Net                                                           Pin      Pin               Arrival     No. of    
+Name                                                        Type         Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------------------------------------------
+COREABC_0.UROM\.INSTR_ADDR[3]                               DFN1         Q        Out     0.737     0.737       -         
+UROM\.INSTR_ADDR[3]                                         Net          -        -       2.437     -           23        
+COREABC_0_PADDR_M_RNIVLR2_0[3]                              BUFF         A        In      -         3.174       -         
+COREABC_0_PADDR_M_RNIVLR2_0[3]                              BUFF         Y        Out     0.499     3.672       -         
+CoreAPB3_0_APBmslave0_PADDR_1[3]                            Net          -        -       2.353     -           20        
+CORESPI_0.USPI.UCON.un1_PADDR_1                             NOR3A        A        In      -         6.026       -         
+CORESPI_0.USPI.UCON.un1_PADDR_1                             NOR3A        Y        Out     0.641     6.667       -         
+un1_PADDR_1                                                 Net          -        -       0.322     -           1         
+CORESPI_0.USPI.UCON.un1_PADDR                               NOR2B        B        In      -         6.989       -         
+CORESPI_0.USPI.UCON.un1_PADDR                               NOR2B        Y        Out     0.627     7.616       -         
+un1_PADDR                                                   Net          -        -       1.708     -           10        
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a1[1]                NOR3B        C        In      -         9.324       -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a1[1]                NOR3B        Y        Out     0.488     9.813       -         
+PRDATA_0_iv_i_a1[1]                                         Net          -        -       1.184     -           4         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_2_2[7]               OR3          C        In      -         10.996      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_2_2[7]               OR3          Y        Out     0.683     11.679      -         
+PRDATA_0_iv_i_2_2[7]                                        Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_2_3[7]               AO1A         C        In      -         12.001      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_2_3[7]               AO1A         Y        Out     0.655     12.656      -         
+PRDATA_0_iv_i_2_3[7]                                        Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3_RNI7M1NN[7]     AOI1         C        In      -         12.977      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3_RNI7M1NN[7]     AOI1         Y        Out     0.487     13.464      -         
+N_7                                                         Net          -        -       0.322     -           1         
+COREABC_0.PRDATA_M_RNIKUBM[7]                               NOR2B        A        In      -         13.786      -         
+COREABC_0.PRDATA_M_RNIKUBM[7]                               NOR2B        Y        Out     0.514     14.300      -         
+PRDATA_M_m[7]                                               Net          -        -       0.322     -           1         
+COREABC_0.ACCUMULATOR_RNISF2L1[7]                           OR3          C        In      -         14.621      -         
+COREABC_0.ACCUMULATOR_RNISF2L1[7]                           OR3          Y        Out     0.751     15.372      -         
+ACCUM_NEXT[7]                                               Net          -        -       0.806     -           3         
+COREABC_0.STD_ACCUM_ZERO_RNO_2                              NOR3         C        In      -         16.179      -         
+COREABC_0.STD_ACCUM_ZERO_RNO_2                              NOR3         Y        Out     0.751     16.930      -         
+to_logic_2\.tmp_4_2[0]                                      Net          -        -       0.322     -           1         
+COREABC_0.STD_ACCUM_ZERO_RNO                                NOR3C        C        In      -         17.251      -         
+COREABC_0.STD_ACCUM_ZERO_RNO                                NOR3C        Y        Out     0.666     17.917      -         
+to_logic_2\.tmp_4[0]                                        Net          -        -       0.322     -           1         
+COREABC_0.STD_ACCUM_ZERO                                    DFN1E1C0     D        In      -         18.238      -         
+==========================================================================================================================
+Total path delay (propagation time + setup) of 18.777 is 8.038(42.8%) logic and 10.739(57.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+Path information for path number 2: 
+      Requested Period:                      10.000
+    - Setup time:                            0.504
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         9.496
+
+    - Propagation time:                      18.144
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -8.648
+
+    Number of logic level(s):                11
+    Starting point:                          COREABC_0.UROM\.INSTR_ADDR[4] / Q
+    Ending point:                            COREABC_0.STD_ACCUM_ZERO / D
+    The start point is clocked by            PLL_clock|GLA_inferred_clock [rising] on pin CLK
+    The end   point is clocked by            PLL_clock|GLA_inferred_clock [rising] on pin CLK
+
+Instance / Net                                                           Pin      Pin               Arrival     No. of    
+Name                                                        Type         Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------------------------------------------
+COREABC_0.UROM\.INSTR_ADDR[4]                               DFN1         Q        Out     0.580     0.580       -         
+UROM\.INSTR_ADDR[4]                                         Net          -        -       2.437     -           23        
+COREABC_0_PADDR_M_RNI0NR2_0[4]                              BUFF         A        In      -         3.017       -         
+COREABC_0_PADDR_M_RNI0NR2_0[4]                              BUFF         Y        Out     0.499     3.516       -         
+CoreAPB3_0_APBmslave0_PADDR_1[4]                            Net          -        -       2.381     -           21        
+CORESPI_0.USPI.URF.control17_0_o2_0                         OR3A         A        In      -         5.897       -         
+CORESPI_0.USPI.URF.control17_0_o2_0                         OR3A         Y        Out     0.525     6.422       -         
+N_64                                                        Net          -        -       1.526     -           7         
+CORESPI_0.USPI.URF.control17_0_o2                           OR2          A        In      -         7.948       -         
+CORESPI_0.USPI.URF.control17_0_o2                           OR2          Y        Out     0.507     8.455       -         
+N_65                                                        Net          -        -       1.526     -           7         
+CORESPI_0.USPI.URF.control2_RNIUHUM[7]                      OR2A         B        In      -         9.981       -         
+CORESPI_0.USPI.URF.control2_RNIUHUM[7]                      OR2A         Y        Out     0.646     10.628      -         
+control2_m_i[7]                                             Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3[7]              AND2         B        In      -         10.949      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3[7]              AND2         Y        Out     0.627     11.577      -         
+PRDATA_0_iv_i_a0_3[7]                                       Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3_RNI0BJA1[7]     AOI1B        C        In      -         11.898      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3_RNI0BJA1[7]     AOI1B        Y        Out     0.405     12.303      -         
+PRDATA_0_iv_i_a0_5[7]                                       Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3_RNI7M1NN[7]     AOI1         B        In      -         12.624      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3_RNI7M1NN[7]     AOI1         Y        Out     0.931     13.556      -         
+N_7                                                         Net          -        -       0.322     -           1         
+COREABC_0.PRDATA_M_RNIKUBM[7]                               NOR2B        A        In      -         13.878      -         
+COREABC_0.PRDATA_M_RNIKUBM[7]                               NOR2B        Y        Out     0.488     14.366      -         
+PRDATA_M_m[7]                                               Net          -        -       0.322     -           1         
+COREABC_0.ACCUMULATOR_RNISF2L1[7]                           OR3          C        In      -         14.687      -         
+COREABC_0.ACCUMULATOR_RNISF2L1[7]                           OR3          Y        Out     0.683     15.370      -         
+ACCUM_NEXT[7]                                               Net          -        -       0.806     -           3         
+COREABC_0.STD_ACCUM_ZERO_RNO_2                              NOR3         C        In      -         16.177      -         
+COREABC_0.STD_ACCUM_ZERO_RNO_2                              NOR3         Y        Out     0.683     16.860      -         
+to_logic_2\.tmp_4_2[0]                                      Net          -        -       0.322     -           1         
+COREABC_0.STD_ACCUM_ZERO_RNO                                NOR3C        C        In      -         17.181      -         
+COREABC_0.STD_ACCUM_ZERO_RNO                                NOR3C        Y        Out     0.641     17.823      -         
+to_logic_2\.tmp_4[0]                                        Net          -        -       0.322     -           1         
+COREABC_0.STD_ACCUM_ZERO                                    DFN1E1C0     D        In      -         18.144      -         
+==========================================================================================================================
+Total path delay (propagation time + setup) of 18.648 is 7.721(41.4%) logic and 10.927(58.6%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+Path information for path number 3: 
+      Requested Period:                      10.000
+    - Setup time:                            0.504
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         9.496
+
+    - Propagation time:                      18.041
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -8.545
+
+    Number of logic level(s):                11
+    Starting point:                          COREABC_0.UROM\.INSTR_ADDR[4] / Q
+    Ending point:                            COREABC_0.STD_ACCUM_ZERO / D
+    The start point is clocked by            PLL_clock|GLA_inferred_clock [rising] on pin CLK
+    The end   point is clocked by            PLL_clock|GLA_inferred_clock [rising] on pin CLK
+
+Instance / Net                                                           Pin      Pin               Arrival     No. of    
+Name                                                        Type         Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------------------------------------------
+COREABC_0.UROM\.INSTR_ADDR[4]                               DFN1         Q        Out     0.580     0.580       -         
+UROM\.INSTR_ADDR[4]                                         Net          -        -       2.437     -           23        
+COREABC_0_PADDR_M_RNI0NR2_0[4]                              BUFF         A        In      -         3.017       -         
+COREABC_0_PADDR_M_RNI0NR2_0[4]                              BUFF         Y        Out     0.499     3.516       -         
+CoreAPB3_0_APBmslave0_PADDR_1[4]                            Net          -        -       2.381     -           21        
+CORESPI_0.USPI.URF.control17_0_o2_0                         OR3A         A        In      -         5.897       -         
+CORESPI_0.USPI.URF.control17_0_o2_0                         OR3A         Y        Out     0.525     6.422       -         
+N_64                                                        Net          -        -       1.526     -           7         
+CORESPI_0.USPI.URF.control17_0_o2                           OR2          A        In      -         7.948       -         
+CORESPI_0.USPI.URF.control17_0_o2                           OR2          Y        Out     0.507     8.455       -         
+N_65                                                        Net          -        -       1.526     -           7         
+CORESPI_0.USPI.URF.int_masked_m_0_a2_0[0]                   NOR2         A        In      -         9.981       -         
+CORESPI_0.USPI.URF.int_masked_m_0_a2_0[0]                   NOR2         Y        Out     0.507     10.489      -         
+N_126                                                       Net          -        -       0.386     -           2         
+CORESPI_0.USPI.URF.int_raw_RNITUBN[7]                       NOR3C        C        In      -         10.874      -         
+CORESPI_0.USPI.URF.int_raw_RNITUBN[7]                       NOR3C        Y        Out     0.666     11.540      -         
+int_masked_m[7]                                             Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_6[7]              NOR3B        C        In      -         11.861      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_6[7]              NOR3B        Y        Out     0.360     12.221      -         
+PRDATA_0_iv_i_a0_6[7]                                       Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3_RNI7M1NN[7]     AOI1         A        In      -         12.543      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3_RNI7M1NN[7]     AOI1         Y        Out     0.911     13.453      -         
+N_7                                                         Net          -        -       0.322     -           1         
+COREABC_0.PRDATA_M_RNIKUBM[7]                               NOR2B        A        In      -         13.775      -         
+COREABC_0.PRDATA_M_RNIKUBM[7]                               NOR2B        Y        Out     0.488     14.263      -         
+PRDATA_M_m[7]                                               Net          -        -       0.322     -           1         
+COREABC_0.ACCUMULATOR_RNISF2L1[7]                           OR3          C        In      -         14.585      -         
+COREABC_0.ACCUMULATOR_RNISF2L1[7]                           OR3          Y        Out     0.683     15.268      -         
+ACCUM_NEXT[7]                                               Net          -        -       0.806     -           3         
+COREABC_0.STD_ACCUM_ZERO_RNO_2                              NOR3         C        In      -         16.074      -         
+COREABC_0.STD_ACCUM_ZERO_RNO_2                              NOR3         Y        Out     0.683     16.757      -         
+to_logic_2\.tmp_4_2[0]                                      Net          -        -       0.322     -           1         
+COREABC_0.STD_ACCUM_ZERO_RNO                                NOR3C        C        In      -         17.079      -         
+COREABC_0.STD_ACCUM_ZERO_RNO                                NOR3C        Y        Out     0.641     17.720      -         
+to_logic_2\.tmp_4[0]                                        Net          -        -       0.322     -           1         
+COREABC_0.STD_ACCUM_ZERO                                    DFN1E1C0     D        In      -         18.041      -         
+==========================================================================================================================
+Total path delay (propagation time + setup) of 18.545 is 7.554(40.7%) logic and 10.991(59.3%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+Path information for path number 4: 
+      Requested Period:                      10.000
+    - Setup time:                            0.539
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         9.461
+
+    - Propagation time:                      17.583
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -8.121
+
+    Number of logic level(s):                11
+    Starting point:                          COREABC_0.UROM\.INSTR_ADDR[3] / Q
+    Ending point:                            COREABC_0.STD_ACCUM_ZERO / D
+    The start point is clocked by            PLL_clock|GLA_inferred_clock [rising] on pin CLK
+    The end   point is clocked by            PLL_clock|GLA_inferred_clock [rising] on pin CLK
+
+Instance / Net                                                           Pin      Pin               Arrival     No. of    
+Name                                                        Type         Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------------------------------------------
+COREABC_0.UROM\.INSTR_ADDR[3]                               DFN1         Q        Out     0.737     0.737       -         
+UROM\.INSTR_ADDR[3]                                         Net          -        -       2.437     -           23        
+COREABC_0_PADDR_M_RNIVLR2_0[3]                              BUFF         A        In      -         3.174       -         
+COREABC_0_PADDR_M_RNIVLR2_0[3]                              BUFF         Y        Out     0.499     3.672       -         
+CoreAPB3_0_APBmslave0_PADDR_1[3]                            Net          -        -       2.353     -           20        
+CORESPI_0.USPI.UCON.un1_PADDR_1                             NOR3A        A        In      -         6.026       -         
+CORESPI_0.USPI.UCON.un1_PADDR_1                             NOR3A        Y        Out     0.641     6.667       -         
+un1_PADDR_1                                                 Net          -        -       0.322     -           1         
+CORESPI_0.USPI.UCON.un1_PADDR                               NOR2B        B        In      -         6.989       -         
+CORESPI_0.USPI.UCON.un1_PADDR                               NOR2B        Y        Out     0.627     7.616       -         
+un1_PADDR                                                   Net          -        -       1.708     -           10        
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_0[2]              NOR2A        B        In      -         9.324       -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_0[2]              NOR2A        Y        Out     0.407     9.731       -         
+PRDATA_0_iv_i_a0_0[2]                                       Net          -        -       0.806     -           3         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_1[7]              AOI1B        C        In      -         10.537      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_1[7]              AOI1B        Y        Out     0.398     10.935      -         
+PRDATA_0_iv_i_a0_1[7]                                       Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_6[7]              NOR3B        B        In      -         11.257      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_6[7]              NOR3B        Y        Out     0.624     11.881      -         
+PRDATA_0_iv_i_a0_6[7]                                       Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3_RNI7M1NN[7]     AOI1         A        In      -         12.202      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_3_RNI7M1NN[7]     AOI1         Y        Out     0.607     12.809      -         
+N_7                                                         Net          -        -       0.322     -           1         
+COREABC_0.PRDATA_M_RNIKUBM[7]                               NOR2B        A        In      -         13.130      -         
+COREABC_0.PRDATA_M_RNIKUBM[7]                               NOR2B        Y        Out     0.514     13.645      -         
+PRDATA_M_m[7]                                               Net          -        -       0.322     -           1         
+COREABC_0.ACCUMULATOR_RNISF2L1[7]                           OR3          C        In      -         13.966      -         
+COREABC_0.ACCUMULATOR_RNISF2L1[7]                           OR3          Y        Out     0.751     14.717      -         
+ACCUM_NEXT[7]                                               Net          -        -       0.806     -           3         
+COREABC_0.STD_ACCUM_ZERO_RNO_2                              NOR3         C        In      -         15.523      -         
+COREABC_0.STD_ACCUM_ZERO_RNO_2                              NOR3         Y        Out     0.751     16.274      -         
+to_logic_2\.tmp_4_2[0]                                      Net          -        -       0.322     -           1         
+COREABC_0.STD_ACCUM_ZERO_RNO                                NOR3C        C        In      -         16.596      -         
+COREABC_0.STD_ACCUM_ZERO_RNO                                NOR3C        Y        Out     0.666     17.261      -         
+to_logic_2\.tmp_4[0]                                        Net          -        -       0.322     -           1         
+COREABC_0.STD_ACCUM_ZERO                                    DFN1E1C0     D        In      -         17.583      -         
+==========================================================================================================================
+Total path delay (propagation time + setup) of 18.121 is 7.760(42.8%) logic and 10.362(57.2%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+Path information for path number 5: 
+      Requested Period:                      10.000
+    - Setup time:                            0.539
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         9.461
+
+    - Propagation time:                      17.555
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -8.094
+
+    Number of logic level(s):                11
+    Starting point:                          COREABC_0.UROM\.INSTR_ADDR[3] / Q
+    Ending point:                            COREABC_0.STD_ACCUM_ZERO / D
+    The start point is clocked by            PLL_clock|GLA_inferred_clock [rising] on pin CLK
+    The end   point is clocked by            PLL_clock|GLA_inferred_clock [rising] on pin CLK
+
+Instance / Net                                                           Pin      Pin               Arrival     No. of    
+Name                                                        Type         Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------------------------------------------
+COREABC_0.UROM\.INSTR_ADDR[3]                               DFN1         Q        Out     0.737     0.737       -         
+UROM\.INSTR_ADDR[3]                                         Net          -        -       2.437     -           23        
+COREABC_0_PADDR_M_RNIVLR2_0[3]                              BUFF         A        In      -         3.174       -         
+COREABC_0_PADDR_M_RNIVLR2_0[3]                              BUFF         Y        Out     0.499     3.672       -         
+CoreAPB3_0_APBmslave0_PADDR_1[3]                            Net          -        -       2.353     -           20        
+CORESPI_0.USPI.UCON.un1_PADDR_1                             NOR3A        A        In      -         6.026       -         
+CORESPI_0.USPI.UCON.un1_PADDR_1                             NOR3A        Y        Out     0.641     6.667       -         
+un1_PADDR_1                                                 Net          -        -       0.322     -           1         
+CORESPI_0.USPI.UCON.un1_PADDR                               NOR2B        B        In      -         6.989       -         
+CORESPI_0.USPI.UCON.un1_PADDR                               NOR2B        Y        Out     0.627     7.616       -         
+un1_PADDR                                                   Net          -        -       1.708     -           10        
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a1[1]                NOR3B        C        In      -         9.324       -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a1[1]                NOR3B        Y        Out     0.488     9.813       -         
+PRDATA_0_iv_i_a1[1]                                         Net          -        -       1.184     -           4         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_2_2[6]               OR3          C        In      -         10.996      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_2_2[6]               OR3          Y        Out     0.683     11.679      -         
+PRDATA_0_iv_i_2_2[6]                                        Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_2_3[6]               AO1A         C        In      -         12.001      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_2_3[6]               AO1A         Y        Out     0.655     12.656      -         
+PRDATA_0_iv_i_2_3[6]                                        Net          -        -       0.322     -           1         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_2_RNISPMCM[6]     AOI1         C        In      -         12.977      -         
+CoreAPB3_0.u_mux_p_to_b3.PRDATA_0_iv_i_a0_2_RNISPMCM[6]     AOI1         Y        Out     0.487     13.464      -         
+N_9                                                         Net          -        -       0.322     -           1         
+COREABC_0.PRDATA_M_RNIJTBM[6]                               NOR2B        A        In      -         13.786      -         
+COREABC_0.PRDATA_M_RNIJTBM[6]                               NOR2B        Y        Out     0.514     14.300      -         
+PRDATA_M_m[6]                                               Net          -        -       0.322     -           1         
+COREABC_0.ACCUMULATOR_RNINA2L1[6]                           OR3          C        In      -         14.621      -         
+COREABC_0.ACCUMULATOR_RNINA2L1[6]                           OR3          Y        Out     0.751     15.372      -         
+ACCUM_NEXT[6]                                               Net          -        -       0.386     -           2         
+COREABC_0.STD_ACCUM_ZERO_RNO_2                              NOR3         A        In      -         15.758      -         
+COREABC_0.STD_ACCUM_ZERO_RNO_2                              NOR3         Y        Out     0.488     16.246      -         
+to_logic_2\.tmp_4_2[0]                                      Net          -        -       0.322     -           1         
+COREABC_0.STD_ACCUM_ZERO_RNO                                NOR3C        C        In      -         16.568      -         
+COREABC_0.STD_ACCUM_ZERO_RNO                                NOR3C        Y        Out     0.666     17.233      -         
+to_logic_2\.tmp_4[0]                                        Net          -        -       0.322     -           1         
+COREABC_0.STD_ACCUM_ZERO                                    DFN1E1C0     D        In      -         17.555      -         
+==========================================================================================================================
+Total path delay (propagation time + setup) of 18.094 is 7.775(43.0%) logic and 10.318(57.0%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+@W: MT447 :"c:/users/kamil/onedrive/pulpit/glb_125mhz/gpx2_eva_proasic3/constraint/top_m1.sdc":36:0:36:0|Timing constraint (from [get_clocks GLA_50MHz] to [get_clocks LCLKOUT_125MHz]) (false path) was not applied to the design because none of the '-from' objects specified by the constraint exist in the design 
+@W: MT447 :"c:/users/kamil/onedrive/pulpit/glb_125mhz/gpx2_eva_proasic3/constraint/top_m1.sdc":37:0:37:0|Timing constraint (from [get_clocks LCLKOUT_125MHz] to [get_clocks GLA_50MHz]) (false path) was not applied to the design because none of the '-to' objects specified by the constraint exist in the design 
+
+Finished final timing analysis (Real Time elapsed 0h:00m:09s; CPU Time elapsed 0h:00m:08s; Memory used current: 137MB peak: 141MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:09s; CPU Time elapsed 0h:00m:08s; Memory used current: 137MB peak: 141MB)
+
+--------------------------------------------------------------------------------
+Target Part: A3P250_VQFP100_STD
+Report for cell top_m1.verilog
+  Core Cell usage:
+              cell count     area count*area
+              AND2    25      1.0       25.0
+               AO1    28      1.0       28.0
+              AO12     1      1.0        1.0
+              AO13     4      1.0        4.0
+              AO15     1      1.0        1.0
+              AO16     4      1.0        4.0
+              AO18     5      1.0        5.0
+              AO1A    25      1.0       25.0
+              AO1B     4      1.0        4.0
+              AO1C     9      1.0        9.0
+              AO1D     3      1.0        3.0
+              AOI1    19      1.0       19.0
+             AOI1B    12      1.0       12.0
+               AX1    13      1.0       13.0
+              AX1A     7      1.0        7.0
+              AX1B     9      1.0        9.0
+              AX1C    18      1.0       18.0
+              AX1D     5      1.0        5.0
+              AX1E     1      1.0        1.0
+              AXO2     1      1.0        1.0
+              AXO7     1      1.0        1.0
+             AXOI1     1      1.0        1.0
+             AXOI4     4      1.0        4.0
+             AXOI5     3      1.0        3.0
+              BUFF    21      1.0       21.0
+            CLKINT     4      0.0        0.0
+               GND    27      0.0        0.0
+               INV    27      1.0       27.0
+              MAJ3     1      1.0        1.0
+              MIN3     5      1.0        5.0
+               MX2   795      1.0      795.0
+              MX2A    65      1.0       65.0
+              MX2B    20      1.0       20.0
+              MX2C    37      1.0       37.0
+              NOR2    66      1.0       66.0
+             NOR2A   214      1.0      214.0
+             NOR2B   169      1.0      169.0
+              NOR3    24      1.0       24.0
+             NOR3A    64      1.0       64.0
+             NOR3B    97      1.0       97.0
+             NOR3C    88      1.0       88.0
+               OA1    22      1.0       22.0
+              OA1A     5      1.0        5.0
+              OA1B    11      1.0       11.0
+              OA1C     9      1.0        9.0
+              OAI1     4      1.0        4.0
+               OR2    54      1.0       54.0
+              OR2A    38      1.0       38.0
+              OR2B    35      1.0       35.0
+               OR3    49      1.0       49.0
+              OR3A    12      1.0       12.0
+              OR3B    23      1.0       23.0
+              OR3C     4      1.0        4.0
+               PLL     1      0.0        0.0
+            PLLINT     1      0.0        0.0
+               VCC    27      0.0        0.0
+               XA1    32      1.0       32.0
+              XA1A     1      1.0        1.0
+              XA1B     3      1.0        3.0
+              XA1C    10      1.0       10.0
+              XAI1     1      1.0        1.0
+             XAI1A     7      1.0        7.0
+             XNOR2    40      1.0       40.0
+             XNOR3    11      1.0       11.0
+               XO1    22      1.0       22.0
+              XO1A     3      1.0        3.0
+              XOR2   167      1.0      167.0
+              XOR3    13      1.0       13.0
+              ZOR3     1      1.0        1.0
+             ZOR3I     1      1.0        1.0
+
+
+           DDR_REG     8      0.0        0.0
+            DFI1C0     5      1.0        5.0
+            DFI1P0     4      1.0        4.0
+              DFN1    22      1.0       22.0
+            DFN1C0   433      1.0      433.0
+            DFN1C1     2      1.0        2.0
+          DFN1E0C0    35      1.0       35.0
+          DFN1E0C1     8      1.0        8.0
+          DFN1E0P0     2      1.0        2.0
+            DFN1E1   360      1.0      360.0
+          DFN1E1C0   491      1.0      491.0
+          DFN1E1C1    15      1.0       15.0
+          DFN1E1P0    33      1.0       33.0
+          DFN1E1P1     1      1.0        1.0
+            DFN1P0    46      1.0       46.0
+         RAM512X18     8      0.0        0.0
+                   -----          ----------
+             TOTAL  4007              3931.0
+
+
+  IO Cell usage:
+              cell count
+             INBUF     5
+        INBUF_LVDS     9
+            OUTBUF     5
+       OUTBUF_LVDS     1
+                   -----
+             TOTAL    20
+
+
+Core Cells         : 3931 of 6144 (64%)
+IO Cells           : 20
+
+  RAM/ROM Usage Summary
+Block Rams : 8 of 8 (100%)
+
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:09s; CPU Time elapsed 0h:00m:08s; Memory used current: 35MB peak: 141MB)
+
+Process took 0h:00m:09s realtime, 0h:00m:08s cputime
+# Sat Dec 12 19:56:43 2026
+
+###########################################################]

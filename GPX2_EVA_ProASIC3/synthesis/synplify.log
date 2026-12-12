@@ -1,0 +1,109 @@
+
+Starting:    C:\Microsemi\Libero_SoC_v11.9\SynplifyPro\bin64\mbin\synbatch.exe
+Install:     C:\Microsemi\Libero_SoC_v11.9\SynplifyPro
+Hostname:    DESKTOP-HOSJOCB
+Date:        Sat Dec 12 19:56:29 2026
+Version:     L-2016.09M-SP1-5
+
+Arguments:   -product synplify_pro -licensetype synplifypro_actel -batch -log synplify.log top_m1_syn.tcl
+ProductType: synplify_pro
+
+License checkout: synplifypro_actel
+License: synplifypro_actel node-locked 
+Licensed Vendor: actel
+License Option: actel_oem
+
+Running in Vendor Mode
+
+
+Warning: File already exists in project: "C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\support.v"
+auto_infer_blackbox is not supported in current product.
+
+log file: "C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\top_m1.srr"
+
+Running: synthesis in foreground
+
+
+
+Running top_m1_syn|synthesis
+
+
+Running: compile (Compile) on top_m1_syn|synthesis
+# Sat Dec 12 19:56:30 2026
+
+
+Running: compile_flow (Compile Process) on top_m1_syn|synthesis
+# Sat Dec 12 19:56:30 2026
+
+
+Running: compiler (Compile Input) on top_m1_syn|synthesis
+# Sat Dec 12 19:56:30 2026
+
+Copied C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\synwork\top_m1_comp.srs to C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\top_m1.srs
+
+
+compiler completed
+# Sat Dec 12 19:56:33 2026
+
+Return Code: 0
+Run Time:00h:00m:03s
+
+
+Running: multi_srs_gen (Multi-srs Generator) on top_m1_syn|synthesis
+# Sat Dec 12 19:56:33 2026
+
+
+multi_srs_gen completed
+# Sat Dec 12 19:56:33 2026
+
+Return Code: 0
+Run Time:00h:00m:00s
+
+Copied C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\synwork\top_m1_mult.srs to C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\top_m1.srs
+
+Complete: Compile Process on top_m1_syn|synthesis
+
+
+Running: premap (Pre-mapping) on top_m1_syn|synthesis
+# Sat Dec 12 19:56:33 2026
+
+
+premap completed with warnings
+# Sat Dec 12 19:56:34 2026
+
+Return Code: 1
+Run Time:00h:00m:01s
+
+Complete: Compile on top_m1_syn|synthesis
+
+
+Running: map (Map) on top_m1_syn|synthesis
+# Sat Dec 12 19:56:34 2026
+
+License granted for 4 parallel jobs
+
+
+Running: fpga_mapper (Map & Optimize) on top_m1_syn|synthesis
+# Sat Dec 12 19:56:34 2026
+
+Copied C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\synwork\top_m1_m.srm to C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\top_m1.srm
+
+
+fpga_mapper completed with warnings
+# Sat Dec 12 19:56:43 2026
+
+Return Code: 1
+Run Time:00h:00m:09s
+
+Complete: Map on top_m1_syn|synthesis
+
+Complete: Logic Synthesis on top_m1_syn|synthesis
+
+TCL script complete: "top_m1_syn.tcl"
+
+exit status=0
+
+exit status=0
+
+License checkin: synplifypro_actel
+

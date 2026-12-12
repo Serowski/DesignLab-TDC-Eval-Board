@@ -1,0 +1,59 @@
+Analysis
+
+---------------------------------------------
+
+Programming Errors
+
+None
+
+---------------------------------------------
+
+Instructions Used
+
+APBREAD, APBWRT, APBWRT ACC, APBWRT DAT, BITTST, CMP, DECZ, JUMP, LOADZ, LOADZ DAT, WAIT
+
+---------------------------------------------
+
+Constraints
+
+   Maximum value of APB data written directly is 128 so 'Data Bus Width' >= 8.
+   Maximum APB slot used is 2 so 'Number of APB Slots' >= 3.
+   Maximum APB address used 40 so 'APB Slot Size' >= 64 locations
+   Maximum program counter is 105 so 'Maximum Number of Instructions' >= 128.
+   Z register loaded with 17 so 'Z Register size' >= 5.
+   'INPUT2' used so 'Number of I/O Flags' >= 3.
+   'IOWRT' not used so 'Number of I/O Outputs' >= 0.
+   Does not use stack ('CALL', 'RETURN', 'RETISR', 'PUSH' or 'POP'), 'RAMREAD' or 'RAMWRT' so no need for 'Internal Data/Stack Memory'.
+
+---------------------------------------------
+
+Instruction Store Details
+
+   Width of instructions is Data+Addr+Slots+6 = 8+8+2+6 = 24 bits
+
+---------------------------------------------
+
+Labels
+
+Address 0:$INIT_SYSTEM
+Address 2:$STREAM_FIFO
+Address 21:$LOOP
+Address 36:$CMD_RESET_FIFO
+Address 38:$CMD_STATUS
+Address 47:$OPC_POWER
+Address 50:$OPC_WR_CONFIG
+Address 66:$CONFIG_BYTES
+Address 76:$OPC_INIT
+Address 78:$WAIT_SPI_WRITE
+Address 83:$OPC_RD_CONFIG
+Address 88:$FILL_TX_FIFO
+Address 93:$WAIT_SPI_DONE
+Address 100:$READ_BYTES
+
+---------------------------------------------
+
+Symbols
+
+None
+
+---------------------------------------------

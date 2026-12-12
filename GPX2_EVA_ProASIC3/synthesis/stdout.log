@@ -1,0 +1,25 @@
+
+Starting:    C:\Microsemi\Libero_SoC_v11.9\SynplifyPro\bin64\mbin\synplify.exe
+Install:     C:\Microsemi\Libero_SoC_v11.9\SynplifyPro
+Hostname:    DESKTOP-HOSJOCB
+Date:        Mon Dec 07 18:49:40 2026
+Version:     L-2016.09M-SP1-5
+
+Arguments:   -product synplify_pro top_m1_syn.tcl
+ProductType: synplify_pro
+
+License checkout: synplifypro_actel
+License: synplifypro_actel node-locked 
+Licensed Vendor: actel
+License Option: actel_oem
+
+
+
+Warning: File already exists in project: "C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\component\work\top_m1\COREABC_0\rtl\vlog\core\support.v"
+auto_infer_blackbox is not supported in current product.
+TCL script complete: "top_m1_syn.tcl"
+New HDL Analyst: enabled
+Loaded XDM (Hierarchy) data base - elapsed time 0:0 Blocks=56
+@N Implementation 'C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\top_m1_syn.prj|synthesis' design hierarchy loaded from database
+exit status=0
+License checkin: synplifypro_actel

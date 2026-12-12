@@ -1,0 +1,1148 @@
+Timing Report Max Delay Analysis
+
+SmartTime Version v11.9 SP6
+Microsemi Corporation - Microsemi Libero Software Release v11.9 SP6 (Version 11.9.6.7)
+Date: Wed Dec 09 14:19:06 2026
+
+
+Design: top_m1
+Family: ProASIC3
+Die: A3P250
+Package: 100 VQFP
+Temperature Range: 0 - 70 C
+Voltage Range: 1.425 - 1.575 V
+Speed Grade: STD
+Design State: Post-Layout
+Data source: Silicon verified
+Min Operating Conditions: BEST - 1.575 V - 0 C
+Max Operating Conditions: WORST - 1.425 V - 70 C
+Using Enhanced Min Delay Analysis
+Scenario for Timing Analysis: Primary
+
+
+-----------------------------------------------------
+SUMMARY
+
+Clock Domain:               CLK_X2_5MHz
+Period (ns):                4.000
+Frequency (MHz):            250.000
+Required Period (ns):       200.000
+Required Frequency (MHz):   5.000
+External Setup (ns):        N/A
+Max Clock-To-Out (ns):      8.763
+
+Clock Domain:               GLA_50MHz
+Period (ns):                18.592
+Frequency (MHz):            53.787
+Required Period (ns):       20.000
+Required Frequency (MHz):   50.000
+External Setup (ns):        -0.631
+Max Clock-To-Out (ns):      14.947
+
+Clock Domain:               LCLKOUT_50MHz
+Period (ns):                12.907
+Frequency (MHz):            77.477
+Required Period (ns):       12.000
+Required Frequency (MHz):   83.333
+External Setup (ns):        8.983
+Max Clock-To-Out (ns):      N/A
+
+Clock Domain:               GLB_50MHz
+Period (ns):                N/A
+Frequency (MHz):            N/A
+Required Period (ns):       12.000
+Required Frequency (MHz):   83.333
+External Setup (ns):        N/A
+Max Clock-To-Out (ns):      N/A
+
+                            Input to Output
+Max Delay (ns):             N/A
+
+END SUMMARY
+-----------------------------------------------------
+
+Clock Domain CLK_X2_5MHz
+
+Info: The maximum frequency of this clock domain is limited by the minimum pulse widths of pin CLK_X2_5MHz_pad/U0/U0:PAD
+
+SET Register to Register
+
+No Path
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+Path 1
+  From:                  PLL_clock_0/Core:CLKA
+  To:                    LCLKINN_TDC
+  Delay (ns):            5.894
+  Slack (ns):
+  Arrival (ns):          8.763
+  Required (ns):
+  Clock to Out (ns):     8.763
+
+Path 2
+  From:                  PLL_clock_0/Core:CLKA
+  To:                    LCLKINP_TDC
+  Delay (ns):            5.894
+  Slack (ns):
+  Arrival (ns):          8.763
+  Required (ns):
+  Clock to Out (ns):     8.763
+
+
+Expanded Path 1
+  From: PLL_clock_0/Core:CLKA
+  To: LCLKINN_TDC
+  data required time                             N/C
+  data arrival time                          -   8.763
+  slack                                          N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CLK_X2_5MHz
+               +     0.000          Clock source
+  0.000                        CLK_X2_5MHz (r)
+               +     0.000          net: CLK_X2_5MHz
+  0.000                        CLK_X2_5MHz_pad/U0/U0:PAD (r)
+               +     1.001          cell: ADLIB:IOPAD_IN
+  1.001                        CLK_X2_5MHz_pad/U0/U0:Y (r)
+               +     0.000          net: CLK_X2_5MHz_pad/U0/NET1
+  1.001                        CLK_X2_5MHz_pad/U0/U1:YIN (r)
+               +     0.043          cell: ADLIB:IOIN_IB
+  1.044                        CLK_X2_5MHz_pad/U0/U1:Y (r)
+               +     1.825          net: CLK_X2_5MHz_c
+  2.869                        PLL_clock_0/Core:CLKA (r)
+               +     2.631          cell: ADLIB:PLL
+  5.500                        PLL_clock_0/Core:GLB (f)
+               +     0.723          net: PLL_clock_0_GLB
+  6.223                        OUTBUF_LVDS_0/U0/U1:D (f)
+               +     0.659          cell: ADLIB:IOTRI_OB_EB
+  6.882                        OUTBUF_LVDS_0/U0/U1:DOUT (f)
+               +     0.000          net: OUTBUF_LVDS_0/U0/NET1
+  6.882                        OUTBUF_LVDS_0/U0/U2:DB (f)
+               +     1.881          cell: ADLIB:IOPADN_OUT
+  8.763                        OUTBUF_LVDS_0/U0/U2:PAD (r)
+               +     0.000          net: LCLKINN_TDC
+  8.763                        LCLKINN_TDC (r)
+                                    
+  8.763                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLK_X2_5MHz
+               +     0.000          Clock source
+  N/C                          CLK_X2_5MHz (r)
+                                    
+  N/C                          LCLKINN_TDC (r)
+
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+No Path
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain GLA_50MHz
+
+SET Register to Register
+
+Path 1
+  From:                  fifo_apb_bridge_0/active_ch_0[1]:CLK
+  To:                    COREABC_0/STD_ACCUM_ZERO/U1:D
+  Delay (ns):            17.990
+  Slack (ns):            1.408
+  Arrival (ns):          23.604
+  Required (ns):         25.012
+  Setup (ns):            0.574
+  Minimum Period (ns):   18.592
+
+Path 2
+  From:                  fifo_apb_bridge_0/active_ch[1]:CLK
+  To:                    COREABC_0/STD_ACCUM_ZERO/U1:D
+  Delay (ns):            17.810
+  Slack (ns):            1.599
+  Arrival (ns):          23.448
+  Required (ns):         25.047
+  Setup (ns):            0.539
+  Minimum Period (ns):   18.401
+
+Path 3
+  From:                  COREABC_0/UROM.INSTR_ADDR[2]:CLK
+  To:                    COREABC_0/STD_ACCUM_ZERO/U1:D
+  Delay (ns):            17.537
+  Slack (ns):            1.887
+  Arrival (ns):          23.125
+  Required (ns):         25.012
+  Setup (ns):            0.574
+  Minimum Period (ns):   18.113
+
+Path 4
+  From:                  fifo_apb_bridge_0/FRAME_WIDTH_1[2]:CLK
+  To:                    COREABC_0/STD_ACCUM_ZERO/U1:D
+  Delay (ns):            17.545
+  Slack (ns):            1.913
+  Arrival (ns):          23.134
+  Required (ns):         25.047
+  Setup (ns):            0.539
+  Minimum Period (ns):   18.087
+
+Path 5
+  From:                  INFRAME_FIFO2_0/DFN1E1C0_Q[29]/U1:CLK
+  To:                    COREABC_0/STD_ACCUM_ZERO/U1:D
+  Delay (ns):            17.480
+  Slack (ns):            1.945
+  Arrival (ns):          23.102
+  Required (ns):         25.047
+  Setup (ns):            0.539
+  Minimum Period (ns):   18.055
+
+
+Expanded Path 1
+  From: fifo_apb_bridge_0/active_ch_0[1]:CLK
+  To: COREABC_0/STD_ACCUM_ZERO/U1:D
+  data required time                             25.012
+  data arrival time                          -   23.604
+  slack                                          1.408
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        GLA_50MHz
+               +     0.000          Clock source
+  0.000                        PLL_clock_0/Core:GLA (r)
+               +     4.869          Clock generation
+  4.869
+               +     0.745          net: GLA
+  5.614                        fifo_apb_bridge_0/active_ch_0[1]:CLK (r)
+               +     0.737          cell: ADLIB:DFN1E1C0
+  6.351                        fifo_apb_bridge_0/active_ch_0[1]:Q (f)
+               +     2.101          net: fifo_apb_bridge_0/active_ch_0[1]
+  8.452                        fifo_apb_bridge_0/active_ch_0_RNI94QT[1]:S (f)
+               +     0.480          cell: ADLIB:MX2
+  8.932                        fifo_apb_bridge_0/active_ch_0_RNI94QT[1]:Y (r)
+               +     0.334          net: fifo_apb_bridge_0/N_977
+  9.266                        fifo_apb_bridge_0/active_ch_0_RNIT38N1[0]:B (r)
+               +     0.586          cell: ADLIB:MX2
+  9.852                        fifo_apb_bridge_0/active_ch_0_RNIT38N1[0]:Y (r)
+               +     1.308          net: fifo_apb_bridge_0/selected_q[16]
+  11.160                       fifo_apb_bridge_0/active_ch_0_RNIN6BV3[0]:A (r)
+               +     0.664          cell: ADLIB:NOR3A
+  11.824                       fifo_apb_bridge_0/active_ch_0_RNIN6BV3[0]:Y (r)
+               +     0.334          net: fifo_apb_bridge_0/MASKED_FRAME[16]
+  12.158                       fifo_apb_bridge_0/tdc_parity_q_RNIPK134:A (r)
+               +     0.568          cell: ADLIB:MX2
+  12.726                       fifo_apb_bridge_0/tdc_parity_q_RNIPK134:Y (r)
+               +     0.334          net: fifo_apb_bridge_0/N_428
+  13.060                       fifo_apb_bridge_0/tdc_parity_q_RNIG20N7:B (r)
+               +     0.586          cell: ADLIB:MX2
+  13.646                       fifo_apb_bridge_0/tdc_parity_q_RNIG20N7:Y (r)
+               +     0.334          net: fifo_apb_bridge_0/N_436
+  13.980                       fifo_apb_bridge_0/tdc_parity_q_RNIR6DOD:B (r)
+               +     0.586          cell: ADLIB:MX2
+  14.566                       fifo_apb_bridge_0/tdc_parity_q_RNIR6DOD:Y (r)
+               +     1.722          net: CoreAPB3_0_APBmslave2_PRDATA[0]
+  16.288                       CoreAPB3_0/u_mux_p_to_b3/PRDATA_0_iv_i_a5[0]:B (r)
+               +     0.386          cell: ADLIB:NOR2A
+  16.674                       CoreAPB3_0/u_mux_p_to_b3/PRDATA_0_iv_i_a5[0]:Y (f)
+               +     0.362          net: CoreAPB3_0/u_mux_p_to_b3/N_55
+  17.036                       CoreAPB3_0/u_mux_p_to_b3/PRDATA_0_iv_i_2[0]:B (f)
+               +     0.624          cell: ADLIB:NOR3
+  17.660                       CoreAPB3_0/u_mux_p_to_b3/PRDATA_0_iv_i_2[0]:Y (r)
+               +     0.358          net: N_21
+  18.018                       COREABC_0/PRDATA_M_RNIDNBM[0]:B (r)
+               +     0.516          cell: ADLIB:NOR2B
+  18.534                       COREABC_0/PRDATA_M_RNIDNBM[0]:Y (r)
+               +     0.320          net: COREABC_0/PRDATA_M_m[0]
+  18.854                       COREABC_0/ACCUMULATOR_RNIPB1L1[0]:C (r)
+               +     0.641          cell: ADLIB:OR3
+  19.495                       COREABC_0/ACCUMULATOR_RNIPB1L1[0]:Y (r)
+               +     0.384          net: COREABC_0/ACCUM_NEXT[0]
+  19.879                       COREABC_0/STD_ACCUM_ZERO_RNO_3:B (r)
+               +     0.591          cell: ADLIB:NOR2
+  20.470                       COREABC_0/STD_ACCUM_ZERO_RNO_3:Y (f)
+               +     0.320          net: COREABC_0/to_logic_2_tmp_4_1[0]
+  20.790                       COREABC_0/STD_ACCUM_ZERO_RNO_2:A (f)
+               +     0.641          cell: ADLIB:NOR3A
+  21.431                       COREABC_0/STD_ACCUM_ZERO_RNO_2:Y (f)
+               +     0.320          net: COREABC_0/to_logic_2_tmp_4_4[0]
+  21.751                       COREABC_0/STD_ACCUM_ZERO_RNO:C (f)
+               +     0.641          cell: ADLIB:NOR3C
+  22.392                       COREABC_0/STD_ACCUM_ZERO_RNO:Y (f)
+               +     0.320          net: COREABC_0/to_logic_2_tmp_4[0]
+  22.712                       COREABC_0/STD_ACCUM_ZERO/U0:B (f)
+               +     0.572          cell: ADLIB:MX2
+  23.284                       COREABC_0/STD_ACCUM_ZERO/U0:Y (f)
+               +     0.320          net: COREABC_0/STD_ACCUM_ZERO/Y
+  23.604                       COREABC_0/STD_ACCUM_ZERO/U1:D (f)
+                                    
+  23.604                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  20.000                       GLA_50MHz
+               +     0.000          Clock source
+  20.000                       PLL_clock_0/Core:GLA (r)
+               +     4.869          Clock generation
+  24.869
+               +     0.717          net: GLA
+  25.586                       COREABC_0/STD_ACCUM_ZERO/U1:CLK (r)
+               -     0.574          Library setup time: ADLIB:DFN1C0
+  25.012                       COREABC_0/STD_ACCUM_ZERO/U1:D
+                                    
+  25.012                       data required time
+
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+Path 1
+  From:                  SPISDI
+  To:                    CORESPI_0/USPI/UCC/msrxs_shiftreg[0]:D
+  Delay (ns):            4.458
+  Slack (ns):
+  Arrival (ns):          4.458
+  Required (ns):
+  Setup (ns):            0.504
+  External Setup (ns):   -0.631
+
+Path 2
+  From:                  SPISDI
+  To:                    CORESPI_0/USPI/UCC/msrxs_datain[0]:D
+  Delay (ns):            3.759
+  Slack (ns):
+  Arrival (ns):          3.759
+  Required (ns):
+  Setup (ns):            0.539
+  External Setup (ns):   -1.305
+
+Path 3
+  From:                  RX
+  To:                    CoreUARTapb_0/uUART/make_RX/samples[2]:D
+  Delay (ns):            3.101
+  Slack (ns):
+  Arrival (ns):          3.101
+  Required (ns):
+  Setup (ns):            0.574
+  External Setup (ns):   -1.921
+
+Path 4
+  From:                  TDC_PARITY
+  To:                    fifo_apb_bridge_0/tdc_parity_q:D
+  Delay (ns):            3.091
+  Slack (ns):
+  Arrival (ns):          3.091
+  Required (ns):
+  Setup (ns):            0.574
+  External Setup (ns):   -1.949
+
+Path 5
+  From:                  SPISDI
+  To:                    CORESPI_0/USPI/UCC/data_rx_q1:D
+  Delay (ns):            1.437
+  Slack (ns):
+  Arrival (ns):          1.437
+  Required (ns):
+  Setup (ns):            0.574
+  External Setup (ns):   -3.541
+
+
+Expanded Path 1
+  From: SPISDI
+  To: CORESPI_0/USPI/UCC/msrxs_shiftreg[0]:D
+  data required time                             N/C
+  data arrival time                          -   4.458
+  slack                                          N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        SPISDI (r)
+               +     0.000          net: SPISDI
+  0.000                        SPISDI_pad/U0/U0:PAD (r)
+               +     1.001          cell: ADLIB:IOPAD_IN
+  1.001                        SPISDI_pad/U0/U0:Y (r)
+               +     0.000          net: SPISDI_pad/U0/NET1
+  1.001                        SPISDI_pad/U0/U1:YIN (r)
+               +     0.043          cell: ADLIB:IOIN_IB
+  1.044                        SPISDI_pad/U0/U1:Y (r)
+               +     0.393          net: SPISDI_c
+  1.437                        CORESPI_0/USPI/UCC/data_rx_q2_RNI6R1S:B (r)
+               +     0.678          cell: ADLIB:MX2
+  2.115                        CORESPI_0/USPI/UCC/data_rx_q2_RNI6R1S:Y (r)
+               +     1.495          net: CORESPI_0/USPI/UCC/spi_di_mux
+  3.610                        CORESPI_0/USPI/UCC/msrxs_shiftreg_RNO[0]:A (r)
+               +     0.516          cell: ADLIB:NOR2A
+  4.126                        CORESPI_0/USPI/UCC/msrxs_shiftreg_RNO[0]:Y (r)
+               +     0.332          net: CORESPI_0/USPI/UCC/msrxs_shiftreg_5[0]
+  4.458                        CORESPI_0/USPI/UCC/msrxs_shiftreg[0]:D (r)
+                                    
+  4.458                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          GLA_50MHz
+               +     0.000          Clock source
+  N/C                          PLL_clock_0/Core:GLA (r)
+               +     4.869          Clock generation
+  N/C
+               +     0.724          net: GLA
+  N/C                          CORESPI_0/USPI/UCC/msrxs_shiftreg[0]:CLK (r)
+               -     0.504          Library setup time: ADLIB:DFN1E1C0
+  N/C                          CORESPI_0/USPI/UCC/msrxs_shiftreg[0]:D
+
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+Path 1
+  From:                  CORESPI_0/USPI/URF/control1[1]:CLK
+  To:                    SPISS
+  Delay (ns):            9.324
+  Slack (ns):
+  Arrival (ns):          14.947
+  Required (ns):
+  Clock to Out (ns):     14.947
+
+Path 2
+  From:                  CORESPI_0/USPI/URF/control1[0]:CLK
+  To:                    SPISS
+  Delay (ns):            9.254
+  Slack (ns):
+  Arrival (ns):          14.877
+  Required (ns):
+  Clock to Out (ns):     14.877
+
+Path 3
+  From:                  CORESPI_0/USPI/UCC/spi_ssel_pos:CLK
+  To:                    SPISS
+  Delay (ns):            9.206
+  Slack (ns):
+  Arrival (ns):          14.801
+  Required (ns):
+  Clock to Out (ns):     14.801
+
+Path 4
+  From:                  CORESPI_0/USPI/UCC/stxs_direct/U1:CLK
+  To:                    SPISDO
+  Delay (ns):            8.446
+  Slack (ns):
+  Arrival (ns):          13.996
+  Required (ns):
+  Clock to Out (ns):     13.996
+
+Path 5
+  From:                  CORESPI_0/USPI/UCC/stxs_datareg[7]/U1:CLK
+  To:                    SPISDO
+  Delay (ns):            8.359
+  Slack (ns):
+  Arrival (ns):          13.917
+  Required (ns):
+  Clock to Out (ns):     13.917
+
+
+Expanded Path 1
+  From: CORESPI_0/USPI/URF/control1[1]:CLK
+  To: SPISS
+  data required time                             N/C
+  data arrival time                          -   14.947
+  slack                                          N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        GLA_50MHz
+               +     0.000          Clock source
+  0.000                        PLL_clock_0/Core:GLA (r)
+               +     4.869          Clock generation
+  4.869
+               +     0.754          net: GLA
+  5.623                        CORESPI_0/USPI/URF/control1[1]:CLK (r)
+               +     0.581          cell: ADLIB:DFN1E1C0
+  6.204                        CORESPI_0/USPI/URF/control1[1]:Q (r)
+               +     0.586          net: CORESPI_0/USPI/SPIMODE
+  6.790                        CORESPI_0/USPI/URF/control1_RNIDA1F[0]:B (r)
+               +     0.516          cell: ADLIB:OR2B
+  7.306                        CORESPI_0/USPI/URF/control1_RNIDA1F[0]:Y (f)
+               +     0.750          net: CORESPI_0/USPI/SPISS_2[0]
+  8.056                        CORESPI_0/USPI/UCC/spi_ssel_pos_RNIKMB21:B (f)
+               +     0.714          cell: ADLIB:OR3A
+  8.770                        CORESPI_0/USPI/UCC/spi_ssel_pos_RNIKMB21:Y (f)
+               +     2.436          net: SPISS_c
+  11.206                       SPISS_pad/U0/U1:D (f)
+               +     0.582          cell: ADLIB:IOTRI_OB_EB
+  11.788                       SPISS_pad/U0/U1:DOUT (f)
+               +     0.000          net: SPISS_pad/U0/NET1
+  11.788                       SPISS_pad/U0/U0:D (f)
+               +     3.159          cell: ADLIB:IOPAD_TRI
+  14.947                       SPISS_pad/U0/U0:PAD (f)
+               +     0.000          net: SPISS
+  14.947                       SPISS (f)
+                                    
+  14.947                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          GLA_50MHz
+               +     0.000          Clock source
+  N/C                          PLL_clock_0/Core:GLA (r)
+               +     4.869          Clock generation
+  N/C
+                                    
+  N/C                          SPISS (f)
+
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+Path 1
+  From:                  COREABC_0/genblk2.RSTSYNC2:CLK
+  To:                    INFRAME_FIFO4_0/DFN1C0_READ_RESET_P:CLR
+  Delay (ns):            10.489
+  Slack (ns):            9.220
+  Arrival (ns):          16.090
+  Required (ns):         25.310
+  Recovery (ns):         0.297
+  Minimum Period (ns):   10.780
+  Skew (ns):             -0.006
+
+Path 2
+  From:                  COREABC_0/genblk2.RSTSYNC2:CLK
+  To:                    INFRAME_FIFO4_0/DFN1C0_1:CLR
+  Delay (ns):            9.878
+  Slack (ns):            9.831
+  Arrival (ns):          15.479
+  Required (ns):         25.310
+  Recovery (ns):         0.297
+  Minimum Period (ns):   10.169
+  Skew (ns):             -0.006
+
+Path 3
+  From:                  COREABC_0/genblk2.RSTSYNC2:CLK
+  To:                    CORESPI_0/USPI/UCC/stxs_datareg[1]/U1:CLR
+  Delay (ns):            9.920
+  Slack (ns):            9.832
+  Arrival (ns):          15.521
+  Required (ns):         25.353
+  Recovery (ns):         0.297
+  Minimum Period (ns):   10.168
+  Skew (ns):             -0.049
+
+Path 4
+  From:                  COREABC_0/genblk2.RSTSYNC2:CLK
+  To:                    INFRAME_FIFO2_0/DFN1C0_READ_RESET_P_0:CLR
+  Delay (ns):            9.756
+  Slack (ns):            9.906
+  Arrival (ns):          15.357
+  Required (ns):         25.263
+  Recovery (ns):         0.297
+  Minimum Period (ns):   10.094
+  Skew (ns):             0.041
+
+Path 5
+  From:                  COREABC_0/genblk2.RSTSYNC2:CLK
+  To:                    INFRAME_FIFO2_0/DFN1C0_READ_RESET_P_2:CLR
+  Delay (ns):            9.563
+  Slack (ns):            10.145
+  Arrival (ns):          15.164
+  Required (ns):         25.309
+  Recovery (ns):         0.297
+  Minimum Period (ns):   9.855
+  Skew (ns):             -0.005
+
+
+Expanded Path 1
+  From: COREABC_0/genblk2.RSTSYNC2:CLK
+  To: INFRAME_FIFO4_0/DFN1C0_READ_RESET_P:CLR
+  data required time                             25.310
+  data arrival time                          -   16.090
+  slack                                          9.220
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        GLA_50MHz
+               +     0.000          Clock source
+  0.000                        PLL_clock_0/Core:GLA (r)
+               +     4.869          Clock generation
+  4.869
+               +     0.732          net: GLA
+  5.601                        COREABC_0/genblk2.RSTSYNC2:CLK (r)
+               +     0.581          cell: ADLIB:DFN1C0
+  6.182                        COREABC_0/genblk2.RSTSYNC2:Q (r)
+               +     4.173          net: PRESETN
+  10.355                       COREABC_0_PRESETN_RNIUAJ1:A (r)
+               +     0.718          cell: ADLIB:CLKINT
+  11.073                       COREABC_0_PRESETN_RNIUAJ1:Y (r)
+               +     0.681          net: COREABC_0_PRESETN
+  11.754                       fifo_apb_bridge_0/fifo_clr_RNI19L7_0:B (r)
+               +     0.516          cell: ADLIB:NOR2B
+  12.270                       fifo_apb_bridge_0/fifo_clr_RNI19L7_0:Y (r)
+               +     3.820          net: fifo_apb_bridge_0_FIFO1_RESET_N
+  16.090                       INFRAME_FIFO4_0/DFN1C0_READ_RESET_P:CLR (r)
+                                    
+  16.090                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  20.000                       GLA_50MHz
+               +     0.000          Clock source
+  20.000                       PLL_clock_0/Core:GLA (r)
+               +     4.869          Clock generation
+  24.869
+               +     0.738          net: GLA
+  25.607                       INFRAME_FIFO4_0/DFN1C0_READ_RESET_P:CLK (r)
+               -     0.297          Library recovery time: ADLIB:DFN1C0
+  25.310                       INFRAME_FIFO4_0/DFN1C0_READ_RESET_P:CLR
+                                    
+  25.310                       data required time
+
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain LCLKOUT_50MHz
+
+SET Register to Register
+
+Path 1
+  From:                  falling_edge_detector_2/we_q:CLK
+  To:                    INFRAME_FIFO3_0/DFN1C0_FULL:D
+  Delay (ns):            12.194
+  Slack (ns):            -0.907
+  Arrival (ns):          16.680
+  Required (ns):         15.773
+  Setup (ns):            0.713
+  Minimum Period (ns):   12.907
+
+Path 2
+  From:                  falling_edge_detector_1/we_q:CLK
+  To:                    INFRAME_FIFO2_0/DFN1C0_FULL:D
+  Delay (ns):            11.947
+  Slack (ns):            -0.660
+  Arrival (ns):          16.449
+  Required (ns):         15.789
+  Setup (ns):            0.713
+  Minimum Period (ns):   12.660
+
+Path 3
+  From:                  falling_edge_detector_0/we_q:CLK
+  To:                    INFRAME_FIFO1_0/DFN1C0_FULL:D
+  Delay (ns):            11.895
+  Slack (ns):            -0.608
+  Arrival (ns):          16.381
+  Required (ns):         15.773
+  Setup (ns):            0.713
+  Minimum Period (ns):   12.608
+
+Path 4
+  From:                  INFRAME_FIFO3_0/DFN1C0_FULL:CLK
+  To:                    INFRAME_FIFO3_0/DFN1C0_FULL:D
+  Delay (ns):            11.820
+  Slack (ns):            -0.533
+  Arrival (ns):          16.306
+  Required (ns):         15.773
+  Setup (ns):            0.713
+  Minimum Period (ns):   12.533
+
+Path 5
+  From:                  INFRAME_FIFO2_0/DFN1C0_FULL:CLK
+  To:                    INFRAME_FIFO2_0/DFN1C0_FULL:D
+  Delay (ns):            11.573
+  Slack (ns):            -0.286
+  Arrival (ns):          16.075
+  Required (ns):         15.789
+  Setup (ns):            0.713
+  Minimum Period (ns):   12.286
+
+
+Expanded Path 1
+  From: falling_edge_detector_2/we_q:CLK
+  To: INFRAME_FIFO3_0/DFN1C0_FULL:D
+  data required time                             15.773
+  data arrival time                          -   16.680
+  slack                                          -0.907
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        LCLKOUT_50MHz
+               +     0.000          Clock source
+  0.000                        LCLKOUTP_TDC (f)
+               +     0.000          net: LCLKOUTP_TDC
+  0.000                        INBUF_LVDS_2/U0/U2:PAD (f)
+               +     0.000          cell: ADLIB:IOPADN_IN
+  0.000                        INBUF_LVDS_2/U0/U2:N2POUT (f)
+               +     0.000          net: INBUF_LVDS_2/U0/U2_N2P
+  0.000                        INBUF_LVDS_2/U0/U0:N2PIN (f)
+               +     1.627          cell: ADLIB:IOPADP_IN
+  1.627                        INBUF_LVDS_2/U0/U0:Y (f)
+               +     0.000          net: INBUF_LVDS_2/U0/NET1
+  1.627                        INBUF_LVDS_2/U0/U1:YIN (f)
+               +     0.040          cell: ADLIB:IOIN_IB
+  1.667                        INBUF_LVDS_2/U0/U1:Y (f)
+               +     1.318          net: INBUF_LVDS_2_Y
+  2.985                        CLKINT_0:A (f)
+               +     0.767          cell: ADLIB:CLKINT
+  3.752                        CLKINT_0:Y (f)
+               +     0.734          net: CLKINT_0_Y
+  4.486                        falling_edge_detector_2/we_q:CLK (f)
+               +     0.654          cell: ADLIB:DFI0P0
+  5.140                        falling_edge_detector_2/we_q:QN (f)
+               +     0.323          net: INFRAME_FIFO3_0_WEP
+  5.463                        INFRAME_FIFO3_0/NAND2_0_RNICCNB:B (f)
+               +     0.628          cell: ADLIB:AND2A
+  6.091                        INFRAME_FIFO3_0/NAND2_0_RNICCNB:Y (f)
+               +     0.406          net: INFRAME_FIFO3_0/MEMORYWE
+  6.497                        INFRAME_FIFO3_0/AND2_20:B (f)
+               +     0.631          cell: ADLIB:AND2
+  7.128                        INFRAME_FIFO3_0/AND2_20:Y (f)
+               +     0.406          net: INFRAME_FIFO3_0/AND2_20_Y
+  7.534                        INFRAME_FIFO3_0/XOR2_19_RNI88SQ:B (f)
+               +     0.631          cell: ADLIB:NOR2B
+  8.165                        INFRAME_FIFO3_0/XOR2_19_RNI88SQ:Y (f)
+               +     1.008          net: INFRAME_FIFO3_0/AO1_1_Y
+  9.173                        INFRAME_FIFO3_0/XOR2_46_RNIDGAJ2:C (f)
+               +     0.681          cell: ADLIB:NOR3C
+  9.854                        INFRAME_FIFO3_0/XOR2_46_RNIDGAJ2:Y (f)
+               +     0.512          net: INFRAME_FIFO3_0/AO1_12_Y
+  10.366                       INFRAME_FIFO3_0/XOR2_48_RNIT64A3:B (f)
+               +     0.970          cell: ADLIB:AX1C
+  11.336                       INFRAME_FIFO3_0/XOR2_48_RNIT64A3:Y (r)
+               +     0.476          net: INFRAME_FIFO3_0/WBINNXTSHIFT[5]
+  11.812                       INFRAME_FIFO3_0/DFN1C0_FULL_RNO_10:C (r)
+               +     0.986          cell: ADLIB:XOR3
+  12.798                       INFRAME_FIFO3_0/DFN1C0_FULL_RNO_10:Y (f)
+               +     0.320          net: INFRAME_FIFO3_0/XNOR2_2_Y
+  13.118                       INFRAME_FIFO3_0/DFN1C0_FULL_RNO_4:C (f)
+               +     0.641          cell: ADLIB:AND3
+  13.759                       INFRAME_FIFO3_0/DFN1C0_FULL_RNO_4:Y (f)
+               +     0.913          net: INFRAME_FIFO3_0/AND3_1_Y
+  14.672                       INFRAME_FIFO3_0/DFN1C0_FULL_RNO_0:C (f)
+               +     0.641          cell: ADLIB:AND3
+  15.313                       INFRAME_FIFO3_0/DFN1C0_FULL_RNO_0:Y (f)
+               +     0.320          net: INFRAME_FIFO3_0/AND3_0_Y
+  15.633                       INFRAME_FIFO3_0/DFN1C0_FULL_RNO:C (f)
+               +     0.713          cell: ADLIB:XA1
+  16.346                       INFRAME_FIFO3_0/DFN1C0_FULL_RNO:Y (f)
+               +     0.334          net: INFRAME_FIFO3_0/FULLINT
+  16.680                       INFRAME_FIFO3_0/DFN1C0_FULL:D (f)
+                                    
+  16.680                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  12.000                       LCLKOUT_50MHz
+               +     0.000          Clock source
+  12.000                       LCLKOUTP_TDC (f)
+               +     0.000          net: LCLKOUTP_TDC
+  12.000                       INBUF_LVDS_2/U0/U2:PAD (f)
+               +     0.000          cell: ADLIB:IOPADN_IN
+  12.000                       INBUF_LVDS_2/U0/U2:N2POUT (f)
+               +     0.000          net: INBUF_LVDS_2/U0/U2_N2P
+  12.000                       INBUF_LVDS_2/U0/U0:N2PIN (f)
+               +     1.627          cell: ADLIB:IOPADP_IN
+  13.627                       INBUF_LVDS_2/U0/U0:Y (f)
+               +     0.000          net: INBUF_LVDS_2/U0/NET1
+  13.627                       INBUF_LVDS_2/U0/U1:YIN (f)
+               +     0.040          cell: ADLIB:IOIN_IB
+  13.667                       INBUF_LVDS_2/U0/U1:Y (f)
+               +     1.318          net: INBUF_LVDS_2_Y
+  14.985                       CLKINT_0:A (f)
+               +     0.767          cell: ADLIB:CLKINT
+  15.752                       CLKINT_0:Y (f)
+               +     0.734          net: CLKINT_0_Y
+  16.486                       INFRAME_FIFO3_0/DFN1C0_FULL:CLK (f)
+               -     0.713          Library setup time: ADLIB:DFN1C0
+  15.773                       INFRAME_FIFO3_0/DFN1C0_FULL:D
+                                    
+  15.773                       data required time
+
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+Path 1
+  From:                  FRAME1P
+  To:                    falling_edge_detector_0/cnt_q[5]:D
+  Delay (ns):            12.738
+  Slack (ns):
+  Arrival (ns):          12.738
+  Required (ns):
+  Setup (ns):            0.713
+  External Setup (ns):   8.983
+
+Path 2
+  From:                  FRAME1N
+  To:                    falling_edge_detector_0/cnt_q[5]:D
+  Delay (ns):            12.722
+  Slack (ns):
+  Arrival (ns):          12.722
+  Required (ns):
+  Setup (ns):            0.713
+  External Setup (ns):   8.967
+
+Path 3
+  From:                  FRAME2P
+  To:                    falling_edge_detector_1/cnt_q[5]:D
+  Delay (ns):            12.257
+  Slack (ns):
+  Arrival (ns):          12.257
+  Required (ns):
+  Setup (ns):            0.713
+  External Setup (ns):   8.505
+
+Path 4
+  From:                  FRAME2N
+  To:                    falling_edge_detector_1/cnt_q[5]:D
+  Delay (ns):            12.241
+  Slack (ns):
+  Arrival (ns):          12.241
+  Required (ns):
+  Setup (ns):            0.713
+  External Setup (ns):   8.489
+
+Path 5
+  From:                  FRAME1P
+  To:                    falling_edge_detector_0/cnt_q[4]:D
+  Delay (ns):            11.731
+  Slack (ns):
+  Arrival (ns):          11.731
+  Required (ns):
+  Setup (ns):            0.713
+  External Setup (ns):   7.976
+
+
+Expanded Path 1
+  From: FRAME1P
+  To: falling_edge_detector_0/cnt_q[5]:D
+  data required time                             N/C
+  data arrival time                          -   12.738
+  slack                                          N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        FRAME1P (f)
+               +     0.000          net: FRAME1P
+  0.000                        INBUF_LVDS_1/U0/U0:PAD (f)
+               +     1.643          cell: ADLIB:IOPADP_IN
+  1.643                        INBUF_LVDS_1/U0/U0:Y (f)
+               +     0.000          net: INBUF_LVDS_1/U0/NET1
+  1.643                        INBUF_LVDS_1/U0/U1:YIN (f)
+               +     0.040          cell: ADLIB:IOIN_IB
+  1.683                        INBUF_LVDS_1/U0/U1:Y (f)
+               +     4.227          net: INBUF_LVDS_1_Y
+  5.910                        falling_edge_detector_0/frame_sig_q_RNI337N:B (f)
+               +     0.636          cell: ADLIB:AO1
+  6.546                        falling_edge_detector_0/frame_sig_q_RNI337N:Y (f)
+               +     0.453          net: falling_edge_detector_0_shift_reg_en
+  6.999                        falling_edge_detector_0/un1_cnt_q_I_1:B (f)
+               +     0.628          cell: ADLIB:AND2
+  7.627                        falling_edge_detector_0/un1_cnt_q_I_1:Y (f)
+               +     0.387          net: falling_edge_detector_0/DWACT_ADD_CI_0_TMP[0]
+  8.014                        falling_edge_detector_0/un1_cnt_q_I_27:A (f)
+               +     0.386          cell: ADLIB:NOR2B
+  8.400                        falling_edge_detector_0/un1_cnt_q_I_27:Y (f)
+               +     1.199          net: falling_edge_detector_0/DWACT_ADD_CI_0_g_array_1[0]
+  9.599                        falling_edge_detector_0/un1_cnt_q_I_33:C (f)
+               +     0.681          cell: ADLIB:NOR3C
+  10.280                       falling_edge_detector_0/un1_cnt_q_I_33:Y (f)
+               +     0.385          net: falling_edge_detector_0/DWACT_ADD_CI_0_g_array_2[0]
+  10.665                       falling_edge_detector_0/un1_cnt_q_I_26:A (f)
+               +     0.944          cell: ADLIB:AX1C
+  11.609                       falling_edge_detector_0/un1_cnt_q_I_26:Y (r)
+               +     0.318          net: falling_edge_detector_0/I_26_0
+  11.927                       falling_edge_detector_0/cnt_q_RNO[5]:A (r)
+               +     0.488          cell: ADLIB:NOR2B
+  12.415                       falling_edge_detector_0/cnt_q_RNO[5]:Y (r)
+               +     0.323          net: falling_edge_detector_0/cnt_q_5[5]
+  12.738                       falling_edge_detector_0/cnt_q[5]:D (r)
+                                    
+  12.738                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          LCLKOUT_50MHz
+               +     0.000          Clock source
+  N/C                          LCLKOUTP_TDC (f)
+               +     0.000          net: LCLKOUTP_TDC
+  N/C                          INBUF_LVDS_2/U0/U2:PAD (f)
+               +     0.000          cell: ADLIB:IOPADN_IN
+  N/C                          INBUF_LVDS_2/U0/U2:N2POUT (f)
+               +     0.000          net: INBUF_LVDS_2/U0/U2_N2P
+  N/C                          INBUF_LVDS_2/U0/U0:N2PIN (f)
+               +     1.627          cell: ADLIB:IOPADP_IN
+  N/C                          INBUF_LVDS_2/U0/U0:Y (f)
+               +     0.000          net: INBUF_LVDS_2/U0/NET1
+  N/C                          INBUF_LVDS_2/U0/U1:YIN (f)
+               +     0.040          cell: ADLIB:IOIN_IB
+  N/C                          INBUF_LVDS_2/U0/U1:Y (f)
+               +     1.318          net: INBUF_LVDS_2_Y
+  N/C                          CLKINT_0:A (f)
+               +     0.767          cell: ADLIB:CLKINT
+  N/C                          CLKINT_0:Y (f)
+               +     0.716          net: CLKINT_0_Y
+  N/C                          falling_edge_detector_0/cnt_q[5]:CLK (f)
+               -     0.713          Library setup time: ADLIB:DFN0C0
+  N/C                          falling_edge_detector_0/cnt_q[5]:D
+
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+Path 1
+  From:                  INFRAME_FIFO4_0/DFN1C0_WRITE_RESET_P_0:CLK
+  To:                    INFRAME_FIFO4_0/DFN1C0_WGRY[8]:CLR
+  Delay (ns):            4.673
+  Slack (ns):            7.042
+  Arrival (ns):          9.153
+  Required (ns):         16.195
+  Recovery (ns):         0.297
+  Minimum Period (ns):   4.958
+  Skew (ns):             -0.012
+
+Path 2
+  From:                  INFRAME_FIFO2_0/DFN1C0_WRITE_RESET_P_0:CLK
+  To:                    INFRAME_FIFO2_0/DFN1C0_MEM_WADDR[3]:CLR
+  Delay (ns):            4.530
+  Slack (ns):            7.189
+  Arrival (ns):          9.005
+  Required (ns):         16.194
+  Recovery (ns):         0.297
+  Minimum Period (ns):   4.811
+  Skew (ns):             -0.016
+
+Path 3
+  From:                  INFRAME_FIFO2_0/DFN1C0_WRITE_RESET_P_0:CLK
+  To:                    INFRAME_FIFO2_0/DFN1C0_MEM_WADDR[2]:CLR
+  Delay (ns):            4.530
+  Slack (ns):            7.216
+  Arrival (ns):          9.005
+  Required (ns):         16.221
+  Recovery (ns):         0.297
+  Minimum Period (ns):   4.784
+  Skew (ns):             -0.043
+
+Path 4
+  From:                  INFRAME_FIFO2_0/DFN1C0_WRITE_RESET_P_0:CLK
+  To:                    INFRAME_FIFO2_0/DFN1C0_19:CLR
+  Delay (ns):            4.466
+  Slack (ns):            7.264
+  Arrival (ns):          8.941
+  Required (ns):         16.205
+  Recovery (ns):         0.297
+  Minimum Period (ns):   4.736
+  Skew (ns):             -0.027
+
+Path 5
+  From:                  INFRAME_FIFO2_0/DFN1C0_WRITE_RESET_P_0:CLK
+  To:                    INFRAME_FIFO2_0/DFN1C0_RGRYSYNC[1]:CLR
+  Delay (ns):            4.466
+  Slack (ns):            7.264
+  Arrival (ns):          8.941
+  Required (ns):         16.205
+  Recovery (ns):         0.297
+  Minimum Period (ns):   4.736
+  Skew (ns):             -0.027
+
+
+Expanded Path 1
+  From: INFRAME_FIFO4_0/DFN1C0_WRITE_RESET_P_0:CLK
+  To: INFRAME_FIFO4_0/DFN1C0_WGRY[8]:CLR
+  data required time                             16.195
+  data arrival time                          -   9.153
+  slack                                          7.042
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        LCLKOUT_50MHz
+               +     0.000          Clock source
+  0.000                        LCLKOUTP_TDC (f)
+               +     0.000          net: LCLKOUTP_TDC
+  0.000                        INBUF_LVDS_2/U0/U2:PAD (f)
+               +     0.000          cell: ADLIB:IOPADN_IN
+  0.000                        INBUF_LVDS_2/U0/U2:N2POUT (f)
+               +     0.000          net: INBUF_LVDS_2/U0/U2_N2P
+  0.000                        INBUF_LVDS_2/U0/U0:N2PIN (f)
+               +     1.627          cell: ADLIB:IOPADP_IN
+  1.627                        INBUF_LVDS_2/U0/U0:Y (f)
+               +     0.000          net: INBUF_LVDS_2/U0/NET1
+  1.627                        INBUF_LVDS_2/U0/U1:YIN (f)
+               +     0.040          cell: ADLIB:IOIN_IB
+  1.667                        INBUF_LVDS_2/U0/U1:Y (f)
+               +     1.318          net: INBUF_LVDS_2_Y
+  2.985                        CLKINT_0:A (f)
+               +     0.767          cell: ADLIB:CLKINT
+  3.752                        CLKINT_0:Y (f)
+               +     0.728          net: CLKINT_0_Y
+  4.480                        INFRAME_FIFO4_0/DFN1C0_WRITE_RESET_P_0:CLK (f)
+               +     0.527          cell: ADLIB:DFN1C0
+  5.007                        INFRAME_FIFO4_0/DFN1C0_WRITE_RESET_P_0:Q (r)
+               +     4.146          net: INFRAME_FIFO4_0/WRITE_RESET_P_0
+  9.153                        INFRAME_FIFO4_0/DFN1C0_WGRY[8]:CLR (r)
+                                    
+  9.153                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  12.000                       LCLKOUT_50MHz
+               +     0.000          Clock source
+  12.000                       LCLKOUTP_TDC (f)
+               +     0.000          net: LCLKOUTP_TDC
+  12.000                       INBUF_LVDS_2/U0/U2:PAD (f)
+               +     0.000          cell: ADLIB:IOPADN_IN
+  12.000                       INBUF_LVDS_2/U0/U2:N2POUT (f)
+               +     0.000          net: INBUF_LVDS_2/U0/U2_N2P
+  12.000                       INBUF_LVDS_2/U0/U0:N2PIN (f)
+               +     1.627          cell: ADLIB:IOPADP_IN
+  13.627                       INBUF_LVDS_2/U0/U0:Y (f)
+               +     0.000          net: INBUF_LVDS_2/U0/NET1
+  13.627                       INBUF_LVDS_2/U0/U1:YIN (f)
+               +     0.040          cell: ADLIB:IOIN_IB
+  13.667                       INBUF_LVDS_2/U0/U1:Y (f)
+               +     1.318          net: INBUF_LVDS_2_Y
+  14.985                       CLKINT_0:A (f)
+               +     0.767          cell: ADLIB:CLKINT
+  15.752                       CLKINT_0:Y (f)
+               +     0.740          net: CLKINT_0_Y
+  16.492                       INFRAME_FIFO4_0/DFN1C0_WGRY[8]:CLK (f)
+               -     0.297          Library recovery time: ADLIB:DFN1C0
+  16.195                       INFRAME_FIFO4_0/DFN1C0_WGRY[8]:CLR
+                                    
+  16.195                       data required time
+
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain GLB_50MHz
+
+SET Register to Register
+
+No Path
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+No Path
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Path set Pin to Pin
+
+SET Input to Output
+
+No Path
+
+END SET Input to Output
+
+----------------------------------------------------
+
+Path set User Sets
+

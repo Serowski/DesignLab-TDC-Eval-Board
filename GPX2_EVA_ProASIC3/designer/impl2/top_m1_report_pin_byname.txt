@@ -1,0 +1,42 @@
+*****************************************************************
+Pin Report - Date: Mon Dec 07 19:06:24 2026 UNCOMPLETED LAYOUT
+Product: Designer
+Release: v11.9 SP6
+Version: 11.9.6.7
+Design Name: top_m1
+Family: ProASIC3
+Die: A3P250
+Package: 100 VQFP
+*****************************************************************
+Port         |Pin        |Fixed      |Function       |I/O Std  |Output Drive (mA) |Slew |Resistor Pull |Skew |Output Load (pF) |Use I/O Reg |Hot Swappable |
+-------------|-----------|-----------|---------------|---------|------------------|-----|--------------|-----|-----------------|------------|--------------|
+CLK_X2_5MHz   26          Yes         GEA2/IO97RSB2   LVCMOS33  ---                ---   None           ---   ---               No           No
+FRAME1N       11          Yes         GFB0/IO109NDB3  LVDS      ---                ---   ---            ---   ---               No           No
+FRAME1P       10          Yes         GFB1/IO109PDB3  LVDS      ---                ---   ---            ---   ---               No           No
+FRAME2N       Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+FRAME2P       Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+FRAME3N       Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+FRAME3P       Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+FRAME4N       Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+FRAME4P       Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+LCLKINN_TDC   13          Yes         GFA0/IO108NPB3  LVDS      24                 High  ---            ---   0                 No           No
+LCLKINP_TDC   15          Yes         GFA1/IO108PPB3  LVDS      24                 High  ---            ---   0                 No           No
+LCLKOUTN_TDC  59          Yes         GDC1/IO58UDB1   LVDS      ---                ---   ---            ---   ---               No           No
+LCLKOUTP_TDC  58          Yes         GDC0/IO58VDB1   LVDS      ---                ---   ---            ---   ---               No           No
+OSC_EN        27          Yes         GEB2/IO96RSB2   LVCMOS33  12                 High  None           No    35                No           No
+RX            83          Yes         IO27RSB0        LVCMOS33  ---                ---   None           ---   ---               No           No
+SDO1N         7           Yes         IO116VDB3       LVDS      ---                ---   ---            ---   ---               No           No
+SDO1P         6           Yes         GAC2/IO116UDB3  LVDS      ---                ---   ---            ---   ---               No           No
+SDO2N         Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+SDO2P         Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+SDO3N         Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+SDO3P         Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+SDO4N         Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+SDO4P         Unassigned  Unassigned                  LVDS      ---                ---   ---            ---   ---               No           No
+SPISCLKO      42          Yes         IO71RSB2        LVCMOS33  12                 High  None           No    35                No           No
+SPISDI        40          Yes         IO77RSB2        LVCMOS33  ---                ---   None           ---   ---               No           No
+SPISDO        41          Yes         IO74RSB2        LVCMOS33  12                 High  None           No    35                No           No
+SPISS         43          Yes         GDC2/IO63RSB2   LVCMOS33  12                 High  None           No    35                No           No
+TDC_INT       44          Yes         GDB2/IO62RSB2   LVCMOS33  ---                ---   None           ---   ---               No           No
+TDC_PARITY    45          Yes         GDA2/IO61RSB2   LVCMOS33  ---                ---   None           ---   ---               No           No
+TX            82          Yes         IO29RSB0        LVCMOS33  12                 High  None           No    35                No           No

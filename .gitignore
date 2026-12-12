@@ -1,6 +1,39 @@
-synthesis/
-designer/
-tooldata/
-simulation/
-*.log
-*.wlf
+# ModelSim compiled libraries & waveform dumps
+**/simulation/presynth/
+**/simulation/postsynth/
+**/simulation/postlayout/
+**/simulation/COREAPB3_LIB/
+**/simulation/CORESPI_LIB/
+**/simulation/*.wlf
+**/simulation/wlf*
+**/simulation/transcript
+**/simulation/bfmtovec.exe
+**/simulation/bfmtovec.lin
+
+# Synplify Pro temp & backups
+**/synthesis/backup/
+**/synthesis/synwork/
+**/synthesis/syntmp/
+**/synthesis/dm/
+**/synthesis/*.fdepxmr
+**/synthesis/genpkg*
+**/synthesis/gentmp*
+**/synthesis/logtmp*
+**/synthesis/syng*
+**/synthesis/*.bak
+**/synthesis/top_m1.sdf
+
+# Designer old versions, iteration logs & FlashPro cache
+**/designer/impl2/simulation/
+**/designer/impl2/top_m1_fp/
+**/designer/impl2/*_r[0-9]_*.rpt
+**/designer/impl2/*.csd
+**/designer/impl2/top_m1_v[1-6].pdb*
+**/designer/impl2/top_m1_ba.sdf
+
+# Legacy logs & C++ build outputs
+**/tooldata/cortex_m1_test.log
+**/build/
+*.exe
+*.o
+*.obj

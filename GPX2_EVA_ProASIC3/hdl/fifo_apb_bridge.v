@@ -51,10 +51,19 @@ module fifo_apb_bridge (
     
     // Decoded SDR/DDR mode and frame cycle count
     output reg         DDR_MODE,
-    output reg  [4:0]  FRAME_CYCLES_M2
+    output reg  [4:0]  FRAME_CYCLES_M2,
+
+    // Active LVDS channel enables decoded from PIN_ENA & CHANNEL_COMBINE
+    output reg         CH1_EN,
+    output reg         CH2_EN,
+    output reg         CH3_EN,
+    output reg         CH4_EN
 );
     // Frame length decoder registers
     reg  [7:0] CFG_REG;
+    reg  [3:0] pin_ena_q;
+    reg        pin_lvds_q;
+    reg        ch_comb_q;
     reg  [5:0] frame_width_q;
     reg  [5:0] stop_bits;
     reg  [5:0] ref_bits;
@@ -79,6 +88,9 @@ module fifo_apb_bridge (
     reg  [1:0] grant_ch;
     wire       pop_cmd     = wr_cmd & (PADDR[4:2] == 3'd0) & PWDATA[0];
     reg [35:0] selected_q;
+    reg        pop_d1;
+    reg        pop_d2;
+    reg [35:0] sample_reg;
 
     // Outputs assignment
     assign PREADY     = 1'b1;
@@ -100,21 +112,29 @@ module fifo_apb_bridge (
         case (PADDR[4:2])
             3'd0:       PRDATA = {FIFO4_FULL, FIFO3_FULL, FIFO2_FULL, FIFO1_FULL,
                                  ~FIFO4_EMPTY, ~FIFO3_EMPTY, ~FIFO2_EMPTY, ~FIFO1_EMPTY};               // Offset 0x00: Status B0
-            3'd1:       PRDATA = MASKED_FRAME[7:0];                                                     // Offset 0x04: Byte 0 (LSB)
-            3'd2:       PRDATA = MASKED_FRAME[15:8];                                                    // Offset 0x08: Byte 1
-            3'd3:       PRDATA = MASKED_FRAME[23:16];                                                   // Offset 0x0C: Byte 2
-            3'd4:       PRDATA = MASKED_FRAME[31:24];                                                   // Offset 0x10: Byte 3 (MSB)
-            3'd5:       PRDATA = {4'b1010, MASKED_FRAME[35:32]};                                        // Offset 0x14: Channel ID byte
+            3'd1:       PRDATA = sample_reg[7:0];                                                       // Offset 0x04: Byte 0 (LSB)
+            3'd2:       PRDATA = sample_reg[15:8];                                                      // Offset 0x08: Byte 1
+            3'd3:       PRDATA = sample_reg[23:16];                                                     // Offset 0x0C: Byte 2
+            3'd4:       PRDATA = sample_reg[31:24];                                                     // Offset 0x10: Byte 3 (MSB)
+            3'd5:       PRDATA = {4'b1010, sample_reg[35:32]};                                          // Offset 0x14: Channel ID byte
             3'd6:       PRDATA = CFG_REG;                                                               // Offset 0x18: Decoded frame width
             3'd7:       PRDATA = {6'd0, ~tdc_int_q, tdc_parity_q};                                      // Offset 0x1C: Status B1
             default:    PRDATA = 8'h00;
         endcase
     end
 
-    // Read register 2 from TDC config to decode frame length (default 8'h1F = 20b Stop + 12b REF_IDX)
+   
+    // Default Reg 2 = 8'h1F (20b Stop + 12b REF_IDX, SDR); CH1..4 OFF
     always @(posedge PCLK or negedge PRESETN) begin
         if(!PRESETN) begin
             CFG_REG         <= 8'h1F;
+            pin_ena_q       <= 4'b0000;
+            pin_lvds_q      <= 1'b0;
+            ch_comb_q       <= 1'b0;
+            CH1_EN          <= 1'b0;
+            CH2_EN          <= 1'b0;
+            CH3_EN          <= 1'b0;
+            CH4_EN          <= 1'b0;
             frame_width_q   <= 6'd32;
             DDR_MODE        <= 1'b0;
             FRAME_CYCLES_M2 <= 5'd30;
@@ -129,7 +149,23 @@ module fifo_apb_bridge (
             DDR_MODE        <= CFG_REG[5];
             FRAME_CYCLES_M2 <= cycles_m2[4:0];
 
-            if(wr_cmd &(PADDR[4:2] == 3'd6)) begin
+            // Decode LVDS output enable
+            CH1_EN          <= pin_lvds_q & pin_ena_q[0];
+            CH2_EN          <= pin_lvds_q & pin_ena_q[1];
+            CH3_EN          <= pin_lvds_q & (pin_ena_q[2] | (ch_comb_q & pin_ena_q[0]));
+            CH4_EN          <= pin_lvds_q & (pin_ena_q[3] | (ch_comb_q & pin_ena_q[1]));
+
+            if (wr_cmd & (PADDR[4:2] == 3'd4)) begin
+                // Offset 0x10: TDC Reg 0 (PIN_ENA_LVDS_OUT=[5], PIN_ENA_STOP4..1=[3:0])
+                pin_ena_q  <= PWDATA[3:0];
+                pin_lvds_q <= PWDATA[5];
+            end
+            if (wr_cmd & (PADDR[4:2] == 3'd5)) begin
+                // Offset 0x14: TDC Reg 1 (CHANNEL_COMBINE=[5:4] != 2'b00)
+                ch_comb_q  <= (PWDATA[5:4] != 2'b00);
+            end
+            if (wr_cmd & (PADDR[4:2] == 3'd6)) begin
+                // Offset 0x18: TDC Reg 2 (DDR_MODE=[5], STOP/REF widths=[4:0])
                 CFG_REG <= PWDATA;
             end
         end
@@ -207,21 +243,31 @@ module fifo_apb_bridge (
 
     always @(posedge PCLK or negedge PRESETN) begin
         if(!PRESETN) begin
-            FIFO1_RE  <= 1'b0;
-            FIFO2_RE  <= 1'b0;
-            FIFO3_RE  <= 1'b0;
-            FIFO4_RE  <= 1'b0;
-            rr_ptr    <= 2'd0;
-            active_ch <= 2'd0;
+            FIFO1_RE   <= 1'b0;
+            FIFO2_RE   <= 1'b0;
+            FIFO3_RE   <= 1'b0;
+            FIFO4_RE   <= 1'b0;
+            rr_ptr     <= 2'd0;
+            active_ch  <= 2'd0;
+            pop_d1     <= 1'b0;
+            pop_d2     <= 1'b0;
+            sample_reg <= 36'd0;
         end else begin
             FIFO1_RE  <= 1'b0;
             FIFO2_RE  <= 1'b0;
             FIFO3_RE  <= 1'b0;
             FIFO4_RE  <= 1'b0;
+            pop_d1    <= 1'b0;
+            pop_d2    <= pop_d1;
+
+            if (pop_d2) begin
+                sample_reg <= MASKED_FRAME;
+            end
 
             if(pop_cmd && grant_valid) begin
                 active_ch <= grant_ch;
                 rr_ptr    <= grant_ch + 2'd1;
+                pop_d1    <= 1'b1;
 
                 case(grant_ch)
                     2'b00:  FIFO1_RE <= 1'b1;
@@ -231,11 +277,13 @@ module fifo_apb_bridge (
                 endcase
             end else if(wr_cmd & (PADDR[4:2] == 3'd0) & PWDATA[1]) begin
                 rr_ptr <= 2'd0;
+                pop_d1 <= 1'b0;
+                pop_d2 <= 1'b0;
             end
         end
     end
 
-
+    // MUX to choose channel to send data from
     always @(*) begin
         case(active_ch)
             2'b00:      selected_q = FIFO1_Q;

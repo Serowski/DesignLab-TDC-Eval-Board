@@ -21,12 +21,12 @@ output GLB;
     assign GND = GND_power_net1;
     assign VCC = VCC_power_net1;
     
-    PLL #( .VCOFREQUENCY(50.000) )  Core (.CLKA(CLKAP), .EXTFB(GND), 
+    PLL #( .VCOFREQUENCY(250.000) )  Core (.CLKA(CLKAP), .EXTFB(GND), 
         .POWERDOWN(POWERDOWN), .GLA(GLA), .LOCK(LOCK), .GLB(GLB), .YB()
-        , .GLC(), .YC(), .OADIV0(GND), .OADIV1(GND), .OADIV2(GND), 
+        , .GLC(), .YC(), .OADIV0(GND), .OADIV1(GND), .OADIV2(VCC), 
         .OADIV3(GND), .OADIV4(GND), .OAMUX0(GND), .OAMUX1(GND), 
         .OAMUX2(VCC), .DLYGLA0(GND), .DLYGLA1(GND), .DLYGLA2(GND), 
-        .DLYGLA3(GND), .DLYGLA4(GND), .OBDIV0(GND), .OBDIV1(GND), 
+        .DLYGLA3(GND), .DLYGLA4(GND), .OBDIV0(VCC), .OBDIV1(GND), 
         .OBDIV2(GND), .OBDIV3(GND), .OBDIV4(GND), .OBMUX0(GND), 
         .OBMUX1(VCC), .OBMUX2(GND), .DLYYB0(GND), .DLYYB1(GND), 
         .DLYYB2(GND), .DLYYB3(GND), .DLYYB4(GND), .DLYGLB0(GND), 
@@ -38,10 +38,10 @@ output GLB;
         .DLYGLC3(GND), .DLYGLC4(GND), .FINDIV0(GND), .FINDIV1(GND), 
         .FINDIV2(GND), .FINDIV3(GND), .FINDIV4(GND), .FINDIV5(GND), 
         .FINDIV6(GND), .FBDIV0(VCC), .FBDIV1(GND), .FBDIV2(GND), 
-        .FBDIV3(VCC), .FBDIV4(GND), .FBDIV5(GND), .FBDIV6(GND), 
+        .FBDIV3(GND), .FBDIV4(VCC), .FBDIV5(VCC), .FBDIV6(GND), 
         .FBDLY0(GND), .FBDLY1(GND), .FBDLY2(GND), .FBDLY3(GND), 
         .FBDLY4(GND), .FBSEL0(VCC), .FBSEL1(GND), .XDLYSEL(GND), 
-        .VCOSEL0(VCC), .VCOSEL1(VCC), .VCOSEL2(GND));
+        .VCOSEL0(VCC), .VCOSEL1(VCC), .VCOSEL2(VCC));
     PLLINT pllint1 (.A(CLKA), .Y(CLKAP));
     GND GND_power_inst1 (.Y(GND_power_net1));
     VCC VCC_power_inst1 (.Y(VCC_power_net1));
@@ -66,7 +66,7 @@ endmodule
 // GEN_BHV_VERILOG_VAL:F
 // MGNTIMER:F
 // MGNCMPL:T
-// DESDIR:C:/Users/kamil/OneDrive/Pulpit/curent_50mhz_glb/GPX2_EVA_ProASIC3/smartgen\PLL_clock
+// DESDIR:C:/Users/kamil/OneDrive/Pulpit/glb_125mhz/GPX2_EVA_ProASIC3/smartgen\PLL_clock
 // GEN_BEHV_MODULE:F
 // SMARTGEN_DIE:IS4X4M1
 // SMARTGEN_PACKAGE:vq100
@@ -80,7 +80,7 @@ endmodule
 // PPHASESHIFT:0
 // DLYAVAL:1
 // OAMUX:4
-// SEC1FREQ:50.000000
+// SEC1FREQ:125.000000
 // UGLB:1
 // UYB:0
 // GLBDLYVAL:1

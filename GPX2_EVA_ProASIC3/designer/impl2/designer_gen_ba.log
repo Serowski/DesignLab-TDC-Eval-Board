@@ -1,0 +1,29 @@
+Microsemi Libero Software
+Version: 11.9.6.7
+Release: v11.9 SP6
+
+Info: The design top_m1.adb was last modified by software version 11.9.6.7.
+Opened an existing Libero design top_m1.adb.
+'BA_NAME' set to 'top_m1_ba'
+'IDE_DESIGNERVIEW_NAME' set to 'Impl2'
+'IDE_DESIGNERVIEW_COUNT' set to '2'
+'IDE_DESIGNERVIEW_REV0' set to 'Impl1'
+'IDE_DESIGNERVIEW_REVNUM0' set to '1'
+'IDE_DESIGNERVIEW_REV1' set to 'Impl2'
+'IDE_DESIGNERVIEW_REVNUM1' set to '2'
+'IDE_DESIGNERVIEW_ROOTDIR' set to
+'C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer'
+'IDE_DESIGNERVIEW_LASTREV' set to '2'
+Back-annotated to the file(s):
+   .\top_m1_ba.sdf
+   .\top_m1_ba.v
+
+The Back-Annotate command succeeded ( 00:00:03 )
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Error:  Can't open file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl1\run_pinrpt.tcl
+
+The Execute Script command succeeded ( 00:00:03 )
+Design closed.
+

@@ -1,0 +1,43 @@
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 1   DATE: 22:31:52 25-Nov-2026
+# INVOKED AS:  extended_run_gui.tcl -n 5 -starting_seed_index 1 -timing_driven -mindel_repair on -placer_high_effort on -seq_opt on -compare_criteria violations -slack_criteria worst -analysis max -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+           1         0  N/A                Layout failed  top_m1_timing_violations_max_r1_s1.rpt       
+           2  86662958  N/A                Layout failed  top_m1_timing_violations_max_r1_s2.rpt       
+           3   8988747  N/A                Layout failed  top_m1_timing_violations_max_r1_s3.rpt       
+           4  51071856  N/A                Layout failed  top_m1_timing_violations_max_r1_s4.rpt       
+           5  78381505  N/A                Layout failed  top_m1_timing_violations_max_r1_s5.rpt       
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 2   DATE: 19:59:39 07-Dec-2026
+# INVOKED AS:  extended_run_gui.tcl -n 5 -starting_seed_index 6 -timing_driven -mindel_repair on -placer_high_effort on -compare_criteria violations -slack_criteria worst -analysis max -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+         N/A         0  N/A                       -0.312  top_m1_timing_violations_max_r2_initial.rpt  
+           6  82287664  N/A                       -0.216  top_m1_timing_violations_max_r2_s6.rpt       
+           7  23702026  N/A                       -0.214  top_m1_timing_violations_max_r2_s7.rpt       
+           8  51370950  N/A                        0.096  top_m1_timing_violations_max_r2_s8.rpt       
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 3   DATE: 01:03:44 08-Dec-2026
+# INVOKED AS:  extended_run_gui.tcl -n 5 -starting_seed_index 7 -timing_driven -mindel_repair on -placer_high_effort on -compare_criteria violations -slack_criteria worst -analysis max -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+         N/A  51370950  N/A                       -0.110  top_m1_timing_violations_max_r3_initial.rpt  
+           7  23702026  N/A                       -0.327  top_m1_timing_violations_max_r3_s7.rpt       
+           8  51370950  N/A                       -0.110  top_m1_timing_violations_max_r3_s8.rpt       
+           9  93189207  N/A                        0.067  top_m1_timing_violations_max_r3_s9.rpt       
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 4   DATE: 14:00:54 09-Dec-2026
+# INVOKED AS:  extended_run_gui.tcl -n 5 -starting_seed_index 9 -timing_driven -mindel_repair on -placer_high_effort on -compare_criteria violations -slack_criteria worst -analysis max -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+         N/A  93189207  N/A                       -1.652  top_m1_timing_violations_max_r4_initial.rpt  
+           9  93189207  N/A                       -1.652  top_m1_timing_violations_max_r4_s9.rpt       
+          10  17538078  N/A                       -1.002  top_m1_timing_violations_max_r4_s10.rpt      
+          11  77122585  N/A                       -1.472  top_m1_timing_violations_max_r4_s11.rpt      
+          12  27521058  N/A                       -1.074  top_m1_timing_violations_max_r4_s12.rpt      
+          13  77808595  N/A                       -0.907  top_m1_timing_violations_max_r4_s13.rpt      

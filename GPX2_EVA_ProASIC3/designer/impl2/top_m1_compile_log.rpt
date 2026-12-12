@@ -1,0 +1,343 @@
+Microsemi Libero Software
+Version: 11.9.6.7
+Release: v11.9 SP6
+
+
+ Netlist Reading Time = 0.0 seconds
+Imported the files:
+   C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\top_m1.edn
+   C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\constraint\top_m1.sdc
+
+The Import command succeeded ( 00:00:02 )
+Info: The design
+      C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb was
+      last modified by software version 11.9.6.7.
+Opened an existing Libero design
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+'BA_NAME' set to 'top_m1_ba'
+'KEEP_EXISTING_PHYSICAL_CONSTRAINTS' set to '1'
+'SDC_IMPORT_MERGE' set to '1'
+'IDE_DESIGNERVIEW_NAME' set to 'Impl2'
+'IDE_DESIGNERVIEW_COUNT' set to '2'
+'IDE_DESIGNERVIEW_REV0' set to 'Impl1'
+'IDE_DESIGNERVIEW_REVNUM0' set to '1'
+'IDE_DESIGNERVIEW_REV1' set to 'Impl2'
+'IDE_DESIGNERVIEW_REVNUM1' set to '2'
+'IDE_DESIGNERVIEW_ROOTDIR' set to
+'C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer'
+'IDE_DESIGNERVIEW_LASTREV' set to '2'
+
+The Execute Script command succeeded ( 00:00:00 )
+=====================================================================
+Parameters used to run compile:
+===============================
+
+Family      : ProASIC3
+Device      : A3P250
+Package     : 100 VQFP
+Source      : C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\synthesis\top_m1.edn
+              C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\constraint\top_m1.sdc
+Format      : EDIF
+Topcell     : top_m1
+Speed grade : STD
+Temp        : 0:25:70
+Voltage     : 1.58:1.50:1.42
+
+Keep Existing Physical Constraints : Yes
+Keep Existing Timing Constraints   : Yes
+
+pdc_abort_on_error                 : Yes
+pdc_eco_display_unmatched_objects  : No
+pdc_eco_max_warnings               : 10000
+
+demote_globals                     : No
+promote_globals                    : No
+localclock_max_shared_instances    : 12
+localclock_buffer_tree_max_fanout  : 12
+
+combine_register                   : No
+delete_buffer_tree                 : No
+
+report_high_fanout_nets_limit      : 10
+
+=====================================================================
+Compile starts ...
+
+Warning: CMP201: Net lvds_rx_channel_3/frame_qr_unused drives no load.
+Warning: CMP201: Net PLL_clock_0/Core_GLC drives no load.
+Warning: CMP201: Net PLL_clock_0/Core_YB drives no load.
+Warning: CMP201: Net PLL_clock_0/Core_YC drives no load.
+Warning: CMP201: Net lvds_rx_channel_1/frame_qr_unused drives no load.
+Warning: CMP201: Net lvds_rx_channel_2/frame_qr_unused drives no load.
+Warning: CMP201: Net lvds_rx_channel_0/frame_qr_unused drives no load.
+
+Netlist Optimization Report
+===========================
+
+Optimized macros:
+  - Dangling net drivers:   2
+  - Buffers:                1
+  - Inverters:              0
+  - Tieoff:                 0
+  - Logic combining:        65
+
+    Total macros optimized  68
+
+Warning: CMP503: Remapped 98 enable flip-flop(s) to a 2-tile implementation because the CLR/PRE
+         pin on the enable flip-flop is not being driven by a global net.
+
+There were 0 error(s) and 8 warning(s) in this design.
+=====================================================================
+
+Reading previous post-compile physical placement constraints.
+
+
+There were 0 error(s) and 0 warning(s).
+
+=====================================================================
+Compile report:
+===============
+
+    CORE                       Used:   3962  Total:   6144   (64.49%)
+    IO (W/ clocks)             Used:     30  Total:     68   (44.12%)
+    Differential IO            Used:     10  Total:     13   (76.92%)
+    GLOBAL (Chip+Quadrant)     Used:      6  Total:     18   (33.33%)
+    PLL                        Used:      1  Total:      1   (100.00%)
+    RAM/FIFO                   Used:      8  Total:      8   (100.00%)
+    Low Static ICC             Used:      0  Total:      1   (0.00%)
+    FlashROM                   Used:      0  Total:      1   (0.00%)
+    User JTAG                  Used:      0  Total:      1   (0.00%)
+
+Global Information:
+
+    Type            | Used   | Total
+    ----------------|--------|--------------
+    Chip global     | 6      | 6  (100.00%)*
+    Quadrant global | 0      | 12 (0.00%)
+
+    (*) Chip globals may be assigned to Quadrant globals using the Multi-View Navigator (MVN)
+        or Physical Design Constraints (PDC).
+        They may also be assigned to Quadrant globals automatically during Layout.
+
+Core Information:
+
+    Type    | Instances    | Core tiles
+    --------|--------------|-----------
+    COMB    | 2506         | 2506
+    SEQ     | 1456         | 1456
+
+I/O Function:
+
+    Type                                  | w/o register  | w/ register  | w/ DDR register
+    --------------------------------------|---------------|--------------|----------------
+    Input I/O                             | 5             | 0            | 0
+    Output I/O                            | 5             | 0            | 0
+    Bidirectional I/O                     | 0             | 0            | 0
+    Differential Input I/O Pairs          | 1             | 0            | 8
+    Differential Output I/O Pairs         | 1             | 0            | 0
+
+I/O Technology:
+
+                                    |   Voltages    |             I/Os
+    --------------------------------|-------|-------|-------|--------|--------------
+    I/O Standard(s)                 | Vcci  | Vref  | Input | Output | Bidirectional
+    --------------------------------|-------|-------|-------|--------|--------------
+    LVCMOS33                        | 3.30v | N/A   | 5     | 5      | 0
+    LVDS                            | 2.50v | N/A   | 18    | 2      | 0
+
+I/O Placement:
+
+    Locked  :  30 ( 100.00% )
+    Placed  :   0
+    UnPlaced:   0
+
+Net information report:
+=======================
+
+The following nets drive enable flip-flops that have been remapped to a 2-tile implementation:
+    EffCnt  Type          Name
+    --------------------------
+    21      SET/RESET_NET Net   : COREABC_0/genblk2.RSTSYNC2_0
+                          Driver: COREABC_0/genblk2.RSTSYNC2_0
+    13      SET/RESET_NET Net   : PRESETN
+                          Driver: COREABC_0/genblk2.RSTSYNC2
+    13      SET/RESET_NET Net   : CORESPI_0/USPI/UCC/N_707_0
+                          Driver: CORESPI_0/USPI/UCC/ssel_rx_q2_RNIBQH6_0
+    11      SET/RESET_NET Net   : CORESPI_0/USPI/UCC/ssel_rx_q2_RNIBQH6
+                          Driver: CORESPI_0/USPI/UCC/ssel_rx_q2_RNIBQH6
+    8       SET/RESET_NET Net   : fast_async_fifo_256x36_2/wrst_n_0
+                          Driver: fast_async_fifo_256x36_2/wrst_n_RNI72EA
+    8       SET/RESET_NET Net   : fast_async_fifo_256x36_3/wrst_n_0
+                          Driver: fast_async_fifo_256x36_3/wrst_n_RNI893E
+    8       SET/RESET_NET Net   : fast_async_fifo_256x36_0/wrst_n_0
+                          Driver: fast_async_fifo_256x36_0/wrst_n_RNI5K33
+    8       SET/RESET_NET Net   : fast_async_fifo_256x36_1/wrst_n_0
+                          Driver: fast_async_fifo_256x36_1/wrst_n_RNI6RO6
+    2       SET/RESET_NET Net   : fast_async_fifo_256x36_2/rrst_n_i_0_i_0
+                          Driver: fast_async_fifo_256x36_2/rrst_n_RNI29R6
+    2       SET/RESET_NET Net   : fast_async_fifo_256x36_3/rrst_n_i_0_i_0
+                          Driver: fast_async_fifo_256x36_3/rrst_n_RNI3GGA
+
+The following nets have been assigned to a chip global resource:
+    Fanout  Type          Name
+    --------------------------
+    1002    CLK_NET       Net   : GLA
+                          Driver: PLL_clock_0/Core
+                          Source: ESSENTIAL
+    695     SET/RESET_NET Net   : COREABC_0_PRESETN
+                          Driver: COREABC_0_PRESETN_RNIUAJ1
+                          Source: NETLIST
+    478     CLK_NET       Net   : CLKINT_0_Y
+                          Driver: CLKINT_0
+                          Source: NETLIST
+    124     INT_NET       Net   : lvds_rx_channel_0.ddr_mode_q
+                          Driver: lvds_rx_channel_0/ddr_mode_q_RNI599E
+                          Source: NETLIST
+    93      INT_NET       Net   : CORESPI_0/USPI/URXF/rd_pointer_q[0]
+                          Driver: CORESPI_0/USPI/URXF/rd_pointer_q_RNI2P6B[0]
+                          Source: NETLIST
+    2       INT_NET       Net   : PLL_clock_0_GLB
+                          Driver: PLL_clock_0/Core
+                          Source: ESSENTIAL
+
+High fanout nets in the post compile netlist:
+    Fanout  Type          Name
+    --------------------------
+    25      INT_NET       Net   : CoreAPB3_0_APBmslave0_PADDR[2]
+                          Driver: COREABC_0/UROM.INSTR_ADDR[2]
+    24      INT_NET       Net   : CoreAPB3_0_APBmslave0_PADDR_0[2]
+                          Driver: COREABC_0_PADDR_M_RNIUKR2[2]
+    24      INT_NET       Net   : fifo_apb_bridge_0/active_ch_1[1]
+                          Driver: fifo_apb_bridge_0/active_ch_1[1]
+    24      INT_NET       Net   : fifo_apb_bridge_0/active_ch_0[1]
+                          Driver: fifo_apb_bridge_0/active_ch_0[1]
+    24      INT_NET       Net   : fifo_apb_bridge_0/active_ch[1]
+                          Driver: fifo_apb_bridge_0/active_ch[1]
+    24      INT_NET       Net   : CORESPI_0/USPI/UTXF/rd_pointer_q_2[0]
+                          Driver: CORESPI_0/USPI/UTXF/rd_pointer_q_2[0]
+    24      INT_NET       Net   : CORESPI_0/USPI/UTXF/rd_pointer_q_1[0]
+                          Driver: CORESPI_0/USPI/UTXF/rd_pointer_q_1[0]
+    24      INT_NET       Net   : CORESPI_0/USPI/UTXF/rd_pointer_q_0[0]
+                          Driver: CORESPI_0/USPI/UTXF/rd_pointer_q_0[0]
+    24      INT_NET       Net   : CORESPI_0/USPI/URXF/rd_pointer_q_0[1]
+                          Driver: CORESPI_0/USPI/URXF/rd_pointer_q_0[1]
+    24      INT_NET       Net   : CORESPI_0/USPI/URXF/rd_pointer_q[1]
+                          Driver: CORESPI_0/USPI/URXF/rd_pointer_q[1]
+
+Nets that are candidates for clock assignment and the resulting fanout:
+    Fanout  Type          Name
+    --------------------------
+    63      INT_NET       Net   : CoreAPB3_0_APBmslave0_PADDR[4]
+                          Driver: COREABC_0/UROM.INSTR_ADDR[4]
+    61      INT_NET       Net   : CoreAPB3_0_APBmslave0_PADDR[3]
+                          Driver: COREABC_0/UROM.INSTR_ADDR[3]
+    48      INT_NET       Net   : CoreAPB3_0_APBmslave0_PADDR[2]
+                          Driver: COREABC_0/UROM.INSTR_ADDR[2]
+    39      SET/RESET_NET Net   : fast_async_fifo_256x36_2/wrst_n
+                          Driver: fast_async_fifo_256x36_2/wrst_n
+    39      SET/RESET_NET Net   : fast_async_fifo_256x36_3/wrst_n
+                          Driver: fast_async_fifo_256x36_3/wrst_n
+    39      SET/RESET_NET Net   : fast_async_fifo_256x36_0/wrst_n
+                          Driver: fast_async_fifo_256x36_0/wrst_n
+    39      SET/RESET_NET Net   : fast_async_fifo_256x36_1/wrst_n
+                          Driver: fast_async_fifo_256x36_1/wrst_n
+    36      SET/RESET_NET Net   : fast_async_fifo_256x36_2/rrst_n_i_0_i
+                          Driver: fast_async_fifo_256x36_2/rrst_n
+    36      SET/RESET_NET Net   : fast_async_fifo_256x36_3/rrst_n_i_0_i
+                          Driver: fast_async_fifo_256x36_3/rrst_n
+    36      SET/RESET_NET Net   : fast_async_fifo_256x36_0/rrst_n_i_0_i
+                          Driver: fast_async_fifo_256x36_0/rrst_n
+
+
+SDC Import: Begin processing constraints...
+
+
+
+SDC Import: End processing constraints
+
+
+The Compile command succeeded ( 00:00:04 )
+***** Layout Variables *********************************************
+
+Mode: TIMING_DRIVEN
+Power-driven Layout: OFF
+Incremental Placement: OFF
+Incremental Route: OFF
+High Effort Layout Mode: ON
+Repair Hold Violations: ON
+
+
+Warning: The advanced layout option 'High Effort Layout Mode' is active.
+
+Running I/O Bank Assigner.
+
+I/O Bank Assigner completed successfully.
+ 
+
+Planning global net placement...
+
+
+Global net placement completed successfully.
+
+                        o - o - o - o - o - o
+
+Timing-driven Placer Started: Sat Dec 12 19:57:36 2026
+High-Effort Placer Started...
+
+Placer Finished: Sat Dec 12 19:59:46 2026
+Total Placer CPU Time:     00:02:10
+
+                        o - o - o - o - o - o
+
+
+Post-Layout Core Information:
+    Used:   3962  Total:   6144   (64.49%)
+
+    Type       | Instances    | Core tiles
+    -----------|--------------|-----------
+    COMB       | 2506         | 2506
+    SEQ        | 1456         | 1456
+
+Timing-driven Router 
+Design: top_m1                          Started: Sat Dec 12 19:59:50 2026
+
+ 
+Iterative improvement...
+Iterative improvement...
+Repairing minimum delay violations ...
+
+  Initial analysis:
+    Number of violating paths:        0
+    Number of violating paths:        0
+Balancing the clock successfully done.
+
+Timing-driven Router completed successfully.
+
+Design: top_m1                          
+Finished: Sat Dec 12 20:00:38 2026
+Total CPU Time:     00:00:47            Total Elapsed Time: 00:00:48
+Total Memory Usage: 263.3 Mbytes
+                        o - o - o - o - o - o
+
+Loading the Timing data for the design.
+Finished loading the Timing data.
+TIMER: Max delay timing requirements have been met.
+TIMER: Min delay timing requirements have been met.
+
+The Layout command succeeded ( 00:03:10 )
+Design saved to file
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl2\top_m1.adb.
+Wrote pin report to file:
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl1\top_m1_report_pin_by\
+name.txt
+
+The Report command succeeded ( 00:00:01 )
+Wrote pin report to file:
+C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3\designer\impl1\top_m1_report_pin_by\
+number.txt
+
+The Report command succeeded ( 00:00:00 )
+
+The Execute Script command succeeded ( 00:00:01 )
+Design closed.
+

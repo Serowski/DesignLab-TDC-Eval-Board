@@ -30,6 +30,18 @@
         <spirit:direction>in</spirit:direction>
       </spirit:signal>
       <spirit:signal>
+        <spirit:name>ch_en</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>inv_frame</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
+        <spirit:name>inv_data</spirit:name>
+        <spirit:direction>in</spirit:direction>
+      </spirit:signal>
+      <spirit:signal>
         <spirit:name>frame_sig</spirit:name>
         <spirit:direction>in</spirit:direction>
       </spirit:signal>

@@ -1,18 +1,21 @@
 //--------------------------------------------------------------------
-// Created by Microsemi SmartDesign Wed Dec 09 16:32:27 2026
+// Created by Microsemi SmartDesign Sat Dec 12 19:56:11 2026
 // Parameters for COREABC
 //--------------------------------------------------------------------
 
 
 parameter ABCCODE = "$INIT_SYSTEM
+    // Configure CoreSPI as Master + Enable
     APBWRT DAT 0 0x00 0x43
     JUMP $LOOP
 $STREAM_FIFO
+    // Stop transmit if UART byte detected
     JUMP IF INPUT0 $LOOP
+    // Check if there is data to transmit
     JUMP IFNOT INPUT2 $STREAM_FIFO
     // Take a byte off FIFO
     APBWRT DAT 2 0x00 0x01
-    // Byte 0 - {6'b0000, CH_ID}
+    // Byte 0 - A1...4
     WAIT UNTIL INPUT1
     APBREAD 2 0x14
     APBWRT ACC 1 0x00
@@ -59,13 +62,16 @@ $CMD_RESET_FIFO
 
 $CMD_STATUS
     WAIT UNTIL INPUT1
+    // Send STATUS opcode to UART
     APBWRT DAT 1 0x00 0x04
+    // Read two status bytes from fifo_apb_bridge
     APBREAD 2 0x00
     WAIT UNTIL INPUT1
     APBWRT ACC 1 0x00
     APBREAD 2 0x1C
     WAIT UNTIL INPUT1
     APBWRT ACC 1 0x00
+
     JUMP $LOOP
 
 $OPC_POWER
@@ -88,10 +94,12 @@ $OPC_WR_CONFIG
     WAIT IFNOT INPUT0
     APBREAD 1 0x04
     APBWRT ACC 0 0x0C
+    APBWRT ACC 2 0x10
     // Byte 1 
     WAIT IFNOT INPUT0
     APBREAD 1 0x04
     APBWRT ACC 0 0x0C
+    APBWRT ACC 2 0x14
     // Byte 2 
     WAIT IFNOT INPUT0
     APBREAD 1 0x04

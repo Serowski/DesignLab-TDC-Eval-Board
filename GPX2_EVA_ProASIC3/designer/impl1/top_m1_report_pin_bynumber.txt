@@ -1,0 +1,112 @@
+*****************************************************************
+Pin Report - Date: Sat Dec 12 20:03:36 2026 Pinchecksum: NOT-AVAILABLE
+Product: Designer
+Release: v11.9 SP6
+Version: 11.9.6.7
+Design Name: top_m1
+Family: ProASIC3
+Die: A3P250
+Package: 100 VQFP
+*****************************************************************
+Number |Port         |Function       |State       |I/O Std  |Output Drive (mA) |Slew |Resistor Pull |Skew |Output Load (pF) |Use I/O Reg |Hot Swappable |
+-------|-------------|---------------|------------|---------|------------------|-----|--------------|-----|-----------------|------------|--------------|
+1                     GND             Reserved
+2       SDO2P         GAA2/IO118UDB3  Special      LVDS      ---                ---   ---            ---   ---               Yes          No
+3       SDO2N         IO118VDB3       Fixed        LVDS      ---                ---   ---            ---   ---               No           No
+4       FRAME2P       GAB2/IO117UDB3  Special      LVDS      ---                ---   ---            ---   ---               Yes          No
+5       FRAME2N       IO117VDB3       Fixed        LVDS      ---                ---   ---            ---   ---               No           No
+6       SDO1P         GAC2/IO116UDB3  Special      LVDS      ---                ---   ---            ---   ---               Yes          No
+7       SDO1N         IO116VDB3       Fixed        LVDS      ---                ---   ---            ---   ---               No           No
+8                     IO112PSB3       Unassigned
+9                     GND             Reserved
+10      FRAME1P       GFB1/IO109PDB3  Special      LVDS      ---                ---   ---            ---   ---               Yes          No
+11      FRAME1N       GFB0/IO109NDB3  Special      LVDS      ---                ---   ---            ---   ---               No           No
+12                    VCOMPLF         Reserved
+13      LCLKINN_TDC   GFA0/IO108NPB3  Special      LVDS      24                 High  ---            ---   0                 No           No
+14                    VCCPLF          Reserved
+15      LCLKINP_TDC   GFA1/IO108PPB3  Special      LVDS      24                 High  ---            ---   0                 No           No
+16                    GFA2/IO107PSB3  Special
+17                    VCC             Reserved
+18                    VCCIB3          Reserved
+19                    GFC2/IO105PSB3  Special
+20                    GEC1/IO100PDB3  Special
+21                    GEC0/IO100NDB3  Special
+22                    GEA1/IO98PDB3   Special
+23                    GEA0/IO98NDB3   Special
+24                    VMV3            Reserved
+25                    GNDQ            Reserved
+26      CLK_X2_5MHz   GEA2/IO97RSB2   Special      LVCMOS33  ---                ---   None           ---   ---               No           No
+27      OSC_EN        GEB2/IO96RSB2   Special      LVCMOS33  12                 High  None           No    35                No           No
+28                    GEC2/IO95RSB2   Special
+29                    IO93RSB2        Unassigned
+30                    IO92RSB2        Unassigned
+31                    IO91RSB2        Unassigned
+32                    IO90RSB2        Unassigned
+33                    IO88RSB2        Unassigned
+34                    IO86RSB2        Unassigned
+35                    IO85RSB2        Unassigned
+36                    IO84RSB2        Unassigned
+37                    VCC             Reserved
+38                    GND             Reserved
+39                    VCCIB2          Reserved
+40      SPISDI        IO77RSB2        Fixed        LVCMOS33  ---                ---   None           ---   ---               No           No
+41      SPISDO        IO74RSB2        Fixed        LVCMOS33  12                 High  None           No    35                No           No
+42      SPISCLKO      IO71RSB2        Fixed        LVCMOS33  12                 High  None           No    35                No           No
+43      SPISS         GDC2/IO63RSB2   Special      LVCMOS33  12                 High  None           No    35                No           No
+44      TDC_INT       GDB2/IO62RSB2   Special      LVCMOS33  ---                ---   None           ---   ---               No           No
+45      TDC_PARITY    GDA2/IO61RSB2   Special      LVCMOS33  ---                ---   None           ---   ---               No           No
+46                    GNDQ            Reserved
+47                    TCK             Reserved
+48                    TDI             Reserved
+49                    TMS             Reserved
+50                    VMV2            Reserved
+51                    GND             Reserved
+52                    VPUMP           Reserved
+53                    Not Bonded      Unconnected
+54                    TDO             Reserved
+55                    TRST            Reserved
+56                    VJTAG           Reserved
+57                    GDA1/IO60USB1   Special
+58      LCLKOUTP_TDC  GDC0/IO58VDB1   Special      LVDS      ---                ---   ---            ---   ---               No           No
+59      LCLKOUTN_TDC  GDC1/IO58UDB1   Special      LVDS      ---                ---   ---            ---   ---               No           No
+60                    IO52NDB1        Unassigned
+61                    GCB2/IO52PDB1   Special
+62      SDO4P         GCA1/IO50PDB1   Special      LVDS      ---                ---   ---            ---   ---               Yes          No
+63      SDO4N         GCA0/IO50NDB1   Special      LVDS      ---                ---   ---            ---   ---               No           No
+64      FRAME4N       GCC0/IO48NDB1   Special      LVDS      ---                ---   ---            ---   ---               No           No
+65      FRAME4P       GCC1/IO48PDB1   Special      LVDS      ---                ---   ---            ---   ---               Yes          No
+66                    VCCIB1          Reserved
+67                    GND             Reserved
+68                    VCC             Reserved
+69      SDO3N         IO43NDB1        Fixed        LVDS      ---                ---   ---            ---   ---               No           No
+70      SDO3P         GBC2/IO43PDB1   Special      LVDS      ---                ---   ---            ---   ---               Yes          No
+71                    GBB2/IO42PSB1   Special
+72      FRAME3N       IO41NDB1        Fixed        LVDS      ---                ---   ---            ---   ---               No           No
+73      FRAME3P       GBA2/IO41PDB1   Special      LVDS      ---                ---   ---            ---   ---               Yes          No
+74                    VMV1            Reserved
+75                    GNDQ            Reserved
+76                    GBA1/IO40RSB0   Special
+77                    GBA0/IO39RSB0   Special
+78                    GBB1/IO38RSB0   Special
+79                    GBB0/IO37RSB0   Special
+80                    GBC1/IO36RSB0   Special
+81                    GBC0/IO35RSB0   Special
+82      TX            IO29RSB0        Fixed        LVCMOS33  12                 High  None           No    35                No           No
+83      RX            IO27RSB0        Fixed        LVCMOS33  ---                ---   None           ---   ---               No           No
+84                    IO25RSB0        Unassigned
+85                    IO23RSB0        Unassigned
+86                    IO21RSB0        Unassigned
+87                    VCCIB0          Reserved
+88                    GND             Reserved
+89                    VCC             Reserved
+90                    IO15RSB0        Unassigned
+91                    IO13RSB0        Unassigned
+92                    IO11RSB0        Unassigned
+93                    GAC1/IO05RSB0   Special
+94                    GAC0/IO04RSB0   Special
+95                    GAB1/IO03RSB0   Special
+96                    GAB0/IO02RSB0   Special
+97                    GAA1/IO01RSB0   Special
+98                    GAA0/IO00RSB0   Special
+99                    GNDQ            Reserved
+100                   VMV0            Reserved

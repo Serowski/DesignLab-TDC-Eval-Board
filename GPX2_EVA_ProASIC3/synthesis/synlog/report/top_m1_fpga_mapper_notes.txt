@@ -1,0 +1,43 @@
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreabc_0\rtl\vlog\core\coreabc.v":1296:0:1296:5|Found counter in view:work.top_m1_COREABC_0_COREABC_Z1(verilog) instance FSM_WITH_ONEHOT\.SMADDR[6:0] 
+@N: MO106 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreabc_0\rtl\vlog\core\instructions.v":91:4:91:7|Found ROM .delname. (in view: work.top_m1_COREABC_0_COREABC_Z1(verilog)) with 106 words by 46 bits.
+@N: MF176 |Default generator successful 
+@N: MF135 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|RAM fifo_mem_q[8:0] (in view: CORESPI_LIB.spi_fifo_8s_20s_5_1(verilog)) is 32 words by 9 bits.
+@N: MF135 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_fifo.v":101:0:101:5|RAM fifo_mem_q[8:0] (in view: CORESPI_LIB.spi_fifo_8s_20s_5_0(verilog)) is 32 words by 9 bits.
+@N: MF176 |Default generator successful 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_chanctrl.v":416:0:416:5|Found counter in view:CORESPI_LIB.spi_chanctrl_Z4(verilog) instance mtx_bitsel[4:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_chanctrl.v":823:0:823:5|Found counter in view:CORESPI_LIB.spi_chanctrl_Z4(verilog) instance stxs_bitsel[2:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_chanctrl.v":286:0:286:5|Found counter in view:CORESPI_LIB.spi_chanctrl_Z4(verilog) instance spi_clk_count[7:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_chanctrl.v":823:0:823:5|Found counter in view:CORESPI_LIB.spi_chanctrl_Z4(verilog) instance stxs_bitcnt[4:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\clock_gen.v":310:0:310:5|Found counter in view:work.top_m1_CoreUARTapb_0_Clock_gen_1s_0s(verilog) instance xmit_cntr[3:0] 
+@N: MF239 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\clock_gen.v":119:47:119:64|Found 13-bit decrementor, 'un3_baud_cntr[12:0]'
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\tx_async.v":268:0:268:5|Found counter in view:work.top_m1_CoreUARTapb_0_Tx_async_0s_0s_0s_1s_2s_3s_4s_5s_6s(verilog) instance xmit_bit_sel[3:0] 
+@N: BN362 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\tx_async.v":339:0:339:5|Removing sequential instance tx_parity (in view: work.top_m1_CoreUARTapb_0_Tx_async_0s_0s_0s_1s_2s_3s_4s_5s_6s(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":377:0:377:5|Found counter in view:work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog) instance rx_bit_cnt[3:0] 
+@N: MO225 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":286:0:286:5|There are no possible illegal states for state machine rx_state[3:0] (in view: work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog)); safe FSM implementation is not required.
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":181:0:181:5|Found counter in view:work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog) instance receive_count[3:0] 
+@N: BN362 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\component\work\top_m1\coreuartapb_0\rtl\vlog\core\rx_async.v":377:0:377:5|Removing sequential instance rx_shift[8] (in view: work.top_m1_CoreUARTapb_0_Rx_async_0s_0s_0s_1s_2s_3s(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fast_async_fifo_256x36.v":65:4:65:9|Found counter in view:work.fast_async_fifo_256x36_3(verilog) instance wbin_q[8:0] 
+@N: MF176 |Default generator successful 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fast_async_fifo_256x36.v":65:4:65:9|Found counter in view:work.fast_async_fifo_256x36_2(verilog) instance wbin_q[8:0] 
+@N: MF176 |Default generator successful 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fast_async_fifo_256x36.v":65:4:65:9|Found counter in view:work.fast_async_fifo_256x36_1(verilog) instance wbin_q[8:0] 
+@N: MF176 |Default generator successful 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fast_async_fifo_256x36.v":65:4:65:9|Found counter in view:work.fast_async_fifo_256x36_0(verilog) instance wbin_q[8:0] 
+@N: MF176 |Default generator successful 
+@N: MF239 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fifo_apb_bridge.v":73:31:73:50|Found 4-bit decrementor, 'un1_frame_cycles_0[4:1]'
+@N: MF239 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\fifo_apb_bridge.v":73:31:73:50|Found 4-bit decrementor, 'un1_frame_cycles_1[4:1]'
+@N: MF176 |Default generator successful 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Found counter in view:work.lvds_rx_channel(verilog) instance cnt_q[4:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Found counter in view:work.lvds_rx_channel_1(verilog) instance cnt_q[4:0] 
+@N: MO231 :"c:\users\kamil\onedrive\pulpit\glb_125mhz\gpx2_eva_proasic3\hdl\lvds_rx_channel.v":88:4:88:9|Found counter in view:work.lvds_rx_channel_0(verilog) instance cnt_q[4:0] 
+@N: MF794 |RAM fifo_mem_q[8:0] required 360 registers during mapping 
+@N: MF794 |RAM fifo_mem_q[8:0] required 360 registers during mapping 
+@N: FP130 |Promoting Net COREABC_0_PRESETN on CLKINT  I_178 
+@N: FP130 |Promoting Net lvds_rx_channel_0.ddr_mode_q on CLKINT  I_179 
+@N: FP130 |Promoting Net CORESPI_0.USPI.URXF.rd_pointer_q[0] on CLKINT  I_180 
+@N: MT615 |Found clock CLK_X2_5MHz with period 200.00ns 
+@N: MT615 |Found clock LCLKOUT_125MHz with period 8.00ns 
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+@N: MT582 |Estimated period and frequency not reported for given clock unless the clock has at least one timing path which is not a false or a max delay path and that does not have excessive slack

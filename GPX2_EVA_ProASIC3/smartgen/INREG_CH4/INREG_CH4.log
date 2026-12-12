@@ -1,0 +1,51 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Mon Dec 07 03:29:08 2026
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : INREG_CH4
+Family                          : PA3LC
+Output Format                   : VERILOG
+Type                            : Shift Register
+Variation                       : Serial-In/Parallel-Out
+Shift Enable                    : Active High
+Async Clear                     : Active Low
+Clock                           : Falling
+Width                           : 32
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Shiften       Auto         6
+Aclr          Auto         8
+Clock         None                      1
+
+**************
+Compile Report
+**************
+
+
+Netlist Resource Report
+=======================
+
+    CORE                       Used:     74  Total:   6144   (1.20%)
+    IO (W/ clocks)             Used:      0  Total:     68   (0.00%)
+    Differential IO            Used:      0  Total:     13   (0.00%)
+    GLOBAL (Chip+Quadrant)     Used:      0  Total:     18   (0.00%)
+    PLL                        Used:      0  Total:      1   (0.00%)
+    RAM/FIFO                   Used:      0  Total:      8   (0.00%)
+    Low Static ICC             Used:      0  Total:      1   (0.00%)
+    FlashROM                   Used:      0  Total:      1   (0.00%)
+    User JTAG                  Used:      0  Total:      1   (0.00%)
+
+Wrote Verilog netlist to C:/Users/kamil/OneDrive/Pulpit/glb_125mhz/GPX2_EVA_ProASIC3/smartgen\INREG_CH4\INREG_CH4.v.
+
+ ** Log Ended:   Mon Dec 07 03:29:09 2026
+

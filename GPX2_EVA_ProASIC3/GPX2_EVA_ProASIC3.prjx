@@ -30,7 +30,7 @@ KEY VendorTechnology_VCCI_1.8_VOLTR "COM"
 KEY VendorTechnology_VCCI_2.5_VOLTR "COM"
 KEY VendorTechnology_VCCI_3.3_VOLTR "COM"
 KEY VendorTechnology_VOLTR "COM"
-KEY ProjectLocation "C:\Users\kamil\OneDrive\Pulpit\curent_50mhz_glb\GPX2_EVA_ProASIC3"
+KEY ProjectLocation "C:\Users\kamil\OneDrive\Pulpit\glb_125mhz\GPX2_EVA_ProASIC3"
 KEY ProjectDescription ""
 KEY Pa4PeripheralNewSeq "GOOD"
 KEY SimulationType "VERILOG"
@@ -58,19 +58,19 @@ ENDLIST
 LIST FileManager
 VALUE "<project>\component\Actel\DirectCore\COREABC\4.1.111\COREABC.cxf,actgen_cxf"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="480"
 PARENT="<project>\component\work\top_m1\top_m1.cxf"
 ENDFILE
 VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf,actgen_cxf"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="2736"
 PARENT="<project>\component\work\top_m1\top_m1.cxf"
 ENDFILE
 VALUE "<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\coreparameters.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="1283"
 PARENT="<project>\component\Actel\DirectCore\CoreAPB3\4.2.100\CoreAPB3.cxf"
 IS_READONLY="TRUE"
@@ -159,7 +159,7 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\Actel\DirectCore\CORESPI\5.2.104\CORESPI.cxf,actgen_cxf"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="2961"
 PARENT="<project>\component\work\top_m1\top_m1.cxf"
 ENDFILE
@@ -278,7 +278,7 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\Actel\DirectCore\CoreUARTapb\5.7.100\CoreUARTapb.cxf,actgen_cxf"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="779"
 PARENT="<project>\component\work\top_m1\top_m1.cxf"
 ENDFILE
@@ -294,98 +294,98 @@ SIZE="413"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\CoreABC.log,log"
 STATE="utd"
-TIME="1796830346"
-SIZE="1575"
+TIME="1797101770"
+SIZE="1576"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\coreparameters_tgi.v,hdl"
 STATE="utd"
-TIME="1796830346"
+TIME="1797101770"
 SIZE="1861"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\acmtable.v,hdl"
 STATE="utd"
-TIME="1796830346"
+TIME="1797101770"
 SIZE="3361"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\coreabc.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="92488"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\debugblk.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="28050"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\instructions.v,hdl"
 STATE="utd"
-TIME="1796830346"
-SIZE="129485"
+TIME="1797101770"
+SIZE="129836"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\instructnvm_bb.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="2134"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\instructram.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101770"
 SIZE="15442"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\iram512x9_pa3.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="3725"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\ram128x8_rtl.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="1360"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\ram256x16_pa3.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="2939"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\ram256x8_rtl.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="1231"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\ramblocks.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101770"
 SIZE="21076"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\core\support.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101770"
 SIZE="56260"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
@@ -393,14 +393,14 @@ IS_INCLUDED="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\test\apbmodel.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101770"
 SIZE="4733"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\test\testbench.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101770"
 SIZE="24965"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 MODULE_UNDER_TEST="TESTBENCH"
@@ -409,7 +409,7 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\rtl\vlog\test\testsupport.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101770"
 SIZE="30649"
 PARENT="<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf"
 IS_READONLY="TRUE"
@@ -417,13 +417,13 @@ IS_INCLUDED="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\COREABC_0\top_m1_COREABC_0_COREABC.cxf,actgen_cxf"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="3380"
 PARENT="<project>\component\work\top_m1\top_m1.cxf"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\coreparameters.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="605"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
@@ -431,133 +431,133 @@ IS_INCLUDED="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\mti\scripts\bfmtovec_compile.do,do"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="1011"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\mti\scripts\wave_vlog_amba.do,do"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="2034"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\amba_bfm\bfm_ahbl.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="8100"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\amba_bfm\bfm_ahblapb.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="11243"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\amba_bfm\bfm_ahbslave.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="2503"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\amba_bfm\bfm_ahbslaveext.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="48834"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\amba_bfm\bfm_ahbtoapb.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="4656"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\amba_bfm\bfm_apb.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="9135"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\amba_bfm\bfm_apbslave.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="25190"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\amba_bfm\bfm_apbslaveext.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="36315"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\amba_bfm\bfm_apbtoapb.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="4719"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\amba_bfm\bfm_main.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="122516"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\Clock_gen.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="13244"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\CoreUART.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="14266"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\CoreUARTapb.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="13949"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\fifo_256x8.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="7735"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\Rx_async.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="21153"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\Tx_async.v,hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="8859"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\rtl\vlog\test\user\testbench.v,tb_hdl"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="8957"
 PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf"
 MODULE_UNDER_TEST="testbench"
@@ -566,19 +566,19 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreUARTapb.cxf,actgen_cxf"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="4130"
 PARENT="<project>\component\work\top_m1\top_m1.cxf"
 ENDFILE
 VALUE "<project>\component\work\top_m1\top_m1.cxf,actgen_cxf"
 STATE="utd"
-TIME="1796830354"
-SIZE="10928"
+TIME="1797101777"
+SIZE="11436"
 ENDFILE
 VALUE "<project>\component\work\top_m1\top_m1.v,hdl"
 STATE="utd"
-TIME="1796830347"
-SIZE="36703"
+TIME="1797101771"
+SIZE="37498"
 PARENT="<project>\component\work\top_m1\top_m1.cxf"
 IS_READONLY="TRUE"
 ENDFILE
@@ -589,8 +589,8 @@ SIZE="297545"
 ENDFILE
 VALUE "<project>\constraint\top_m1.sdc,sdc"
 STATE="utd"
-TIME="1796829752"
-SIZE="2140"
+TIME="1796859991"
+SIZE="2413"
 ENDFILE
 VALUE "<project>\designer\impl2\INFRAME_FIFO1.ide_des,ide_des"
 STATE="utd"
@@ -598,13 +598,18 @@ TIME="1795643393"
 SIZE="227"
 ENDFILE
 VALUE "<project>\designer\impl2\top_m1.adb,adb"
-STATE="ood"
-TIME="1796832024"
-SIZE="4116992"
+STATE="utd"
+TIME="1796861131"
+SIZE="3947520"
+ENDFILE
+VALUE "<project>\designer\impl2\top_m1.dtf\netlist.pdc,pdc"
+STATE="utd"
+TIME="1797101855"
+SIZE="3218"
 ENDFILE
 VALUE "<project>\designer\impl2\top_m1.ide_des,ide_des"
 STATE="utd"
-TIME="1796832024"
+TIME="1796861132"
 SIZE="1214"
 ENDFILE
 VALUE "<project>\designer\impl2\top_m1.pdb,pdb"
@@ -614,18 +619,18 @@ SIZE="103509"
 ENDFILE
 VALUE "<project>\designer\impl2\top_m1_ba.sdf,ba_sdf"
 STATE="ood"
-TIME="1796603097"
-SIZE="1661513"
+TIME="1796855719"
+SIZE="2518116"
 ENDFILE
 VALUE "<project>\designer\impl2\top_m1_compile_log.rpt,log"
 STATE="utd"
-TIME="1796832035"
-SIZE="15223"
+TIME="1796861136"
+SIZE="28457"
 ENDFILE
 VALUE "<project>\designer\impl2\top_m1_fp\top_m1.pro,pro"
 STATE="utd"
-TIME="1796848822"
-SIZE="2057"
+TIME="1795644887"
+SIZE="2051"
 ENDFILE
 VALUE "<project>\designer\impl2\top_m1_iteration_summary.rpt,log"
 STATE="utd"
@@ -1057,6 +1062,16 @@ STATE="utd"
 TIME="1796831333"
 SIZE="130630"
 ENDFILE
+VALUE "<project>\designer\impl2\top_m1_v6.pdb,pdb"
+STATE="utd"
+TIME="1796853737"
+SIZE="123981"
+ENDFILE
+VALUE "<project>\designer\impl2\top_m1_v7.pdb,pdb"
+STATE="utd"
+TIME="1796861054"
+SIZE="124051"
+ENDFILE
 VALUE "<project>\hdl\CH_ID.v,hdl"
 STATE="utd"
 TIME="1796611463"
@@ -1067,19 +1082,24 @@ STATE="utd"
 TIME="1796606616"
 SIZE="1657"
 ENDFILE
+VALUE "<project>\hdl\fast_async_fifo_256x36.v,hdl"
+STATE="utd"
+TIME="1797101744"
+SIZE="7967"
+ENDFILE
 VALUE "<project>\hdl\fifo_apb_bridge.v,hdl"
 STATE="utd"
-TIME="1796826111"
-SIZE="9124"
+TIME="1797099014"
+SIZE="11018"
 ENDFILE
 VALUE "<project>\hdl\lvds_rx_channel.v,hdl"
 STATE="utd"
-TIME="1796864424"
-SIZE="4620"
+TIME="1797100527"
+SIZE="5454"
 ENDFILE
 VALUE "<project>\simulation\bfmtovec_compile.log,log"
 STATE="utd"
-TIME="1796829247"
+TIME="1796860427"
 SIZE="407"
 ENDFILE
 VALUE "<project>\simulation\bfmtovec_compile.tcl,sim"
@@ -1108,12 +1128,12 @@ PARENT="<project>\component\work\top_m1\CoreUARTapb_0\top_m1_CoreUARTapb_0_CoreU
 ENDFILE
 VALUE "<project>\simulation\run.do,do"
 STATE="utd"
-TIME="1796829241"
-SIZE="7701"
+TIME="1796860421"
+SIZE="7205"
 ENDFILE
 VALUE "<project>\simulation\subsystem.bfm,sim"
 STATE="utd"
-TIME="1796830347"
+TIME="1797101771"
 SIZE="861"
 PARENT="<project>\component\work\top_m1\top_m1.cxf"
 ENDFILE
@@ -1333,27 +1353,27 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\smartgen\PLL_clock\PLL_clock.cxf,actgen_cxf"
 STATE="utd"
-TIME="1796823421"
+TIME="1796859897"
 SIZE="1635"
 ENDFILE
 VALUE "<project>\smartgen\PLL_clock\PLL_clock.gen,gen"
 STATE="utd"
-TIME="1796823418"
-SIZE="655"
+TIME="1796859896"
+SIZE="656"
 PARENT="<project>\smartgen\PLL_clock\PLL_clock.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\smartgen\PLL_clock\PLL_clock.log,log"
 STATE="utd"
-TIME="1796823419"
-SIZE="2895"
+TIME="1796859897"
+SIZE="2897"
 PARENT="<project>\smartgen\PLL_clock\PLL_clock.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\smartgen\PLL_clock\PLL_clock.v,hdl"
 STATE="utd"
-TIME="1796823419"
-SIZE="2882"
+TIME="1796859897"
+SIZE="2884"
 PARENT="<project>\smartgen\PLL_clock\PLL_clock.cxf"
 IS_READONLY="TRUE"
 ENDFILE
@@ -1369,8 +1389,8 @@ SIZE="7377"
 ENDFILE
 VALUE "<project>\stimulus\tb_system_4channels.v,tb_hdl"
 STATE="utd"
-TIME="1796865075"
-SIZE="18034"
+TIME="1797101468"
+SIZE="21846"
 ENDFILE
 VALUE "<project>\stimulus\tb_system_postLayout.v,tb_hdl"
 STATE="utd"
@@ -1378,13 +1398,13 @@ TIME="1795476339"
 SIZE="6898"
 ENDFILE
 VALUE "<project>\synthesis\top_m1.edn,syn_edn"
-STATE="ood"
-TIME="1796830639"
-SIZE="2480975"
+STATE="utd"
+TIME="1796860577"
+SIZE="2175071"
 ENDFILE
 VALUE "<project>\synthesis\top_m1.so,so"
 STATE="utd"
-TIME="1796830639"
+TIME="1796860577"
 SIZE="244"
 ENDFILE
 VALUE "<project>\synthesis\top_m1.v,syn_hdl"
@@ -1393,14 +1413,14 @@ TIME="1795476006"
 SIZE="471760"
 ENDFILE
 VALUE "<project>\synthesis\top_m1_sdc.sdc,syn_sdc"
-STATE="ood"
-TIME="1796830639"
-SIZE="1577"
+STATE="utd"
+TIME="1796860577"
+SIZE="1592"
 ENDFILE
 VALUE "<project>\synthesis\top_m1_syn.prj,prj"
 STATE="utd"
-TIME="1796848822"
-SIZE="7226"
+TIME="1796860577"
+SIZE="6730"
 ENDFILE
 ENDLIST
 LIST UsedFile
@@ -1419,7 +1439,9 @@ VALUE "<project>\constraint\top_m1.sdc,sdc"
 ENDLIST
 LIST ProjectState5.1
 LIST Impl1
+LiberoState=Post_Synthesis
 ideSTIMULUS=StateSuccess
+ideSYNTHESIS(<project>\synthesis\top_m1.edn,syn_edn)=StateSuccess
 LIST FlowOptions
 UsePhySynth=FALSE
 UseSynth=TRUE
@@ -1429,7 +1451,10 @@ Used_File_List
 ENDUsed_File_List
 ENDLIST
 LIST Impl2
+LiberoState=Post_Layout
 ideSTIMULUS=StateSuccess
+ideSYNTHESIS(<project>\synthesis\top_m1.edn,syn_edn)=StateSuccess
+ideDESIGNER(<project>\designer\impl2\top_m1.adb,adb)=StateSuccess
 LIST FlowOptions
 UsePhySynth=FALSE
 UseSynth=TRUE
@@ -1438,6 +1463,10 @@ ENDLIST
 Used_File_List
 ENDUsed_File_List
 ENDLIST
+ENDLIST
+LIST PinReports
+VALUE "<project>\designer\impl2\top_m1_report_pin_byname.txt,log"
+VALUE "<project>\designer\impl2\top_m1_report_pin_bynumber.txt,log"
 ENDLIST
 ENDLIST
 LIST "top_m1_COREABC_0_COREABC::work"
@@ -1715,7 +1744,7 @@ LIST SimulationOptions
 UseAutomaticDoFile=true
 IncludeWaveDo=false
 Type=max
-RunTime=4000us
+RunTime=6000us
 Resolution=1ps
 VsimOpt=
 EntityName=tb_system_4channels
@@ -1786,7 +1815,7 @@ NAME="ModelSim ME"
 FUNCTION="Simulation"
 TOOL="ModelSim"
 LOCATION="C:\Microsemi\Libero_SoC_v11.9\Modelsim\win32acoem\modelsim.exe"
-PARAM=" -l tb_system_4channels_presynth_simulation.log "
+PARAM=""
 BATCH=0
 LICENSE=""
 IS32BIT="1"
@@ -1813,7 +1842,9 @@ ENDLIST
 LIST ProjectState5.1
 LIST "top_m1::work"
 LIST Impl1
+LiberoState=Post_Synthesis
 ideSTIMULUS=StateSuccess
+ideSYNTHESIS(<project>\synthesis\top_m1.edn,syn_edn)=StateSuccess
 LIST FlowOptions
 UsePhySynth=FALSE
 UseSynth=TRUE
@@ -1823,7 +1854,10 @@ Used_File_List
 ENDUsed_File_List
 ENDLIST
 LIST Impl2
+LiberoState=Post_Layout
 ideSTIMULUS=StateSuccess
+ideSYNTHESIS(<project>\synthesis\top_m1.edn,syn_edn)=StateSuccess
+ideDESIGNER(<project>\designer\impl2\top_m1.adb,adb)=StateSuccess
 LIST FlowOptions
 UsePhySynth=FALSE
 UseSynth=TRUE
@@ -1934,11 +1968,10 @@ LIST UserCustomizedFileList
 ENDLIST
 LIST OpenedFileList
 ORIENTATION;HORIZONTAL
+Reports;Reports;0
+ReportsCurrentItem;Compile:top_m1_compile_log.rpt
 SmartDesign;top_m1;0
-HDL;hdl\lvds_rx_channel.v;0
-HDL;stimulus\tb_system_4channels.v;0
-HDL;stimulus\tb_system_2.v;0
-ACTIVEVIEW;stimulus\tb_system_4channels.v
+ACTIVEVIEW;Reports
 ENDLIST
 LIST ModuleSubBlockList
 LIST "CH_ID::work","hdl\CH_ID.v","FALSE","FALSE"
@@ -1954,6 +1987,8 @@ ENDLIST
 LIST "DESIGN_IO::work","component\work\DESIGN_IO\DESIGN_IO.cxf","TRUE","FALSE"
 ENDLIST
 LIST "falling_edge_detector::work","hdl\falling_edge_detector.v","FALSE","FALSE"
+ENDLIST
+LIST "fast_async_fifo_256x36::work","hdl\fast_async_fifo_256x36.v","FALSE","FALSE"
 ENDLIST
 LIST "fifo_apb_bridge::work","hdl\fifo_apb_bridge.v","FALSE","FALSE"
 ENDLIST
@@ -1979,17 +2014,14 @@ LIST "PLL_clock::work","smartgen\PLL_clock\PLL_clock.v","TRUE","FALSE"
 ENDLIST
 LIST "top_m1::work","component\work\top_m1\top_m1.v","TRUE","FALSE"
 SUBBLOCK "CH_ID::work","hdl\CH_ID.v","FALSE","FALSE"
-SUBBLOCK "INFRAME_FIFO1::work","smartgen\INFRAME_FIFO1\INFRAME_FIFO1.v","TRUE","FALSE"
-SUBBLOCK "INFRAME_FIFO2::work","smartgen\INFRAME_FIFO2\INFRAME_FIFO2.v","TRUE","FALSE"
-SUBBLOCK "INFRAME_FIFO3::work","smartgen\INFRAME_FIFO3\INFRAME_FIFO3.v","TRUE","FALSE"
-SUBBLOCK "INFRAME_FIFO4::work","smartgen\INFRAME_FIFO4\INFRAME_FIFO4.v","TRUE","FALSE"
 SUBBLOCK "PLL_clock::work","smartgen\PLL_clock\PLL_clock.v","TRUE","FALSE"
+SUBBLOCK "fast_async_fifo_256x36::work","hdl\fast_async_fifo_256x36.v","FALSE","FALSE"
 SUBBLOCK "fifo_apb_bridge::work","hdl\fifo_apb_bridge.v","FALSE","FALSE"
+SUBBLOCK "lvds_rx_channel::work","hdl\lvds_rx_channel.v","FALSE","FALSE"
 SUBBLOCK "top_m1_COREABC_0_COREABC::work","component\work\top_m1\COREABC_0\rtl\vlog\core\coreabc.v","FALSE","FALSE"
 SUBBLOCK "top_m1_CoreUARTapb_0_CoreUARTapb::work","component\work\top_m1\CoreUARTapb_0\rtl\vlog\core\CoreUARTapb.v","FALSE","FALSE"
 SUBBLOCK "CoreAPB3::COREAPB3_LIB","component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v","FALSE","FALSE"
 SUBBLOCK "CORESPI::CORESPI_LIB","component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\corespi.v","FALSE","FALSE"
-SUBBLOCK "lvds_rx_channel::work","hdl\lvds_rx_channel.v","FALSE","FALSE"
 ENDLIST
 LIST "top_m1_COREABC_0_ACMTABLE::work","component\work\top_m1\COREABC_0\rtl\vlog\core\acmtable.v","FALSE","FALSE"
 ENDLIST
@@ -2164,9 +2196,6 @@ SUBBLOCK "CORESPI_BFM_APB::CORESPI_LIB","component\Actel\DirectCore\CORESPI\5.2.
 ENDLIST
 ENDLIST
 LIST ActiveTestBenchList
-LIST "top_m1::work"
-ACTIVETESTBENCH "tb_system_4channels::work","stimulus\tb_system_4channels.v","FALSE"
-ENDLIST
 ENDLIST
 LIST IOTabList
 ENDLIST

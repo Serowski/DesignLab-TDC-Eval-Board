@@ -1,5 +1,5 @@
 //////////////////////////////////////////////////////////////////////
-// Created by SmartDesign Wed Dec 09 16:32:27 2026
+// Created by SmartDesign Sat Dec 12 19:56:11 2026
 // Version: v11.9 SP6 11.9.6.7
 //////////////////////////////////////////////////////////////////////
 
@@ -105,6 +105,22 @@ wire          CoreAPB3_0_APBmslave2_PSELx;
 wire          CoreAPB3_0_APBmslave2_PSLVERR;
 wire          CoreUARTapb_0_RXRDY;
 wire          CoreUARTapb_0_TXRDY;
+wire          fast_async_fifo_256x36_0_EMPTY;
+wire          fast_async_fifo_256x36_0_FULL;
+wire   [35:0] fast_async_fifo_256x36_0_Q;
+wire          fast_async_fifo_256x36_1_EMPTY;
+wire          fast_async_fifo_256x36_1_FULL;
+wire   [35:0] fast_async_fifo_256x36_1_Q;
+wire          fast_async_fifo_256x36_2_EMPTY;
+wire          fast_async_fifo_256x36_2_FULL;
+wire   [35:0] fast_async_fifo_256x36_2_Q;
+wire          fast_async_fifo_256x36_3_EMPTY;
+wire          fast_async_fifo_256x36_3_FULL;
+wire   [35:0] fast_async_fifo_256x36_3_Q;
+wire          fifo_apb_bridge_0_CH1_EN;
+wire          fifo_apb_bridge_0_CH2_EN;
+wire          fifo_apb_bridge_0_CH3_EN;
+wire          fifo_apb_bridge_0_CH4_EN;
 wire          fifo_apb_bridge_0_DATA_AVAIL;
 wire          fifo_apb_bridge_0_DDR_MODE;
 wire          fifo_apb_bridge_0_FIFO1_RE;
@@ -133,18 +149,6 @@ wire          INBUF_LVDS_5_Y;
 wire          INBUF_LVDS_6_Y;
 wire          INBUF_LVDS_7_Y;
 wire          INBUF_LVDS_8_Y;
-wire          INFRAME_FIFO1_0_EMPTY;
-wire          INFRAME_FIFO1_0_FULL;
-wire   [35:0] INFRAME_FIFO1_0_Q;
-wire          INFRAME_FIFO2_0_EMPTY;
-wire          INFRAME_FIFO2_0_FULL;
-wire   [35:0] INFRAME_FIFO2_0_Q;
-wire          INFRAME_FIFO3_0_EMPTY;
-wire          INFRAME_FIFO3_0_FULL;
-wire   [35:0] INFRAME_FIFO3_0_Q;
-wire          INFRAME_FIFO4_0_EMPTY;
-wire          INFRAME_FIFO4_0_FULL;
-wire   [35:0] INFRAME_FIFO4_0_Q;
 wire          LCLKINN_TDC_net_0;
 wire          LCLKINP_TDC_net_0;
 wire          LCLKOUTN_TDC;
@@ -216,47 +220,41 @@ wire   [31:0] PRDATAS14_const_net_0;
 wire   [31:0] PRDATAS15_const_net_0;
 wire   [31:0] PRDATAS16_const_net_0;
 //--------------------------------------------------------------------
-// Inverted Nets
-//--------------------------------------------------------------------
-wire          Y_OUT_PRE_INV0_0;
-wire          Y_OUT_PRE_INV1_0;
-wire          Y_OUT_PRE_INV2_0;
-//--------------------------------------------------------------------
 // Bus Interface Nets Declarations - Unequal Pin Widths
 //--------------------------------------------------------------------
 wire   [19:0] COREABC_0_APB3Initiator_PADDR;
 wire   [31:20]COREABC_0_APB3Initiator_PADDR_0_31to20;
 wire   [19:0] COREABC_0_APB3Initiator_PADDR_0_19to0;
 wire   [31:0] COREABC_0_APB3Initiator_PADDR_0;
-wire   [31:0] COREABC_0_APB3Initiator_PRDATA;
 wire   [7:0]  COREABC_0_APB3Initiator_PRDATA_0_7to0;
 wire   [7:0]  COREABC_0_APB3Initiator_PRDATA_0;
+wire   [31:0] COREABC_0_APB3Initiator_PRDATA;
+wire   [7:0]  COREABC_0_APB3Initiator_PWDATA;
 wire   [31:8] COREABC_0_APB3Initiator_PWDATA_0_31to8;
 wire   [7:0]  COREABC_0_APB3Initiator_PWDATA_0_7to0;
 wire   [31:0] COREABC_0_APB3Initiator_PWDATA_0;
-wire   [7:0]  COREABC_0_APB3Initiator_PWDATA;
-wire   [4:0]  CoreAPB3_0_APBmslave0_PADDR_1_4to0;
-wire   [4:0]  CoreAPB3_0_APBmslave0_PADDR_1;
-wire   [7:0]  CoreAPB3_0_APBmslave0_PADDR_2_7to0;
-wire   [7:0]  CoreAPB3_0_APBmslave0_PADDR_2;
 wire   [6:0]  CoreAPB3_0_APBmslave0_PADDR_0_6to0;
 wire   [6:0]  CoreAPB3_0_APBmslave0_PADDR_0;
+wire   [4:0]  CoreAPB3_0_APBmslave0_PADDR_1_4to0;
+wire   [4:0]  CoreAPB3_0_APBmslave0_PADDR_1;
 wire   [31:0] CoreAPB3_0_APBmslave0_PADDR;
+wire   [7:0]  CoreAPB3_0_APBmslave0_PADDR_2_7to0;
+wire   [7:0]  CoreAPB3_0_APBmslave0_PADDR_2;
+wire   [7:0]  CoreAPB3_0_APBmslave0_PRDATA;
 wire   [31:8] CoreAPB3_0_APBmslave0_PRDATA_0_31to8;
 wire   [7:0]  CoreAPB3_0_APBmslave0_PRDATA_0_7to0;
 wire   [31:0] CoreAPB3_0_APBmslave0_PRDATA_0;
-wire   [7:0]  CoreAPB3_0_APBmslave0_PRDATA;
-wire   [31:0] CoreAPB3_0_APBmslave0_PWDATA;
-wire   [7:0]  CoreAPB3_0_APBmslave0_PWDATA_2_7to0;
-wire   [7:0]  CoreAPB3_0_APBmslave0_PWDATA_2;
 wire   [7:0]  CoreAPB3_0_APBmslave0_PWDATA_0_7to0;
 wire   [7:0]  CoreAPB3_0_APBmslave0_PWDATA_0;
 wire   [7:0]  CoreAPB3_0_APBmslave0_PWDATA_1_7to0;
 wire   [7:0]  CoreAPB3_0_APBmslave0_PWDATA_1;
+wire   [31:0] CoreAPB3_0_APBmslave0_PWDATA;
+wire   [7:0]  CoreAPB3_0_APBmslave0_PWDATA_2_7to0;
+wire   [7:0]  CoreAPB3_0_APBmslave0_PWDATA_2;
+wire   [7:0]  CoreAPB3_0_APBmslave1_PRDATA;
 wire   [31:8] CoreAPB3_0_APBmslave1_PRDATA_0_31to8;
 wire   [7:0]  CoreAPB3_0_APBmslave1_PRDATA_0_7to0;
 wire   [31:0] CoreAPB3_0_APBmslave1_PRDATA_0;
-wire   [7:0]  CoreAPB3_0_APBmslave1_PRDATA;
 wire   [31:8] CoreAPB3_0_APBmslave2_PRDATA_0_31to8;
 wire   [7:0]  CoreAPB3_0_APBmslave2_PRDATA_0_7to0;
 wire   [31:0] CoreAPB3_0_APBmslave2_PRDATA_0;
@@ -285,12 +283,6 @@ assign PRDATAS13_const_net_0 = 32'h00000000;
 assign PRDATAS14_const_net_0 = 32'h00000000;
 assign PRDATAS15_const_net_0 = 32'h00000000;
 assign PRDATAS16_const_net_0 = 32'h00000000;
-//--------------------------------------------------------------------
-// Inversions
-//--------------------------------------------------------------------
-assign INBUF_LVDS_5_Y = ~ Y_OUT_PRE_INV0_0;
-assign INBUF_LVDS_6_Y = ~ Y_OUT_PRE_INV1_0;
-assign INBUF_LVDS_8_Y = ~ Y_OUT_PRE_INV2_0;
 //--------------------------------------------------------------------
 // TieOff assignments
 //--------------------------------------------------------------------
@@ -339,23 +331,23 @@ assign COREABC_0_APB3Initiator_PWDATA_0_31to8 = 24'h0;
 assign COREABC_0_APB3Initiator_PWDATA_0_7to0 = COREABC_0_APB3Initiator_PWDATA[7:0];
 assign COREABC_0_APB3Initiator_PWDATA_0 = { COREABC_0_APB3Initiator_PWDATA_0_31to8, COREABC_0_APB3Initiator_PWDATA_0_7to0 };
 
+assign CoreAPB3_0_APBmslave0_PADDR_0_6to0 = CoreAPB3_0_APBmslave0_PADDR[6:0];
+assign CoreAPB3_0_APBmslave0_PADDR_0 = { CoreAPB3_0_APBmslave0_PADDR_0_6to0 };
 assign CoreAPB3_0_APBmslave0_PADDR_1_4to0 = CoreAPB3_0_APBmslave0_PADDR[4:0];
 assign CoreAPB3_0_APBmslave0_PADDR_1 = { CoreAPB3_0_APBmslave0_PADDR_1_4to0 };
 assign CoreAPB3_0_APBmslave0_PADDR_2_7to0 = CoreAPB3_0_APBmslave0_PADDR[7:0];
 assign CoreAPB3_0_APBmslave0_PADDR_2 = { CoreAPB3_0_APBmslave0_PADDR_2_7to0 };
-assign CoreAPB3_0_APBmslave0_PADDR_0_6to0 = CoreAPB3_0_APBmslave0_PADDR[6:0];
-assign CoreAPB3_0_APBmslave0_PADDR_0 = { CoreAPB3_0_APBmslave0_PADDR_0_6to0 };
 
 assign CoreAPB3_0_APBmslave0_PRDATA_0_31to8 = 24'h0;
 assign CoreAPB3_0_APBmslave0_PRDATA_0_7to0 = CoreAPB3_0_APBmslave0_PRDATA[7:0];
 assign CoreAPB3_0_APBmslave0_PRDATA_0 = { CoreAPB3_0_APBmslave0_PRDATA_0_31to8, CoreAPB3_0_APBmslave0_PRDATA_0_7to0 };
 
-assign CoreAPB3_0_APBmslave0_PWDATA_2_7to0 = CoreAPB3_0_APBmslave0_PWDATA[7:0];
-assign CoreAPB3_0_APBmslave0_PWDATA_2 = { CoreAPB3_0_APBmslave0_PWDATA_2_7to0 };
 assign CoreAPB3_0_APBmslave0_PWDATA_0_7to0 = CoreAPB3_0_APBmslave0_PWDATA[7:0];
 assign CoreAPB3_0_APBmslave0_PWDATA_0 = { CoreAPB3_0_APBmslave0_PWDATA_0_7to0 };
 assign CoreAPB3_0_APBmslave0_PWDATA_1_7to0 = CoreAPB3_0_APBmslave0_PWDATA[7:0];
 assign CoreAPB3_0_APBmslave0_PWDATA_1 = { CoreAPB3_0_APBmslave0_PWDATA_1_7to0 };
+assign CoreAPB3_0_APBmslave0_PWDATA_2_7to0 = CoreAPB3_0_APBmslave0_PWDATA[7:0];
+assign CoreAPB3_0_APBmslave0_PWDATA_2 = { CoreAPB3_0_APBmslave0_PWDATA_2_7to0 };
 
 assign CoreAPB3_0_APBmslave1_PRDATA_0_31to8 = 24'h0;
 assign CoreAPB3_0_APBmslave1_PRDATA_0_7to0 = CoreAPB3_0_APBmslave1_PRDATA[7:0];
@@ -697,32 +689,91 @@ CoreUARTapb_0(
         .PRDATA      ( CoreAPB3_0_APBmslave1_PRDATA ) 
         );
 
+//--------fast_async_fifo_256x36
+fast_async_fifo_256x36 fast_async_fifo_256x36_0(
+        // Inputs
+        .WE     ( lvds_rx_channel_0_fifo_we ),
+        .RE     ( fifo_apb_bridge_0_FIFO1_RE ),
+        .WCLOCK ( CLKINT_0_Y ),
+        .RCLOCK ( PLL_clock_0_GLA ),
+        .RESET  ( fifo_apb_bridge_0_FIFO1_RESET_N ),
+        .DATA   ( CH_ID_0_ID_DATA_O ),
+        // Outputs
+        .FULL   ( fast_async_fifo_256x36_0_FULL ),
+        .EMPTY  ( fast_async_fifo_256x36_0_EMPTY ),
+        .Q      ( fast_async_fifo_256x36_0_Q ) 
+        );
+
+//--------fast_async_fifo_256x36
+fast_async_fifo_256x36 fast_async_fifo_256x36_1(
+        // Inputs
+        .WE     ( lvds_rx_channel_1_fifo_we ),
+        .RE     ( fifo_apb_bridge_0_FIFO2_RE ),
+        .WCLOCK ( CLKINT_0_Y ),
+        .RCLOCK ( PLL_clock_0_GLA ),
+        .RESET  ( fifo_apb_bridge_0_FIFO2_RESET_N ),
+        .DATA   ( CH_ID_1_ID_DATA_O ),
+        // Outputs
+        .FULL   ( fast_async_fifo_256x36_1_FULL ),
+        .EMPTY  ( fast_async_fifo_256x36_1_EMPTY ),
+        .Q      ( fast_async_fifo_256x36_1_Q ) 
+        );
+
+//--------fast_async_fifo_256x36
+fast_async_fifo_256x36 fast_async_fifo_256x36_2(
+        // Inputs
+        .WE     ( lvds_rx_channel_2_fifo_we ),
+        .RE     ( fifo_apb_bridge_0_FIFO3_RE ),
+        .WCLOCK ( CLKINT_0_Y ),
+        .RCLOCK ( PLL_clock_0_GLA ),
+        .RESET  ( fifo_apb_bridge_0_FIFO3_RESET_N ),
+        .DATA   ( CH_ID_2_ID_DATA_O ),
+        // Outputs
+        .FULL   ( fast_async_fifo_256x36_2_FULL ),
+        .EMPTY  ( fast_async_fifo_256x36_2_EMPTY ),
+        .Q      ( fast_async_fifo_256x36_2_Q ) 
+        );
+
+//--------fast_async_fifo_256x36
+fast_async_fifo_256x36 fast_async_fifo_256x36_3(
+        // Inputs
+        .WE     ( lvds_rx_channel_3_fifo_we ),
+        .RE     ( fifo_apb_bridge_0_FIFO4_RE ),
+        .WCLOCK ( CLKINT_0_Y ),
+        .RCLOCK ( PLL_clock_0_GLA ),
+        .RESET  ( fifo_apb_bridge_0_FIFO4_RESET_N ),
+        .DATA   ( CH_ID_3_ID_DATA_O ),
+        // Outputs
+        .FULL   ( fast_async_fifo_256x36_3_FULL ),
+        .EMPTY  ( fast_async_fifo_256x36_3_EMPTY ),
+        .Q      ( fast_async_fifo_256x36_3_Q ) 
+        );
+
 //--------fifo_apb_bridge
 fifo_apb_bridge fifo_apb_bridge_0(
         // Inputs
         .PCLK            ( PLL_clock_0_GLA ),
         .PRESETN         ( COREABC_0_PRESETN ),
-        .PADDR           ( CoreAPB3_0_APBmslave0_PADDR_2 ),
         .PSEL            ( CoreAPB3_0_APBmslave2_PSELx ),
         .PENABLE         ( CoreAPB3_0_APBmslave0_PENABLE ),
         .PWRITE          ( CoreAPB3_0_APBmslave0_PWRITE ),
-        .PWDATA          ( CoreAPB3_0_APBmslave0_PWDATA_2 ),
-        .FIFO1_Q         ( INFRAME_FIFO1_0_Q ),
-        .FIFO1_EMPTY     ( INFRAME_FIFO1_0_EMPTY ),
-        .FIFO1_FULL      ( INFRAME_FIFO1_0_FULL ),
-        .FIFO2_Q         ( INFRAME_FIFO2_0_Q ),
-        .FIFO2_EMPTY     ( INFRAME_FIFO2_0_EMPTY ),
-        .FIFO2_FULL      ( INFRAME_FIFO2_0_FULL ),
-        .FIFO3_Q         ( INFRAME_FIFO3_0_Q ),
-        .FIFO3_EMPTY     ( INFRAME_FIFO3_0_EMPTY ),
-        .FIFO3_FULL      ( INFRAME_FIFO3_0_FULL ),
-        .FIFO4_Q         ( INFRAME_FIFO4_0_Q ),
-        .FIFO4_EMPTY     ( INFRAME_FIFO4_0_EMPTY ),
-        .FIFO4_FULL      ( INFRAME_FIFO4_0_FULL ),
+        .FIFO1_EMPTY     ( fast_async_fifo_256x36_0_EMPTY ),
+        .FIFO1_FULL      ( fast_async_fifo_256x36_0_FULL ),
+        .FIFO2_EMPTY     ( fast_async_fifo_256x36_1_EMPTY ),
+        .FIFO2_FULL      ( fast_async_fifo_256x36_1_FULL ),
+        .FIFO3_EMPTY     ( fast_async_fifo_256x36_2_EMPTY ),
+        .FIFO3_FULL      ( fast_async_fifo_256x36_2_FULL ),
+        .FIFO4_EMPTY     ( fast_async_fifo_256x36_3_EMPTY ),
+        .FIFO4_FULL      ( fast_async_fifo_256x36_3_FULL ),
         .TDC_INT         ( TDC_INT ),
         .TDC_PARITY      ( TDC_PARITY ),
+        .PADDR           ( CoreAPB3_0_APBmslave0_PADDR_2 ),
+        .PWDATA          ( CoreAPB3_0_APBmslave0_PWDATA_2 ),
+        .FIFO1_Q         ( fast_async_fifo_256x36_0_Q ),
+        .FIFO2_Q         ( fast_async_fifo_256x36_1_Q ),
+        .FIFO3_Q         ( fast_async_fifo_256x36_2_Q ),
+        .FIFO4_Q         ( fast_async_fifo_256x36_3_Q ),
         // Outputs
-        .PRDATA          ( CoreAPB3_0_APBmslave2_PRDATA ),
         .PREADY          ( CoreAPB3_0_APBmslave2_PREADY ),
         .PSLVERR         ( CoreAPB3_0_APBmslave2_PSLVERR ),
         .FIFO1_RE        ( fifo_apb_bridge_0_FIFO1_RE ),
@@ -735,6 +786,11 @@ fifo_apb_bridge fifo_apb_bridge_0(
         .FIFO4_RESET_N   ( fifo_apb_bridge_0_FIFO4_RESET_N ),
         .DATA_AVAIL      ( fifo_apb_bridge_0_DATA_AVAIL ),
         .DDR_MODE        ( fifo_apb_bridge_0_DDR_MODE ),
+        .CH1_EN          ( fifo_apb_bridge_0_CH1_EN ),
+        .CH2_EN          ( fifo_apb_bridge_0_CH2_EN ),
+        .CH3_EN          ( fifo_apb_bridge_0_CH3_EN ),
+        .CH4_EN          ( fifo_apb_bridge_0_CH4_EN ),
+        .PRDATA          ( CoreAPB3_0_APBmslave2_PRDATA ),
         .FRAME_CYCLES_M2 ( fifo_apb_bridge_0_FRAME_CYCLES_M2 ) 
         );
 
@@ -789,7 +845,7 @@ INBUF_LVDS INBUF_LVDS_5(
         .PADP ( SDO3P ),
         .PADN ( SDO3N ),
         // Outputs
-        .Y    ( Y_OUT_PRE_INV0_0 ) 
+        .Y    ( INBUF_LVDS_5_Y ) 
         );
 
 //--------INBUF_LVDS
@@ -798,7 +854,7 @@ INBUF_LVDS INBUF_LVDS_6(
         .PADP ( FRAME3P ),
         .PADN ( FRAME3N ),
         // Outputs
-        .Y    ( Y_OUT_PRE_INV1_0 ) 
+        .Y    ( INBUF_LVDS_6_Y ) 
         );
 
 //--------INBUF_LVDS
@@ -816,67 +872,7 @@ INBUF_LVDS INBUF_LVDS_8(
         .PADP ( FRAME4P ),
         .PADN ( FRAME4N ),
         // Outputs
-        .Y    ( Y_OUT_PRE_INV2_0 ) 
-        );
-
-//--------INFRAME_FIFO1
-INFRAME_FIFO1 INFRAME_FIFO1_0(
-        // Inputs
-        .WE     ( lvds_rx_channel_0_fifo_we ),
-        .RE     ( fifo_apb_bridge_0_FIFO1_RE ),
-        .WCLOCK ( CLKINT_0_Y ),
-        .RCLOCK ( PLL_clock_0_GLA ),
-        .RESET  ( fifo_apb_bridge_0_FIFO1_RESET_N ),
-        .DATA   ( CH_ID_0_ID_DATA_O ),
-        // Outputs
-        .FULL   ( INFRAME_FIFO1_0_FULL ),
-        .EMPTY  ( INFRAME_FIFO1_0_EMPTY ),
-        .Q      ( INFRAME_FIFO1_0_Q ) 
-        );
-
-//--------INFRAME_FIFO2
-INFRAME_FIFO2 INFRAME_FIFO2_0(
-        // Inputs
-        .WE     ( lvds_rx_channel_1_fifo_we ),
-        .RE     ( fifo_apb_bridge_0_FIFO2_RE ),
-        .WCLOCK ( CLKINT_0_Y ),
-        .RCLOCK ( PLL_clock_0_GLA ),
-        .RESET  ( fifo_apb_bridge_0_FIFO2_RESET_N ),
-        .DATA   ( CH_ID_1_ID_DATA_O ),
-        // Outputs
-        .FULL   ( INFRAME_FIFO2_0_FULL ),
-        .EMPTY  ( INFRAME_FIFO2_0_EMPTY ),
-        .Q      ( INFRAME_FIFO2_0_Q ) 
-        );
-
-//--------INFRAME_FIFO3
-INFRAME_FIFO3 INFRAME_FIFO3_0(
-        // Inputs
-        .WE     ( lvds_rx_channel_2_fifo_we ),
-        .RE     ( fifo_apb_bridge_0_FIFO3_RE ),
-        .WCLOCK ( CLKINT_0_Y ),
-        .RCLOCK ( PLL_clock_0_GLA ),
-        .RESET  ( fifo_apb_bridge_0_FIFO3_RESET_N ),
-        .DATA   ( CH_ID_2_ID_DATA_O ),
-        // Outputs
-        .FULL   ( INFRAME_FIFO3_0_FULL ),
-        .EMPTY  ( INFRAME_FIFO3_0_EMPTY ),
-        .Q      ( INFRAME_FIFO3_0_Q ) 
-        );
-
-//--------INFRAME_FIFO4
-INFRAME_FIFO4 INFRAME_FIFO4_0(
-        // Inputs
-        .WE     ( lvds_rx_channel_3_fifo_we ),
-        .RE     ( fifo_apb_bridge_0_FIFO4_RE ),
-        .WCLOCK ( CLKINT_0_Y ),
-        .RCLOCK ( PLL_clock_0_GLA ),
-        .RESET  ( fifo_apb_bridge_0_FIFO4_RESET_N ),
-        .DATA   ( CH_ID_3_ID_DATA_O ),
-        // Outputs
-        .FULL   ( INFRAME_FIFO4_0_FULL ),
-        .EMPTY  ( INFRAME_FIFO4_0_EMPTY ),
-        .Q      ( INFRAME_FIFO4_0_Q ) 
+        .Y    ( INBUF_LVDS_8_Y ) 
         );
 
 //--------lvds_rx_channel
@@ -884,10 +880,13 @@ lvds_rx_channel lvds_rx_channel_0(
         // Inputs
         .clk             ( CLKINT_0_Y ),
         .reset_n         ( COREABC_0_PRESETN ),
-        .frame_cycles_m2 ( fifo_apb_bridge_0_FRAME_CYCLES_M2 ),
         .ddr_mode        ( fifo_apb_bridge_0_DDR_MODE ),
+        .ch_en           ( fifo_apb_bridge_0_CH1_EN ),
+        .inv_frame       ( GND_net ),
+        .inv_data        ( GND_net ),
         .frame_sig       ( INBUF_LVDS_1_Y ),
         .data_sig        ( INBUF_LVDS_0_Y ),
+        .frame_cycles_m2 ( fifo_apb_bridge_0_FRAME_CYCLES_M2 ),
         // Outputs
         .fifo_we         ( lvds_rx_channel_0_fifo_we ),
         .data_out        ( lvds_rx_channel_0_data_out ) 
@@ -898,10 +897,13 @@ lvds_rx_channel lvds_rx_channel_1(
         // Inputs
         .clk             ( CLKINT_0_Y ),
         .reset_n         ( COREABC_0_PRESETN ),
-        .frame_cycles_m2 ( fifo_apb_bridge_0_FRAME_CYCLES_M2 ),
         .ddr_mode        ( fifo_apb_bridge_0_DDR_MODE ),
+        .ch_en           ( fifo_apb_bridge_0_CH2_EN ),
+        .inv_frame       ( GND_net ),
+        .inv_data        ( GND_net ),
         .frame_sig       ( INBUF_LVDS_4_Y ),
         .data_sig        ( INBUF_LVDS_3_Y ),
+        .frame_cycles_m2 ( fifo_apb_bridge_0_FRAME_CYCLES_M2 ),
         // Outputs
         .fifo_we         ( lvds_rx_channel_1_fifo_we ),
         .data_out        ( lvds_rx_channel_1_data_out ) 
@@ -912,10 +914,13 @@ lvds_rx_channel lvds_rx_channel_2(
         // Inputs
         .clk             ( CLKINT_0_Y ),
         .reset_n         ( COREABC_0_PRESETN ),
-        .frame_cycles_m2 ( fifo_apb_bridge_0_FRAME_CYCLES_M2 ),
         .ddr_mode        ( fifo_apb_bridge_0_DDR_MODE ),
+        .ch_en           ( fifo_apb_bridge_0_CH3_EN ),
+        .inv_frame       ( VCC_net ),
+        .inv_data        ( VCC_net ),
         .frame_sig       ( INBUF_LVDS_6_Y ),
         .data_sig        ( INBUF_LVDS_5_Y ),
+        .frame_cycles_m2 ( fifo_apb_bridge_0_FRAME_CYCLES_M2 ),
         // Outputs
         .fifo_we         ( lvds_rx_channel_2_fifo_we ),
         .data_out        ( lvds_rx_channel_2_data_out ) 
@@ -926,10 +931,13 @@ lvds_rx_channel lvds_rx_channel_3(
         // Inputs
         .clk             ( CLKINT_0_Y ),
         .reset_n         ( COREABC_0_PRESETN ),
-        .frame_cycles_m2 ( fifo_apb_bridge_0_FRAME_CYCLES_M2 ),
         .ddr_mode        ( fifo_apb_bridge_0_DDR_MODE ),
+        .ch_en           ( fifo_apb_bridge_0_CH4_EN ),
+        .inv_frame       ( VCC_net ),
+        .inv_data        ( GND_net ),
         .frame_sig       ( INBUF_LVDS_8_Y ),
         .data_sig        ( INBUF_LVDS_7_Y ),
+        .frame_cycles_m2 ( fifo_apb_bridge_0_FRAME_CYCLES_M2 ),
         // Outputs
         .fifo_we         ( lvds_rx_channel_3_fifo_we ),
         .data_out        ( lvds_rx_channel_3_data_out ) 
